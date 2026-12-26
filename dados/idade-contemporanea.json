@@ -1,0 +1,2080 @@
+{
+ "id": "idade-contemporanea",
+ "titulo": "Idade Contemporânea",
+ "curto": "Contemporânea",
+ "natureza": "historia",
+ "data": {
+  "inicio": {
+   "ano": 1789
+  },
+  "fim": {
+   "ano": 2026
+  },
+  "texto": "1789 até hoje",
+  "tipo": "tradicional",
+  "nota": "Começar em 1789 é um costume que vem da história europeia. Há quem questione se essa divisão serve para o mundo todo."
+ },
+ "resumo": "Da queda dos reis ao mundo ligado em rede.",
+ "texto": [
+  "É a época em que vivemos. Em pouco mais de dois séculos caíram monarquias e impérios coloniais, a escravidão foi abolida por lei e duas guerras mundiais mataram dezenas de milhões de pessoas.",
+  "O período costuma começar com a Revolução Francesa. O Brasil aparece aqui da Colônia à República."
+ ],
+ "livros": [
+  "hobsbawm-extremos",
+  "schwarcz-starling-brasil"
+ ],
+ "referencias": [
+  "wp-idade-contemporanea",
+  "wp-crono-contemporanea"
+ ],
+ "filhos": [
+  {
+   "id": "revolucoes-e-imperios",
+   "titulo": "Revoluções e impérios",
+   "curto": "Revoluções",
+   "data": {
+    "inicio": {
+     "ano": 1789
+    },
+    "fim": {
+     "ano": 1914
+    },
+    "texto": "1789 a 1914",
+    "tipo": "documentada"
+   },
+   "resumo": "Reis caem, países nascem e a Europa ocupa quase toda a África.",
+   "texto": [
+    "Entre a Revolução Francesa e a Primeira Guerra, boa parte da América ficou independente e a escravidão foi abolida no Haiti, nos Estados Unidos e no Brasil. Ao mesmo tempo, potências europeias tomaram conta de quase toda a África."
+   ],
+   "livros": [
+    "hobsbawm-revolucoes",
+    "schwarcz-starling-brasil"
+   ],
+   "referencias": [
+    "wp-crono-seculo-19",
+    "wp-conferencia-berlim"
+   ],
+   "filhos": [
+    {
+     "id": "revolucao-francesa",
+     "titulo": "Revolução Francesa",
+     "curto": "Rev. Francesa",
+     "peso": 1,
+     "marco": 2,
+     "data": {
+      "inicio": {
+       "ano": 1789,
+       "mes": 5
+      },
+      "fim": {
+       "ano": 1799,
+       "mes": 11,
+       "dia": 9
+      },
+      "texto": "1789 a 1799",
+      "tipo": "documentada",
+      "nota": "O começo em 1789 é o mais usado, mas há quem conte desde 1787, com a reação da nobreza às reformas."
+     },
+     "resumo": "A França derruba o rei e os privilégios da nobreza.",
+     "texto": [
+      "Em maio de 1789 os Estados Gerais se reuniram em Versalhes, o que não acontecia desde 1614. Em poucos meses caíram os direitos feudais e saiu a Declaração dos Direitos do Homem e do Cidadão.",
+      "Vieram depois a república, a execução do rei e anos de violência política. O período costuma ser encerrado em 9 de novembro de 1799, quando Napoleão toma o poder."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "wp-rev-francesa"
+     ],
+     "filhos": [
+      {
+       "id": "queda-da-bastilha",
+       "titulo": "Queda da Bastilha",
+       "curto": "Bastilha",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": 1789,
+         "mes": 7,
+         "dia": 14
+        },
+        "texto": "14 de julho de 1789",
+        "tipo": "documentada"
+       },
+       "resumo": "Parisienses tomam uma prisão em busca de pólvora.",
+       "texto": [
+        "A multidão queria a pólvora guardada na fortaleza. Havia só sete presos lá dentro, mas a Bastilha era um símbolo do poder absoluto do rei, e a data virou o marco da Revolução."
+       ],
+       "livros": [
+        "hobsbawm-revolucoes"
+       ],
+       "referencias": [
+        "wp-rev-francesa"
+       ]
+      },
+      {
+       "id": "execucao-de-luis-xvi",
+       "titulo": "Execução de Luís XVI",
+       "curto": "Luís XVI",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": 1793,
+         "mes": 1,
+         "dia": 21
+        },
+        "texto": "21 de janeiro de 1793",
+        "tipo": "documentada"
+       },
+       "resumo": "O rei da França morre na guilhotina.",
+       "texto": [
+        "Já com a república no lugar da monarquia, Luís XVI foi executado em Paris, na praça da Revolução."
+       ],
+       "livros": [
+        "hobsbawm-revolucoes"
+       ],
+       "referencias": [
+        "wp-rev-francesa"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "revolucao-haitiana",
+     "titulo": "Revolução Haitiana",
+     "curto": "Haiti",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1791,
+       "mes": 8
+      },
+      "fim": {
+       "ano": 1804,
+       "mes": 1,
+       "dia": 1
+      },
+      "texto": "agosto de 1791 a 1º de janeiro de 1804",
+      "tipo": "documentada",
+      "nota": "As fontes consultadas dão 21 ou 22 de agosto de 1791 para o início da revolta."
+     },
+     "resumo": "Escravizados derrotam a França e fundam um país.",
+     "texto": [
+      "Em São Domingos, colônia francesa com cerca de meio milhão de escravizados, uma revolta virou guerra. A escravidão foi abolida ali em 1793 e em todas as colônias francesas em 1794.",
+      "Toussaint Louverture, o principal líder, morreu preso na França. Em 1º de janeiro de 1804 Jean-Jacques Dessalines declarou a independência do Haiti. Meses depois, por ordem dele, milhares de brancos que restavam foram mortos."
+     ],
+     "livros": [
+      "hazareesingh-toussaint"
+     ],
+     "referencias": [
+      "wp-rev-haitiana",
+      "tm-haiti"
+     ]
+    },
+    {
+     "id": "execucao-de-tiradentes",
+     "titulo": "Execução de Tiradentes",
+     "curto": "Tiradentes",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1792,
+       "mes": 4,
+       "dia": 21
+      },
+      "texto": "21 de abril de 1792",
+      "tipo": "documentada"
+     },
+     "resumo": "O único condenado da Inconfidência Mineira a ser enforcado.",
+     "texto": [
+      "Joaquim José da Silva Xavier participou de um plano para separar Minas de Portugal e criar uma república, em meio à revolta com a derrama, uma cobrança pesada de impostos. O plano foi denunciado antes de começar.",
+      "A rainha trocou a pena de morte da maioria pelo exílio, mas não a dele, que assumiu a culpa. Tiradentes foi enforcado no Rio de Janeiro. Só virou herói nacional quase um século depois, com os republicanos."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-tiradentes"
+     ]
+    },
+    {
+     "id": "vacina-de-jenner",
+     "titulo": "A primeira vacina",
+     "curto": "Vacina",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1796,
+       "mes": 5
+      },
+      "texto": "maio de 1796",
+      "tipo": "documentada"
+     },
+     "resumo": "Edward Jenner protege um menino contra a varíola.",
+     "texto": [
+      "O médico inglês passou material de uma ferida de varíola bovina para James Phipps, de 8 anos. Dois meses depois expôs o menino à varíola humana, e ele não adoeceu.",
+      "A palavra vacina vem do latim vacca, vaca. A varíola foi declarada erradicada do mundo em 1980."
+     ],
+     "referencias": [
+      "who-vacinacao"
+     ]
+    },
+    {
+     "id": "napoleao-imperador",
+     "titulo": "Napoleão é coroado imperador",
+     "curto": "Napoleão",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1804,
+       "mes": 12,
+       "dia": 2
+      },
+      "texto": "2 de dezembro de 1804",
+      "tipo": "documentada"
+     },
+     "resumo": "Diante do papa, ele põe a coroa na própria cabeça.",
+     "texto": [
+      "O Senado francês deu o título de imperador a Napoleão em maio, e a coroação foi em dezembro, na catedral de Notre-Dame. Um plebiscito registrou 99,93% de aprovação, resultado tido como manipulado.",
+      "Cinco anos depois do fim da Revolução, a França tinha de novo um monarca."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "whe-coroacao-napoleao"
+     ]
+    },
+    {
+     "id": "corte-portuguesa-no-rio",
+     "titulo": "A corte portuguesa chega ao Rio",
+     "curto": "Corte no Rio",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1808,
+       "mes": 3,
+       "dia": 8
+      },
+      "texto": "8 de março de 1808",
+      "tipo": "documentada"
+     },
+     "resumo": "Fugindo de Napoleão, o governo de Portugal se muda para o Brasil.",
+     "texto": [
+      "Com as tropas francesas a caminho, a corte saiu de Lisboa em 29 de novembro de 1807. Passou por Salvador, onde os portos foram abertos às nações amigas, e chegou ao Rio em março. Fala-se em cerca de 15 mil pessoas, número que historiadores consideram exagerado.",
+      "Vieram o Banco do Brasil, a Imprensa Régia e o Jardim Botânico. Em 1815 o Brasil deixou de ser colônia e virou parte de um Reino Unido com Portugal."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "tm-corte",
+      "whe-crono-napoleao"
+     ]
+    },
+    {
+     "id": "batalha-de-waterloo",
+     "titulo": "Batalha de Waterloo",
+     "curto": "Waterloo",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1815,
+       "mes": 6,
+       "dia": 18
+      },
+      "texto": "18 de junho de 1815",
+      "tipo": "documentada"
+     },
+     "resumo": "A derrota final de Napoleão.",
+     "texto": [
+      "Napoleão tinha voltado do exílio e retomado o poder em março. Em Waterloo, na atual Bélgica, foi vencido pelos exércitos de Wellington e Blücher.",
+      "Abdicou quatro dias depois e foi mandado para a ilha de Santa Helena, no Atlântico Sul, onde morreu em 1821."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "whe-crono-napoleao"
+     ]
+    },
+    {
+     "id": "independencia-do-brasil",
+     "titulo": "Independência do Brasil",
+     "curto": "Independência do Brasil",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1822,
+       "mes": 9,
+       "dia": 7
+      },
+      "texto": "7 de setembro de 1822",
+      "tipo": "documentada"
+     },
+     "resumo": "Dom Pedro rompe com Portugal às margens do Ipiranga.",
+     "texto": [
+      "O príncipe regente declarou a separação perto de São Paulo e foi coroado imperador em 1º de dezembro. Houve guerra: em Salvador as tropas portuguesas só saíram em 2 de julho de 1823.",
+      "Portugal reconheceu o novo país em 1825, em troca de uma indenização. O Brasil independente manteve a monarquia, a escravidão e as grandes propriedades."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-independencia-brasil"
+     ]
+    },
+    {
+     "id": "batalha-de-ayacucho",
+     "titulo": "Ayacucho e a independência da América espanhola",
+     "curto": "Ayacucho",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1824,
+       "mes": 12,
+       "dia": 9
+      },
+      "texto": "9 de dezembro de 1824",
+      "tipo": "documentada"
+     },
+     "resumo": "A batalha que selou o fim do domínio espanhol na América do Sul.",
+     "texto": [
+      "No Peru, o exército comandado por Antonio José de Sucre venceu as tropas do vice-rei La Serna, que foi capturado. No Peru, a batalha é vista como o fim das guerras de independência hispano-americanas.",
+      "As últimas fortalezas espanholas da região, em Callao e Chiloé, resistiram até 1826."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "wp-ayacucho"
+     ]
+    },
+    {
+     "id": "ferrovia-liverpool-manchester",
+     "titulo": "Ferrovia Liverpool-Manchester",
+     "curto": "Ferrovia",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1830,
+       "mes": 9,
+       "dia": 15
+      },
+      "texto": "15 de setembro de 1830",
+      "tipo": "documentada"
+     },
+     "resumo": "Trens a vapor ligam duas cidades com hora marcada.",
+     "texto": [
+      "A linha inglesa, de 50 quilômetros, foi construída por George Stephenson. É em geral considerada a primeira ferrovia entre cidades, embora o título seja disputado, e a primeira a usar só locomotivas a vapor.",
+      "No dia da abertura, a locomotiva Rocket atropelou e matou o deputado William Huskisson."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "wp-liverpool-manchester"
+     ]
+    },
+    {
+     "id": "revolucoes-de-1848",
+     "titulo": "Revoluções de 1848",
+     "curto": "1848",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1848,
+       "mes": 1
+      },
+      "fim": {
+       "ano": 1849,
+       "mes": 10
+      },
+      "texto": "janeiro de 1848 a outubro de 1849",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma onda de revoltas atravessa a Europa.",
+     "texto": [
+      "Começou na Sicília e se espalhou depois que Paris derrubou o rei Luís Filipe, em fevereiro. As pautas misturavam liberdade política, direitos dos trabalhadores e independência nacional, em anos de fome.",
+      "A maioria foi reprimida, com dezenas de milhares de mortos. Ficaram mudanças como o fim da servidão na Áustria e na Hungria. No Brasil, a Revolução Praieira é do mesmo momento."
+     ],
+     "livros": [
+      "hobsbawm-revolucoes"
+     ],
+     "referencias": [
+      "wp-1848"
+     ]
+    },
+    {
+     "id": "origem-das-especies",
+     "titulo": "A Origem das Espécies",
+     "curto": "Darwin",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1859,
+       "mes": 11,
+       "dia": 24
+      },
+      "texto": "24 de novembro de 1859",
+      "tipo": "documentada"
+     },
+     "resumo": "Charles Darwin publica a teoria da seleção natural.",
+     "texto": [
+      "Darwin propôs que variações úteis à sobrevivência passam aos descendentes e, com o tempo, mudam as espécies. Alfred Russel Wallace tinha chegado a uma ideia parecida, e textos dos dois foram lidos juntos em 1858.",
+      "O livro causou forte debate, inclusive religioso. Em cerca de vinte anos a maioria dos cientistas aceitava a evolução. O papel da seleção natural só se firmou entre eles nas décadas de 1930 e 1940."
+     ],
+     "referencias": [
+      "wp-origem-especies"
+     ]
+    },
+    {
+     "id": "guerra-civil-dos-eua",
+     "titulo": "Guerra Civil dos Estados Unidos",
+     "curto": "Guerra Civil dos EUA",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1861,
+       "mes": 4,
+       "dia": 12
+      },
+      "fim": {
+       "ano": 1865,
+       "mes": 4,
+       "dia": 9
+      },
+      "texto": "12 de abril de 1861 a 9 de abril de 1865",
+      "tipo": "documentada",
+      "nota": "9 de abril é a rendição do general Lee. Outra data usada para o fim é 26 de maio de 1865."
+     },
+     "resumo": "O Norte derrota os estados escravistas do Sul.",
+     "texto": [
+      "Estados do Sul se separaram para preservar a escravidão, e o ataque ao forte Sumter abriu a guerra. Morreram cerca de 700 mil soldados.",
+      "Com a vitória do Norte, cerca de quatro milhões de pessoas foram libertadas e a escravidão foi abolida em todo o país em 1865."
+     ],
+     "referencias": [
+      "wp-guerra-civil-eua",
+      "wp-crono-seculo-19"
+     ]
+    },
+    {
+     "id": "guerra-do-paraguai",
+     "titulo": "Guerra do Paraguai",
+     "curto": "Guerra do Paraguai",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1864,
+       "mes": 12
+      },
+      "fim": {
+       "ano": 1870,
+       "mes": 3,
+       "dia": 1
+      },
+      "texto": "dezembro de 1864 a 1º de março de 1870",
+      "tipo": "documentada"
+     },
+     "resumo": "Brasil, Argentina e Uruguai contra o Paraguai.",
+     "texto": [
+      "O Paraguai capturou o navio brasileiro Marquês de Olinda em novembro de 1864 e invadiu Mato Grosso em dezembro. A guerra acabou com a morte do presidente Solano López em Cerro Corá.",
+      "As causas ainda são debatidas: ambição de López, fronteiras, rivalidade entre vizinhos. O número de mortos paraguaios também. Há estimativas de até 300 mil, ou de mais da metade da população. Do lado brasileiro foram cerca de 50 mil."
+     ],
+     "livros": [
+      "doratioto-maldita",
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-guerra-paraguai"
+     ]
+    },
+    {
+     "id": "unificacao-alema",
+     "titulo": "Unificação da Alemanha",
+     "curto": "Alemanha unida",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1871,
+       "mes": 1,
+       "dia": 18
+      },
+      "texto": "18 de janeiro de 1871",
+      "tipo": "documentada",
+      "nota": "É a data mais celebrada. Pela lei, a união já valia desde 1º de janeiro de 1871."
+     },
+     "resumo": "Reinos e principados alemães viram um império.",
+     "texto": [
+      "Depois de três guerras conduzidas pela Prússia de Otto von Bismarck, contra Dinamarca, Áustria e França, o rei Guilherme I foi proclamado imperador no palácio de Versalhes.",
+      "A França derrotada perdeu a Alsácia e parte da Lorena."
+     ],
+     "referencias": [
+      "wp-unificacao-alema"
+     ]
+    },
+    {
+     "id": "lei-do-ventre-livre",
+     "titulo": "Lei do Ventre Livre",
+     "curto": "Ventre Livre",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1871,
+       "mes": 9,
+       "dia": 28
+      },
+      "texto": "28 de setembro de 1871",
+      "tipo": "documentada"
+     },
+     "resumo": "Filhos de escravizadas nasceriam livres, mas só no papel.",
+     "texto": [
+      "A lei, assinada pela princesa Isabel como regente, declarava livres os filhos de mulheres escravizadas. Na prática, eles podiam ser mantidos trabalhando para o senhor até os 21 anos.",
+      "Fazendeiros tentaram barrar o projeto, e seus defensores o viam como um passo gradual. A historiadora Angela Alonso avalia que teve pouco efeito prático."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "senado-ventre-livre"
+     ]
+    },
+    {
+     "id": "conferencia-de-berlim",
+     "titulo": "Conferência de Berlim",
+     "curto": "Partilha da África",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1884,
+       "mes": 11,
+       "dia": 15
+      },
+      "fim": {
+       "ano": 1885,
+       "mes": 2,
+       "dia": 26
+      },
+      "texto": "15 de novembro de 1884 a 26 de fevereiro de 1885",
+      "tipo": "documentada"
+     },
+     "resumo": "Potências combinam regras para ocupar a África, sem africanos à mesa.",
+     "texto": [
+      "Catorze países criaram regras para reivindicar terras africanas. O sultão de Zanzibar pediu para participar e foi recusado.",
+      "Muitos livros dizem que o continente foi dividido ali. Parte dos historiadores discorda: a maioria das fronteiras foi traçada em acordos antes e depois. Em 1914, 90% da África estava sob controle europeu."
+     ],
+     "referencias": [
+      "wp-conferencia-berlim"
+     ]
+    },
+    {
+     "id": "lei-aurea",
+     "titulo": "Lei Áurea",
+     "curto": "Lei Áurea",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1888,
+       "mes": 5,
+       "dia": 13
+      },
+      "texto": "13 de maio de 1888",
+      "tipo": "documentada"
+     },
+     "resumo": "A escravidão é abolida no Brasil.",
+     "texto": [
+      "A princesa Isabel, regente, assinou a lei depois de anos de campanha abolicionista, com nomes como Luís Gama, José do Patrocínio, André Rebouças e Joaquim Nabuco. O Brasil foi o último país do Ocidente a abolir a escravidão.",
+      "Os senhores não foram indenizados. Também não houve programa de apoio aos libertos, e a maioria ficou sem acesso a educação, saúde e cidadania."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-abolicionismo-brasil",
+      "wp-escravidao-brasil"
+     ]
+    },
+    {
+     "id": "proclamacao-da-republica",
+     "titulo": "Proclamação da República no Brasil",
+     "curto": "República no Brasil",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1889,
+       "mes": 11,
+       "dia": 15
+      },
+      "texto": "15 de novembro de 1889",
+      "tipo": "documentada"
+     },
+     "resumo": "Um movimento militar encerra a monarquia.",
+     "texto": [
+      "O marechal Deodoro da Fonseca, que era monarquista, liderou o golpe no Rio de Janeiro. Juntaram-se militares descontentes, republicanos e fazendeiros irritados com a abolição sem indenização.",
+      "A participação popular foi pequena. Dom Pedro II e a família partiram para o exílio na Europa."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-proclamacao-republica"
+     ]
+    },
+    {
+     "id": "guerra-de-canudos",
+     "titulo": "Guerra de Canudos",
+     "curto": "Canudos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1896,
+       "mes": 11,
+       "dia": 24
+      },
+      "fim": {
+       "ano": 1897,
+       "mes": 10,
+       "dia": 5
+      },
+      "texto": "novembro de 1896 a 5 de outubro de 1897",
+      "tipo": "documentada"
+     },
+     "resumo": "O Exército destrói uma comunidade no sertão da Bahia.",
+     "texto": [
+      "Canudos cresceu em torno do líder religioso Antônio Conselheiro e chegou a cerca de 25 mil moradores. Três expedições militares foram derrotadas, e a quarta arrasou o lugar.",
+      "As estimativas falam em até 25 mil mortos ao todo. Euclides da Cunha cobriu a campanha como jornalista e a chamou de crime em Os Sertões, de 1902."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-canudos"
+     ]
+    },
+    {
+     "id": "voo-dos-irmaos-wright",
+     "titulo": "Voo dos irmãos Wright",
+     "curto": "Irmãos Wright",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1903,
+       "mes": 12,
+       "dia": 17
+      },
+      "texto": "17 de dezembro de 1903",
+      "tipo": "documentada"
+     },
+     "resumo": "Doze segundos no ar, na Carolina do Norte.",
+     "texto": [
+      "Em Kitty Hawk, nos Estados Unidos, Orville Wright voou cerca de 36 metros num aparelho com motor. Havia poucas testemunhas e uma foto.",
+      "O avião saiu de um trilho e com vento forte, e os irmãos só voaram em público em 1908. Por isso a primazia é contestada por defensores de Santos-Dumont."
+     ],
+     "referencias": [
+      "history-primeiro-voo"
+     ]
+    },
+    {
+     "id": "teoria-da-relatividade",
+     "titulo": "Einstein e a relatividade",
+     "curto": "Relatividade",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1905,
+       "mes": 9,
+       "dia": 26
+      },
+      "texto": "26 de setembro de 1905",
+      "tipo": "documentada"
+     },
+     "resumo": "Um funcionário do escritório de patentes muda a física.",
+     "texto": [
+      "Albert Einstein trabalhava no escritório de patentes de Berna quando publicou quatro artigos num só ano. O da relatividade especial saiu em 26 de setembro de 1905.",
+      "Em novembro veio o que trata da equivalência entre massa e energia, conhecida pela fórmula E = mc²."
+     ],
+     "referencias": [
+      "wp-annus-mirabilis"
+     ]
+    },
+    {
+     "id": "voo-do-14-bis",
+     "titulo": "Voo do 14-Bis",
+     "curto": "14-Bis",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1906,
+       "mes": 10,
+       "dia": 23
+      },
+      "texto": "23 de outubro de 1906",
+      "tipo": "documentada"
+     },
+     "resumo": "Santos-Dumont voa diante de uma multidão em Paris.",
+     "texto": [
+      "O brasileiro Alberto Santos-Dumont decolou no campo de Bagatelle com o 14-Bis, que tinha rodas e saiu do chão sem trilho. Voou cerca de 60 metros, a poucos metros de altura. Em novembro passou de 200 metros.",
+      "Para muitos no Brasil, foi o primeiro voo de avião de verdade. Em boa parte do mundo o crédito vai para os irmãos Wright, em 1903. A resposta depende do que se conta como voo."
+     ],
+     "referencias": [
+      "history-primeiro-voo",
+      "tda-14bis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerras-mundiais",
+   "titulo": "Guerras mundiais",
+   "curto": "Guerras mundiais",
+   "data": {
+    "inicio": {
+     "ano": 1914
+    },
+    "fim": {
+     "ano": 1945
+    },
+    "texto": "1914 a 1945",
+    "tipo": "documentada"
+   },
+   "resumo": "Duas guerras, uma crise econômica e regimes totalitários.",
+   "texto": [
+    "Em trinta anos o mundo passou por duas guerras mundiais, uma pandemia e a Grande Depressão. No Brasil foi o tempo do fim da Primeira República e da chegada de Vargas ao poder."
+   ],
+   "livros": [
+    "hobsbawm-extremos",
+    "schwarcz-starling-brasil"
+   ],
+   "referencias": [
+    "wp-primeira-guerra",
+    "history-segunda-guerra"
+   ],
+   "filhos": [
+    {
+     "id": "primeira-guerra-mundial",
+     "titulo": "Primeira Guerra Mundial",
+     "curto": "Primeira Guerra",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1914,
+       "mes": 7,
+       "dia": 28
+      },
+      "fim": {
+       "ano": 1918,
+       "mes": 11,
+       "dia": 11
+      },
+      "texto": "28 de julho de 1914 a 11 de novembro de 1918",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma crise nos Bálcãs vira uma guerra entre impérios.",
+     "texto": [
+      "Em 28 de junho de 1914 o herdeiro da Áustria-Hungria foi assassinado em Sarajevo. As alianças arrastaram as potências: de um lado Reino Unido, França e Rússia, do outro Alemanha e Áustria-Hungria.",
+      "Mais de nove milhões de combatentes morreram. Os impérios Alemão, Russo, Austro-Húngaro e Otomano deixaram de existir."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "wp-primeira-guerra"
+     ]
+    },
+    {
+     "id": "revolucao-russa",
+     "titulo": "Revolução Russa",
+     "curto": "Revolução Russa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1917,
+       "mes": 3,
+       "dia": 8
+      },
+      "fim": {
+       "ano": 1917,
+       "mes": 11,
+       "dia": 7
+      },
+      "texto": "março a novembro de 1917",
+      "tipo": "documentada",
+      "nota": "No calendário russo da época, 13 dias atrasado, os mesmos fatos caem em fevereiro e outubro. Daí os nomes Revolução de Fevereiro e de Outubro."
+     },
+     "resumo": "Cai o czar e, meses depois, os bolcheviques tomam o poder.",
+     "texto": [
+      "Em março, a revolta levou à abdicação de Nicolau II. Em 7 de novembro os bolcheviques de Lenin derrubaram o Governo Provisório.",
+      "Em 1918 começou uma guerra civil. Dela saiu a União Soviética."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "wp-rev-russa"
+     ]
+    },
+    {
+     "id": "gripe-de-1918",
+     "titulo": "Gripe de 1918",
+     "curto": "Gripe de 1918",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1918
+      },
+      "texto": "1918",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma pandemia que pode ter matado mais que a guerra.",
+     "texto": [
+      "O primeiro surto registrado foi no Kansas, nos Estados Unidos. O nome gripe espanhola pegou porque a Espanha, neutra na guerra, noticiava a doença abertamente.",
+      "As estimativas de mortos vão de 17 milhões a 100 milhões. Muitos eram jovens."
+     ],
+     "referencias": [
+      "owid-gripe"
+     ]
+    },
+    {
+     "id": "semana-de-arte-moderna",
+     "titulo": "Semana de Arte Moderna",
+     "curto": "Semana de 22",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1922,
+       "mes": 2,
+       "dia": 13
+      },
+      "fim": {
+       "ano": 1922,
+       "mes": 2,
+       "dia": 17
+      },
+      "texto": "13 a 17 de fevereiro de 1922",
+      "tipo": "documentada"
+     },
+     "resumo": "Vaias e arte nova no Theatro Municipal de São Paulo.",
+     "texto": [
+      "Artistas como Mário e Oswald de Andrade, Di Cavalcanti, Anita Malfatti e Villa-Lobos mostraram pintura, música e poesia que rompiam com o gosto acadêmico. A leitura do poema Os Sapos, de Manuel Bandeira, foi muito vaiada.",
+      "O evento virou referência do modernismo brasileiro e inspirou, décadas depois, o Tropicalismo."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "tm-semana22"
+     ]
+    },
+    {
+     "id": "quebra-da-bolsa-de-1929",
+     "titulo": "Quebra da Bolsa de Nova York",
+     "curto": "Crise de 1929",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1929,
+       "mes": 10,
+       "dia": 24
+      },
+      "fim": {
+       "ano": 1929,
+       "mes": 10,
+       "dia": 29
+      },
+      "texto": "24 a 29 de outubro de 1929",
+      "tipo": "documentada"
+     },
+     "resumo": "As ações despencam e a economia mundial afunda.",
+     "texto": [
+      "O pânico começou numa quinta-feira e piorou na terça, 29, quando mais de 16 milhões de ações trocaram de mãos.",
+      "A quebra não foi a única causa da Grande Depressão, mas acelerou o colapso. Em 1933 cerca de 30% dos trabalhadores americanos estavam sem emprego."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "history-crash"
+     ]
+    },
+    {
+     "id": "vargas-chega-ao-poder",
+     "titulo": "Getúlio Vargas chega ao poder",
+     "curto": "Vargas no poder",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1930,
+       "mes": 11,
+       "dia": 3
+      },
+      "texto": "3 de novembro de 1930",
+      "tipo": "documentada"
+     },
+     "resumo": "A Revolução de 1930 encerra a Primeira República.",
+     "texto": [
+      "Depois que Júlio Prestes venceu a eleição de março, uma revolta armada começou em 3 de outubro no Rio Grande do Sul. Os militares depuseram o presidente Washington Luís no dia 24 e entregaram o governo a Vargas em novembro.",
+      "Prestes não tomou posse, e Vargas ficou no poder por quinze anos seguidos."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-rev-1930"
+     ]
+    },
+    {
+     "id": "voto-feminino-no-brasil",
+     "titulo": "Mulheres conquistam o voto no Brasil",
+     "curto": "Voto feminino",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1932,
+       "mes": 2,
+       "dia": 24
+      },
+      "texto": "24 de fevereiro de 1932",
+      "tipo": "documentada"
+     },
+     "resumo": "O novo Código Eleitoral reconhece o direito em todo o país.",
+     "texto": [
+      "O decreto de Vargas veio depois de anos de campanha de mulheres como Bertha Lutz. O Rio Grande do Norte já permitia o voto desde 1927.",
+      "O voto delas era opcional e só passou a ser obrigatório em 1965. Analfabetos, homens e mulheres, continuaram de fora."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "senado-voto-arquivo",
+      "senado-voto-92"
+     ]
+    },
+    {
+     "id": "hitler-chanceler",
+     "titulo": "Hitler se torna chanceler",
+     "curto": "Hitler chanceler",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1933,
+       "mes": 1,
+       "dia": 30
+      },
+      "texto": "30 de janeiro de 1933",
+      "tipo": "documentada"
+     },
+     "resumo": "O líder nazista chega ao governo alemão por via legal.",
+     "texto": [
+      "O presidente Paul von Hindenburg nomeou Adolf Hitler, chefe do Partido Nazista. Em cerca de um ano e meio, a democracia alemã virou ditadura."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "ushmm-hitler"
+     ]
+    },
+    {
+     "id": "estado-novo",
+     "titulo": "Estado Novo",
+     "curto": "Estado Novo",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1937
+      },
+      "fim": {
+       "ano": 1945
+      },
+      "texto": "1937 a 1945",
+      "tipo": "documentada"
+     },
+     "resumo": "Vargas dá um golpe e governa como ditador.",
+     "texto": [
+      "Em 1937 Vargas proclamou o Estado Novo e passou a governar com poderes quase ilimitados. Foi tirado do cargo em 1945, ano do fim da Segunda Guerra."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-rev-1930"
+     ]
+    },
+    {
+     "id": "segunda-guerra-mundial",
+     "titulo": "Segunda Guerra Mundial",
+     "curto": "Segunda Guerra",
+     "peso": 1,
+     "marco": 1,
+     "data": {
+      "inicio": {
+       "ano": 1939,
+       "mes": 9,
+       "dia": 1
+      },
+      "fim": {
+       "ano": 1945,
+       "mes": 9,
+       "dia": 2
+      },
+      "texto": "1º de setembro de 1939 a 2 de setembro de 1945",
+      "tipo": "documentada"
+     },
+     "resumo": "Seis anos de guerra e dezenas de milhões de mortos.",
+     "texto": [
+      "A Alemanha invadiu a Polônia, e a França e o Reino Unido declararam guerra dois dias depois. O conflito se espalhou por vários continentes. A Alemanha se rendeu em maio de 1945, e o Japão assinou a rendição em 2 de setembro.",
+      "As estimativas vão de 60 a 80 milhões de mortos, a maioria civis."
+     ],
+     "livros": [
+      "gilbert-segunda-guerra-1",
+      "gilbert-segunda-guerra-2",
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "history-segunda-guerra"
+     ],
+     "filhos": [
+      {
+       "id": "holocausto",
+       "titulo": "Holocausto",
+       "curto": "Holocausto",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": 1941
+        },
+        "fim": {
+         "ano": 1945,
+         "mes": 5
+        },
+        "texto": "1941 a 1945",
+        "tipo": "documentada",
+        "nota": "Estes são os anos do extermínio sistemático. O Museu do Holocausto dos EUA conta o período desde 1933, quando os nazistas chegaram ao poder e a perseguição começou."
+       },
+       "resumo": "O regime nazista e seus aliados assassinam 6 milhões de judeus.",
+       "texto": [
+        "A perseguição aos judeus começou em 1933, com leis e violência. A partir de 1941 virou plano de extermínio, com fuzilamentos em massa, guetos e campos com câmaras de gás.",
+        "Milhões de outras pessoas também foram perseguidas e mortas, entre elas ciganos, poloneses, pessoas com deficiência e prisioneiros soviéticos."
+       ],
+       "livros": [
+        "gilbert-segunda-guerra-1",
+        "gilbert-segunda-guerra-2"
+       ],
+       "referencias": [
+        "ushmm-holocausto"
+       ]
+      },
+      {
+       "id": "batalha-de-stalingrado",
+       "titulo": "Batalha de Stalingrado",
+       "curto": "Stalingrado",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": 1942,
+         "mes": 7,
+         "dia": 17
+        },
+        "fim": {
+         "ano": 1943,
+         "mes": 2,
+         "dia": 2
+        },
+        "texto": "17 de julho de 1942 a 2 de fevereiro de 1943",
+        "tipo": "documentada"
+       },
+       "resumo": "A derrota alemã que virou a guerra no leste.",
+       "texto": [
+        "Alemães e soviéticos lutaram pela cidade que hoje se chama Volgogrado. O 6º Exército alemão acabou cercado e se rendeu. Morreram cerca de 500 mil pessoas, e a iniciativa passou para os soviéticos."
+       ],
+       "livros": [
+        "gilbert-segunda-guerra-1",
+        "gilbert-segunda-guerra-2"
+       ],
+       "referencias": [
+        "wp-stalingrado"
+       ]
+      },
+      {
+       "id": "dia-d",
+       "titulo": "Dia D, o desembarque na Normandia",
+       "curto": "Dia D",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": 1944,
+         "mes": 6,
+         "dia": 6
+        },
+        "texto": "6 de junho de 1944",
+        "tipo": "documentada"
+       },
+       "resumo": "Os Aliados abrem uma nova frente no oeste da Europa.",
+       "texto": [
+        "Cerca de 156 mil soldados, sobretudo americanos, britânicos e canadenses, desembarcaram em cinco praias francesas. Foi a maior invasão por mar da história e o começo da libertação da França."
+       ],
+       "livros": [
+        "gilbert-segunda-guerra-2"
+       ],
+       "referencias": [
+        "wp-normandia",
+        "history-segunda-guerra"
+       ]
+      },
+      {
+       "id": "tomada-de-monte-castelo",
+       "titulo": "O Brasil na Itália e Monte Castelo",
+       "curto": "Monte Castelo",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": 1944,
+         "mes": 11,
+         "dia": 24
+        },
+        "fim": {
+         "ano": 1945,
+         "mes": 2,
+         "dia": 21
+        },
+        "texto": "24 de novembro de 1944 a 21 de fevereiro de 1945",
+        "tipo": "documentada"
+       },
+       "resumo": "Os pracinhas tomam um morro depois de vários ataques fracassados.",
+       "texto": [
+        "O Brasil entrou na guerra em agosto de 1942, depois que submarinos do Eixo afundaram navios brasileiros. Cerca de 25 mil homens da Força Expedicionária Brasileira foram para a Itália a partir de 1944.",
+        "Monte Castelo resistiu por três meses e foi tomado em 21 de fevereiro. É a batalha que marcou a presença do Brasil na guerra."
+       ],
+       "livros": [
+        "schwarcz-starling-brasil"
+       ],
+       "referencias": [
+        "wp-monte-castelo",
+        "wp-feb"
+       ]
+      },
+      {
+       "id": "bomba-de-hiroshima",
+       "titulo": "Bombas em Hiroshima e Nagasaki",
+       "curto": "Hiroshima",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": 1945,
+         "mes": 8,
+         "dia": 6
+        },
+        "fim": {
+         "ano": 1945,
+         "mes": 8,
+         "dia": 9
+        },
+        "texto": "6 e 9 de agosto de 1945",
+        "tipo": "documentada"
+       },
+       "resumo": "Os Estados Unidos usam armas nucleares contra duas cidades.",
+       "texto": [
+        "Entre 150 mil e 246 mil pessoas morreram até o fim do ano. O Japão anunciou a rendição em 15 de agosto.",
+        "O uso das bombas é debatido até hoje. Uns dizem que evitou uma invasão ainda mais mortal. Outros, que era desnecessário ou crime de guerra, ou que a entrada soviética na guerra pesou mais na rendição."
+       ],
+       "livros": [
+        "gilbert-segunda-guerra-2"
+       ],
+       "referencias": [
+        "wp-hiroshima"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guerra-fria",
+   "titulo": "Guerra Fria",
+   "curto": "Guerra Fria",
+   "data": {
+    "inicio": {
+     "ano": 1945
+    },
+    "fim": {
+     "ano": 1991
+    },
+    "texto": "1945 a 1991",
+    "tipo": "documentada"
+   },
+   "resumo": "Estados Unidos e União Soviética disputam o mundo sem guerra direta entre si.",
+   "texto": [
+    "As duas potências competiram em armas nucleares, no espaço e na influência sobre outros países. O Brasil viveu nessa época a construção de Brasília, 21 anos de ditadura militar e a volta da democracia."
+   ],
+   "livros": [
+    "hobsbawm-extremos",
+    "judt-pos-guerra"
+   ],
+   "referencias": [
+    "wp-crono-guerra-fria",
+    "wp-crono-contemporanea"
+   ],
+   "filhos": [
+    {
+     "id": "criacao-da-onu",
+     "titulo": "Criação da ONU",
+     "curto": "ONU",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1945,
+       "mes": 10,
+       "dia": 24
+      },
+      "texto": "24 de outubro de 1945",
+      "tipo": "documentada"
+     },
+     "resumo": "Países se unem numa organização para evitar novas guerras.",
+     "texto": [
+      "Representantes de 50 países escreveram a Carta das Nações Unidas em São Francisco, entre abril e junho de 1945. A organização passou a existir em 24 de outubro, quando a Carta foi ratificada por países suficientes."
+     ],
+     "livros": [
+      "judt-pos-guerra"
+     ],
+     "referencias": [
+      "un-historia"
+     ]
+    },
+    {
+     "id": "independencia-da-india",
+     "titulo": "Independência e partilha da Índia",
+     "curto": "Índia independente",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1947,
+       "mes": 8,
+       "dia": 15
+      },
+      "texto": "15 de agosto de 1947",
+      "tipo": "documentada"
+     },
+     "resumo": "O domínio britânico acaba e surgem dois países.",
+     "texto": [
+      "O território foi dividido entre a Índia e o Paquistão, criado como Estado para os muçulmanos. O Paquistão nasceu em 14 de agosto, e a Índia no dia 15, com Nehru à frente do governo. Gandhi era contra a divisão.",
+      "Cerca de 14 milhões de pessoas cruzaram as novas fronteiras. As estimativas de mortos vão de 200 mil a 2 milhões."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "wp-particao-india"
+     ]
+    },
+    {
+     "id": "criacao-de-israel-e-guerra-de-1948",
+     "titulo": "Criação de Israel e guerra de 1948",
+     "curto": "Israel e 1948",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1948,
+       "mes": 5,
+       "dia": 14
+      },
+      "fim": {
+       "ano": 1949
+      },
+      "texto": "14 de maio de 1948 a 1949",
+      "tipo": "documentada"
+     },
+     "resumo": "Nasce Israel, e começa uma guerra que ainda marca a região.",
+     "texto": [
+      "Em 1947 a ONU aprovou dividir a Palestina, sob mandato britânico, em um Estado judeu e outro árabe. Seguiram-se combates entre as duas comunidades. Israel declarou independência em 14 de maio de 1948, e exércitos de países árabes vizinhos entraram na guerra.",
+      "As tréguas de 1949 deixaram Israel com mais terra que o plano previa, o Egito com Gaza e a Jordânia com a Cisjordânia. Mais de 700 mil palestinos fugiram ou foram expulsos. Nos anos seguintes, centenas de milhares de judeus saíram ou foram expulsos de países árabes. Israelenses chamam a guerra de Guerra de Independência, e palestinos, de Nakba, a catástrofe."
+     ],
+     "referencias": [
+      "state-1948",
+      "wp-1948"
+     ]
+    },
+    {
+     "id": "declaracao-dos-direitos-humanos",
+     "titulo": "Declaração Universal dos Direitos Humanos",
+     "curto": "Direitos Humanos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1948,
+       "mes": 12,
+       "dia": 10
+      },
+      "texto": "10 de dezembro de 1948",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma lista comum de direitos para todas as pessoas.",
+     "texto": [
+      "A Assembleia Geral da ONU aprovou o texto em Paris, sem votos contra e com oito abstenções. A comissão que o redigiu foi presidida por Eleanor Roosevelt."
+     ],
+     "referencias": [
+      "un-dudh"
+     ]
+    },
+    {
+     "id": "revolucao-chinesa",
+     "titulo": "Mao proclama a República Popular da China",
+     "curto": "Revolução Chinesa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1949,
+       "mes": 10,
+       "dia": 1
+      },
+      "texto": "1º de outubro de 1949",
+      "tipo": "documentada"
+     },
+     "resumo": "Os comunistas vencem a guerra civil.",
+     "texto": [
+      "Mao Tsé-tung anunciou o novo governo na praça da Paz Celestial, em Pequim. O governo nacionalista de Chiang Kai-shek se retirou para Taiwan com cerca de 600 mil soldados e 2 milhões de refugiados."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "wp-rev-chinesa"
+     ]
+    },
+    {
+     "id": "estrutura-do-dna",
+     "titulo": "A estrutura do DNA",
+     "curto": "DNA",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1953,
+       "mes": 4,
+       "dia": 25
+      },
+      "texto": "25 de abril de 1953",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma dupla hélice explica como a vida se copia.",
+     "texto": [
+      "James Watson e Francis Crick publicaram na revista Nature um artigo de uma página com o modelo do DNA.",
+      "Eles se apoiaram em dados de outros. As imagens de raios X de Rosalind Franklin foram decisivas e chegaram a eles sem que ela soubesse. Franklin recebeu pouco crédito na época."
+     ],
+     "referencias": [
+      "nlm-dna"
+     ]
+    },
+    {
+     "id": "sputnik",
+     "titulo": "Sputnik, o primeiro satélite",
+     "curto": "Sputnik",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1957,
+       "mes": 10,
+       "dia": 4
+      },
+      "texto": "4 de outubro de 1957",
+      "tipo": "documentada"
+     },
+     "resumo": "A União Soviética põe um objeto em órbita da Terra.",
+     "texto": [
+      "O Sputnik 1 tinha 58 centímetros de diâmetro, pesava 83,6 quilos e dava uma volta no planeta em cerca de 98 minutos.",
+      "O lançamento abriu a corrida espacial entre soviéticos e americanos. No ano seguinte os Estados Unidos criaram a NASA."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "nasa-sputnik"
+     ]
+    },
+    {
+     "id": "inauguracao-de-brasilia",
+     "titulo": "Inauguração de Brasília",
+     "curto": "Brasília",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1960,
+       "mes": 4,
+       "dia": 21
+      },
+      "texto": "21 de abril de 1960",
+      "tipo": "documentada"
+     },
+     "resumo": "A capital do Brasil sai do Rio e vai para o Planalto Central.",
+     "texto": [
+      "Juscelino Kubitschek inaugurou a cidade no prazo que tinha prometido, depois de cerca de três anos e meio de obras. Lúcio Costa fez o plano urbano, e Oscar Niemeyer, os principais edifícios.",
+      "Os operários, chamados de candangos, vinham de várias regiões, sobretudo do Nordeste."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "cnn-brasilia",
+      "senado-brasilia"
+     ]
+    },
+    {
+     "id": "construcao-do-muro-de-berlim",
+     "titulo": "O Muro de Berlim é erguido",
+     "curto": "Muro erguido",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1961,
+       "mes": 8,
+       "dia": 13
+      },
+      "texto": "13 de agosto de 1961",
+      "tipo": "documentada"
+     },
+     "resumo": "A Alemanha Oriental fecha a fronteira dentro da cidade.",
+     "texto": [
+      "Cerca de 3,5 milhões de pessoas já tinham deixado o lado oriental. O governo comunista chamou o muro de proteção antifascista, e o prefeito do lado ocidental, de muro da vergonha.",
+      "Pelo menos 140 pessoas morreram ali nos anos seguintes."
+     ],
+     "livros": [
+      "judt-pos-guerra"
+     ],
+     "referencias": [
+      "wp-muro-berlim"
+     ]
+    },
+    {
+     "id": "crise-dos-misseis",
+     "titulo": "Crise dos mísseis de Cuba",
+     "curto": "Crise dos mísseis",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1962,
+       "mes": 10,
+       "dia": 14
+      },
+      "fim": {
+       "ano": 1962,
+       "mes": 10,
+       "dia": 28
+      },
+      "texto": "14 a 28 de outubro de 1962",
+      "tipo": "documentada"
+     },
+     "resumo": "O mundo fica à beira de uma guerra nuclear.",
+     "texto": [
+      "Um avião americano fotografou bases de mísseis soviéticos em construção em Cuba. O presidente Kennedy cercou a ilha com navios.",
+      "Em 28 de outubro o líder soviético Khrushchev aceitou retirar os mísseis. Em segredo, os Estados Unidos indicaram que tirariam os seus da Turquia. Depois disso, foi criada uma linha direta entre os dois governos."
+     ],
+     "livros": [
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "state-misseis"
+     ]
+    },
+    {
+     "id": "golpe-de-1964",
+     "titulo": "Golpe de 1964 no Brasil",
+     "curto": "Golpe de 1964",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1964,
+       "mes": 3,
+       "dia": 31
+      },
+      "fim": {
+       "ano": 1964,
+       "mes": 4,
+       "dia": 2
+      },
+      "texto": "31 de março a 2 de abril de 1964",
+      "tipo": "documentada"
+     },
+     "resumo": "Militares derrubam o presidente João Goulart.",
+     "texto": [
+      "Tropas saíram de Minas Gerais em 31 de março, e em 2 de abril o Congresso declarou vaga a presidência. O movimento teve apoio de parte da classe média, de empresários, da imprensa e do governo dos Estados Unidos. Seus líderes diziam agir contra o comunismo e pela ordem, e o chamavam de revolução. A maior parte dos historiadores usa o termo golpe.",
+      "A ditadura militar durou 21 anos. A Comissão Nacional da Verdade contou 434 mortos e desaparecidos pela repressão do Estado."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "wp-golpe-1964",
+      "correio-ditadura"
+     ]
+    },
+    {
+     "id": "ai-5",
+     "titulo": "Ato Institucional nº 5",
+     "curto": "AI-5",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1968,
+       "mes": 12
+      },
+      "texto": "dezembro de 1968",
+      "tipo": "documentada"
+     },
+     "resumo": "A ditadura fecha o Congresso e endurece a repressão.",
+     "texto": [
+      "O presidente Costa e Silva editou o ato depois que a Câmara se negou a permitir o processo contra o deputado Márcio Moreira Alves. O Congresso foi fechado e políticos perderam o mandato.",
+      "Nos mesmos anos o país vivia o chamado milagre econômico, com crescimento médio de 10,2% ao ano entre 1967 e 1973 e aumento da desigualdade."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "aosfatos-ditadura"
+     ]
+    },
+    {
+     "id": "pouso-na-lua",
+     "titulo": "O homem pousa na Lua",
+     "curto": "Pouso na Lua",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": 1969,
+       "mes": 7,
+       "dia": 20
+      },
+      "texto": "20 de julho de 1969",
+      "tipo": "documentada"
+     },
+     "resumo": "Neil Armstrong e Buzz Aldrin caminham em outro mundo.",
+     "texto": [
+      "A Apollo 11 saiu da Terra em 16 de julho. Enquanto Michael Collins ficava em órbita, os dois colegas passaram 21 horas e meia na superfície da Lua.",
+      "Estima-se que 650 milhões de pessoas viram os primeiros passos pela televisão. A tripulação voltou em 24 de julho."
+     ],
+     "referencias": [
+      "nasa-apollo-11"
+     ]
+    },
+    {
+     "id": "diretas-ja",
+     "titulo": "Diretas Já",
+     "curto": "Diretas Já",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1984
+      },
+      "texto": "1984",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma campanha popular pede eleição direta para presidente.",
+     "texto": [
+      "A emenda Dante de Oliveira devolveria aos brasileiros o voto direto para presidente. Teve 298 votos na Câmara, mas precisava de 320.",
+      "A eleição direta só veio em 1989, com a vitória de Fernando Collor."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "senado-redemocratizacao"
+     ]
+    },
+    {
+     "id": "fim-da-ditadura-no-brasil",
+     "titulo": "Fim da ditadura no Brasil",
+     "curto": "Fim da ditadura",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1985,
+       "mes": 3,
+       "dia": 15
+      },
+      "texto": "15 de março de 1985",
+      "tipo": "documentada"
+     },
+     "resumo": "Um civil volta à presidência depois de 21 anos.",
+     "texto": [
+      "Tancredo Neves foi eleito em janeiro por um Colégio Eleitoral, com 480 votos contra 180 de Paulo Maluf. Internado na véspera da posse, morreu em 21 de abril sem assumir.",
+      "Seu vice, José Sarney, tomou posse no lugar dele."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "senado-redemocratizacao"
+     ]
+    },
+    {
+     "id": "acidente-de-chernobyl",
+     "titulo": "Acidente nuclear de Chernobyl",
+     "curto": "Chernobyl",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1986,
+       "mes": 4,
+       "dia": 26
+      },
+      "texto": "26 de abril de 1986",
+      "tipo": "documentada"
+     },
+     "resumo": "Um reator explode na Ucrânia soviética.",
+     "texto": [
+      "O reator 4 saiu de controle durante um teste em que regras de segurança foram ignoradas. Cerca de 30 trabalhadores e bombeiros morreram nas primeiras semanas e meses, e ao todo cerca de 200 mil pessoas foram realocadas.",
+      "A radiação atingiu partes da Ucrânia, da Belarus e da Rússia."
+     ],
+     "livros": [
+      "judt-pos-guerra"
+     ],
+     "referencias": [
+      "iaea-chernobyl"
+     ]
+    },
+    {
+     "id": "constituicao-de-1988",
+     "titulo": "Constituição de 1988",
+     "curto": "Constituição de 1988",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1988,
+       "mes": 10,
+       "dia": 5
+      },
+      "texto": "5 de outubro de 1988",
+      "tipo": "documentada"
+     },
+     "resumo": "O Brasil ganha as regras democráticas em vigor até hoje.",
+     "texto": [
+      "A Assembleia Constituinte, com 559 deputados e senadores, trabalhou por vinte meses. A população enviou 122 emendas, com cerca de 12 milhões de assinaturas no total.",
+      "O texto ficou conhecido como Constituição Cidadã."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "camara-constituinte",
+      "senado-redemocratizacao"
+     ]
+    },
+    {
+     "id": "queda-do-muro-de-berlim",
+     "titulo": "Queda do Muro de Berlim",
+     "curto": "Queda do Muro",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1989,
+       "mes": 11,
+       "dia": 9
+      },
+      "texto": "9 de novembro de 1989",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma resposta confusa na TV, e o muro se abre na mesma noite.",
+     "texto": [
+      "O governo da Alemanha Oriental anunciou que seus cidadãos poderiam viajar. Perguntado quando a regra valeria, o porta-voz respondeu que, até onde sabia, imediatamente. Multidões foram aos postos, e os guardas abriram a passagem.",
+      "As duas Alemanhas se reunificaram em 3 de outubro de 1990."
+     ],
+     "livros": [
+      "judt-pos-guerra",
+      "hobsbawm-extremos"
+     ],
+     "referencias": [
+      "wp-muro-berlim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mundo-conectado",
+   "titulo": "Mundo conectado",
+   "curto": "Mundo conectado",
+   "data": {
+    "inicio": {
+     "ano": 1991
+    },
+    "fim": {
+     "ano": 2026
+    },
+    "texto": "1991 até hoje",
+    "tipo": "documentada"
+   },
+   "resumo": "A internet liga as pessoas, e as crises também ficam globais.",
+   "texto": [
+    "Com o fim da União Soviética acabou a Guerra Fria. A web, o celular e a inteligência artificial mudaram a vida diária. Uma crise financeira e uma pandemia mostraram como tudo está ligado."
+   ],
+   "livros": [
+    "schwarcz-starling-brasil"
+   ],
+   "referencias": [
+    "wp-fim-urss",
+    "cern-web"
+   ],
+   "filhos": [
+    {
+     "id": "fim-da-uniao-sovietica",
+     "titulo": "Fim da União Soviética",
+     "curto": "Fim da URSS",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1991,
+       "mes": 12,
+       "dia": 26
+      },
+      "texto": "25 e 26 de dezembro de 1991",
+      "tipo": "documentada"
+     },
+     "resumo": "O maior rival dos Estados Unidos deixa de existir.",
+     "texto": [
+      "Um golpe fracassado de comunistas linha-dura, em agosto, enfraqueceu o governo de Mikhail Gorbachev. Ele renunciou em 25 de dezembro, e no dia seguinte o Estado foi dissolvido por votação.",
+      "As quinze repúblicas soviéticas viraram países independentes, entre eles a Rússia e a Ucrânia."
+     ],
+     "livros": [
+      "hobsbawm-extremos",
+      "judt-pos-guerra"
+     ],
+     "referencias": [
+      "wp-fim-urss"
+     ]
+    },
+    {
+     "id": "impeachment-de-collor",
+     "titulo": "Impeachment de Fernando Collor",
+     "curto": "Impeachment de Collor",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1992,
+       "mes": 12,
+       "dia": 29
+      },
+      "texto": "29 de dezembro de 1992",
+      "tipo": "documentada"
+     },
+     "resumo": "O primeiro presidente eleito pelo voto direto após a ditadura perde o cargo.",
+     "texto": [
+      "Acusado de envolvimento em corrupção, Collor foi afastado pela Câmara em setembro, em meio a protestos de estudantes conhecidos como caras-pintadas. Renunciou quando o Senado começava a julgá-lo, mas a votação seguiu e ele ficou oito anos sem direitos políticos.",
+      "O vice, Itamar Franco, assumiu. Em 1994 o Supremo Tribunal Federal absolveu Collor do crime de corrupção passiva por falta de provas."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "tm-collor",
+      "jb-collor"
+     ]
+    },
+    {
+     "id": "web-aberta-ao-publico",
+     "titulo": "A web é aberta a todos",
+     "curto": "Web",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1993,
+       "mes": 4,
+       "dia": 30
+      },
+      "texto": "30 de abril de 1993",
+      "tipo": "documentada",
+      "nota": "A web já era conhecida fora do CERN desde agosto de 1991. Em 1993 o código foi liberado para qualquer pessoa usar."
+     },
+     "resumo": "O CERN libera de graça a tecnologia das páginas da internet.",
+     "texto": [
+      "Tim Berners-Lee propôs a World Wide Web em 1989, no CERN, um laboratório de física na Suíça. Em agosto de 1991 anunciou o programa na internet.",
+      "Em 30 de abril de 1993 o CERN liberou o código sem cobrar direitos. No fim de 1994 já havia 10 mil servidores."
+     ],
+     "referencias": [
+      "cern-web"
+     ]
+    },
+    {
+     "id": "mandela-presidente",
+     "titulo": "Nelson Mandela presidente",
+     "curto": "Mandela",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1994,
+       "mes": 5,
+       "dia": 10
+      },
+      "texto": "10 de maio de 1994",
+      "tipo": "documentada"
+     },
+     "resumo": "A África do Sul elege seu primeiro presidente negro.",
+     "texto": [
+      "Mandela passou 27 anos preso por lutar contra o apartheid, o regime oficial de segregação racial. Foi solto em 1990 por ordem do presidente F. W. de Klerk, com quem dividiu o Nobel da Paz de 1993.",
+      "Em abril de 1994 o país teve sua primeira eleição aberta a todas as raças. Mais de 22 milhões de pessoas votaram."
+     ],
+     "referencias": [
+      "history-mandela",
+      "sahistory-mandela"
+     ]
+    },
+    {
+     "id": "plano-real",
+     "titulo": "Plano Real",
+     "curto": "Plano Real",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1994,
+       "mes": 7,
+       "dia": 1
+      },
+      "texto": "1º de julho de 1994",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma nova moeda acaba com a hiperinflação no Brasil.",
+     "texto": [
+      "A inflação tinha chegado a quase 2.500% ao ano, e planos anteriores falharam. O governo Itamar Franco, com Fernando Henrique Cardoso no Ministério da Fazenda, criou primeiro a URV, uma moeda só de referência, e depois o real.",
+      "A inflação mensal caiu de 47,5% em junho para 6,8% em julho. Fernando Henrique venceu a eleição presidencial de outubro."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "fausto-brasil"
+     ],
+     "referencias": [
+      "senado-plano-real"
+     ]
+    },
+    {
+     "id": "ataques-de-11-de-setembro",
+     "titulo": "Ataques de 11 de setembro",
+     "curto": "11 de setembro",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 2001,
+       "mes": 9,
+       "dia": 11
+      },
+      "texto": "11 de setembro de 2001",
+      "tipo": "documentada"
+     },
+     "resumo": "Quatro aviões sequestrados matam quase 3 mil pessoas nos Estados Unidos.",
+     "texto": [
+      "Dezenove homens ligados ao grupo extremista Al-Qaeda jogaram dois aviões contra as Torres Gêmeas, em Nova York, e um contra o Pentágono. O quarto caiu depois que passageiros reagiram. Morreram 2.977 pessoas.",
+      "Em outubro os Estados Unidos atacaram o Afeganistão. Em 2003 invadiram o Iraque, com base em informações sobre armas de destruição em massa."
+     ],
+     "referencias": [
+      "911-memorial",
+      "history-terror"
+     ]
+    },
+    {
+     "id": "lancamento-do-iphone",
+     "titulo": "Apple apresenta o iPhone",
+     "curto": "iPhone",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 2007,
+       "mes": 1,
+       "dia": 9
+      },
+      "texto": "9 de janeiro de 2007",
+      "tipo": "documentada"
+     },
+     "resumo": "Telefone, música e internet num só aparelho com tela de toque.",
+     "texto": [
+      "Steve Jobs apresentou o produto como três em um. A venda nos Estados Unidos estava marcada para junho, a partir de 499 dólares."
+     ],
+     "referencias": [
+      "apple-iphone"
+     ]
+    },
+    {
+     "id": "crise-financeira-de-2008",
+     "titulo": "Crise financeira de 2008",
+     "curto": "Crise de 2008",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 2008,
+       "mes": 9,
+       "dia": 15
+      },
+      "texto": "15 de setembro de 2008",
+      "tipo": "documentada"
+     },
+     "resumo": "A quebra do banco Lehman Brothers assusta o mundo.",
+     "texto": [
+      "O banco tinha apostado pesado em empréstimos imobiliários de alto risco e pediu falência com 613 bilhões de dólares em dívidas, a maior quebra da história dos Estados Unidos.",
+      "Ela agravou uma crise que levou à pior recessão desde a Grande Depressão."
+     ],
+     "referencias": [
+      "history-lehman"
+     ]
+    },
+    {
+     "id": "acordo-de-paris",
+     "titulo": "Acordo de Paris",
+     "curto": "Acordo de Paris",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 2015,
+       "mes": 12,
+       "dia": 12
+      },
+      "texto": "12 de dezembro de 2015",
+      "tipo": "documentada"
+     },
+     "resumo": "Países combinam metas para conter o aquecimento global.",
+     "texto": [
+      "O objetivo é manter o aumento da temperatura bem abaixo de 2 °C em relação à era pré-industrial, com esforço para ficar em 1,5 °C.",
+      "Cada país define a própria meta e deve atualizá-la a cada cinco anos. O acordo entrou em vigor em 4 de novembro de 2016."
+     ],
+     "referencias": [
+      "unfccc-paris"
+     ]
+    },
+    {
+     "id": "impeachment-de-dilma",
+     "titulo": "Impeachment de Dilma Rousseff",
+     "curto": "Impeachment de Dilma",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 2016,
+       "mes": 8,
+       "dia": 31
+      },
+      "texto": "31 de agosto de 2016",
+      "tipo": "documentada"
+     },
+     "resumo": "O Senado tira a presidente do cargo por 61 votos a 20.",
+     "texto": [
+      "Dilma foi acusada de crime de responsabilidade por manobras no orçamento, as pedaladas fiscais, e por decretos de gasto sem autorização do Congresso. A defesa negou irregularidade, e ela chamou o processo de golpe.",
+      "O caso dividiu o Parlamento e a sociedade. Ela perdeu o mandato, mas manteve os direitos políticos. O vice, Michel Temer, assumiu a presidência."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "senado-dilma",
+      "ebc-dilma"
+     ]
+    },
+    {
+     "id": "pandemia-de-covid-19",
+     "titulo": "Pandemia de covid-19",
+     "curto": "Covid-19",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 2020,
+       "mes": 3,
+       "dia": 11
+      },
+      "fim": {
+       "ano": 2023,
+       "mes": 5,
+       "dia": 5
+      },
+      "texto": "11 de março de 2020 a 5 de maio de 2023",
+      "tipo": "documentada",
+      "nota": "As datas são as da Organização Mundial da Saúde: quando chamou a doença de pandemia e quando declarou o fim da emergência."
+     },
+     "resumo": "Um vírus novo para o planeta.",
+     "texto": [
+      "Os primeiros casos apareceram em Wuhan, na China, em 2019. A OMS recebeu quase 7 milhões de registros de mortes e estima que o número real seja de pelo menos 20 milhões.",
+      "As primeiras vacinas foram autorizadas em 2020. No Brasil, a vacinação começou em 17 de janeiro de 2021. O país soma mais de 715 mil mortes confirmadas."
+     ],
+     "referencias": [
+      "who-covid",
+      "gma-covid",
+      "band-covid"
+     ]
+    },
+    {
+     "id": "invasao-da-ucrania",
+     "titulo": "Rússia invade a Ucrânia",
+     "curto": "Guerra na Ucrânia",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 2022,
+       "mes": 2,
+       "dia": 24
+      },
+      "texto": "desde 24 de fevereiro de 2022",
+      "tipo": "documentada"
+     },
+     "resumo": "Começa uma guerra em grande escala na Europa.",
+     "texto": [
+      "A Rússia já tinha anexado a Crimeia em 2014. Vladimir Putin disse que queria desmilitarizar a Ucrânia e proteger russos de um suposto genocídio. As forças ucranianas seguraram a capital, Kiev.",
+      "A guerra já causou mais de um milhão de baixas, entre mortos e feridos, e a Rússia ocupa cerca de 20% do país. Em dezembro de 2026 havia tréguas curtas, mas nenhum acordo de paz."
+     ],
+     "referencias": [
+      "cfr-ucrania"
+     ]
+    },
+    {
+     "id": "lancamento-do-chatgpt",
+     "titulo": "Lançamento do ChatGPT",
+     "curto": "ChatGPT",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 2022,
+       "mes": 11,
+       "dia": 30
+      },
+      "texto": "30 de novembro de 2022",
+      "tipo": "documentada"
+     },
+     "resumo": "Conversar com uma inteligência artificial vira coisa comum.",
+     "texto": [
+      "A empresa OpenAI abriu o programa ao público de graça. Ele chegou a um milhão de usuários em cinco dias e a cerca de 100 milhões em dois meses.",
+      "O uso de sistemas assim em escolas e no trabalho cresceu rápido, junto com o debate sobre ganhos e riscos, como as informações inventadas."
+     ],
+     "referencias": [
+      "history-chatgpt"
+     ]
+    },
+    {
+     "id": "guerra-em-gaza",
+     "titulo": "Ataque de 7 de outubro e guerra em Gaza",
+     "curto": "Guerra em Gaza",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 2023,
+       "mes": 10,
+       "dia": 7
+      },
+      "texto": "desde 7 de outubro de 2023",
+      "tipo": "documentada",
+      "nota": "Um cessar-fogo vale desde outubro de 2025, mas ainda havia mortes um ano depois."
+     },
+     "resumo": "O Hamas ataca Israel, e Israel responde com guerra em Gaza.",
+     "texto": [
+      "Em 7 de outubro de 2023 cerca de 1.200 pessoas foram mortas em Israel e 251 foram levadas como reféns, segundo o governo israelense. Em Gaza, a guerra matou mais de 74 mil palestinos até outubro de 2026, segundo o Ministério da Saúde local, que não separa civis de combatentes. Mulheres e crianças são cerca de metade.",
+      "Um cessar-fogo começou em outubro de 2025 e os reféns foram devolvidos. Um ano depois, ataques israelenses continuavam, o Hamas seguia armado e quase nada tinha sido reconstruído."
+     ],
+     "referencias": [
+      "npr-gaza",
+      "ap-gaza"
+     ]
+    }
+   ]
+  }
+ ]
+}

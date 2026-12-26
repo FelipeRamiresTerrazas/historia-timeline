@@ -1,0 +1,1439 @@
+{
+ "id": "idade-media",
+ "titulo": "Idade Média",
+ "natureza": "historia",
+ "data": {
+  "inicio": {
+   "ano": 476
+  },
+  "fim": {
+   "ano": 1453
+  },
+  "texto": "476 a 1453",
+  "tipo": "tradicional",
+  "nota": "As duas pontas são convenções: o fim do Império Romano no Ocidente e a queda de Constantinopla. Outros usam 1492, ou simplesmente de 500 a 1500."
+ },
+ "resumo": "Mil anos entre a queda de Roma e a queda de Constantinopla, na Europa e fora dela.",
+ "texto": [
+  "O nome Idade Média foi criado por europeus que viam o período como um vazio entre Roma e o seu próprio tempo. Os historiadores de hoje rejeitam essa ideia, mas o nome ficou.",
+  "Ele faz sentido sobretudo para a Europa Ocidental. Aqui aparecem também o mundo islâmico, a China, o Japão, a África e a América dos mesmos séculos."
+ ],
+ "livros": [
+  "candido-silva-medieval",
+  "hourani-arabes",
+  "fauvelle-rinoceronte"
+ ],
+ "referencias": [
+  "medievalists-quando"
+ ],
+ "filhos": [
+  {
+   "id": "alta-idade-media",
+   "titulo": "Alta Idade Média",
+   "curto": "Alta Idade Média",
+   "data": {
+    "inicio": {
+     "ano": 476
+    },
+    "fim": {
+     "ano": 1000
+    },
+    "texto": "476 a 1000",
+    "tipo": "tradicional",
+    "nota": "O ano 1000 é um número redondo, usado aqui para dividir a era. Nada mudou de um dia para o outro."
+   },
+   "resumo": "Reinos novos no Ocidente, o Império no Oriente e o nascimento do islã.",
+   "texto": [
+    "Sem imperador no Ocidente, os francos ganham força, enquanto Constantinopla continua capital de um império. No século 7º surge o islã, que em cem anos chega da Arábia à Península Ibérica.",
+    "Longe dali, a dinastia Tang governa a China e cidades maias como Palenque erguem templos e gravam a própria história em pedra."
+   ],
+   "livros": [
+    "candido-silva-medieval",
+    "hourani-arabes"
+   ],
+   "referencias": [
+    "medievalists-quando",
+    "whe-islam-crono",
+    "whe-tang"
+   ],
+   "filhos": [
+    {
+     "id": "batismo-de-clovis",
+     "titulo": "Batismo de Clóvis, rei dos francos",
+     "curto": "Clóvis",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 496,
+       "mes": 12,
+       "dia": 25
+      },
+      "texto": "Natal de 496",
+      "tipo": "disputada",
+      "nota": "496 é a data mais repetida, mas 498 e 506 também são defendidas. O principal relato, de Gregório de Tours, é questionado por parte dos historiadores."
+     },
+     "resumo": "Um rei guerreiro adota o cristianismo católico.",
+     "texto": [
+      "Clóvis foi batizado em Reims pelo bispo Remígio. Segundo a tradição, 3 mil guerreiros seguiram o exemplo.",
+      "Outros povos germânicos eram cristãos arianos, uma corrente que a Igreja de Roma rejeitava. Ao escolher a mesma fé dos galo-romanos, Clóvis ganhou o apoio deles e facilitou a mistura dos dois povos."
+     ],
+     "livros": [],
+     "referencias": [
+      "ebsco-clovis",
+      "whe-clovis"
+     ]
+    },
+    {
+     "id": "codigo-de-justiniano",
+     "titulo": "Código de Justiniano",
+     "curto": "Código de Justiniano",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 529
+      },
+      "fim": {
+       "ano": 534
+      },
+      "texto": "529, com nova edição em 534",
+      "tipo": "documentada"
+     },
+     "resumo": "As leis romanas reunidas numa obra só.",
+     "texto": [
+      "O imperador Justiniano mandou juntar e organizar séculos de leis romanas. O Código saiu em 529 e foi reeditado em 534, a versão que chegou até nós. O Digesto e as Institutas são de 533.",
+      "A partir do século 11 o conjunto passou a ser estudado nas escolas europeias. Ele ainda influencia sistemas jurídicos ocidentais."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-corpus-juris",
+      "whe-justiniano"
+     ]
+    },
+    {
+     "id": "santa-sofia",
+     "titulo": "Consagração de Santa Sofia",
+     "curto": "Santa Sofia",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 537,
+       "mes": 12,
+       "dia": 27
+      },
+      "texto": "27 de dezembro de 537",
+      "tipo": "documentada"
+     },
+     "resumo": "A grande igreja de Constantinopla, erguida em cinco anos.",
+     "texto": [
+      "A igreja anterior foi destruída na Revolta de Nika, em 532. Justiniano mandou refazê-la com projeto de Antêmio de Trales e Isidoro de Mileto. A cúpula, com mais de 30 metros de largura, caiu em 558 e foi reconstruída.",
+      "O prédio virou mesquita sob os otomanos, museu na república turca e mesquita de novo em 2020."
+     ],
+     "livros": [],
+     "referencias": [
+      "ebsco-santa-sofia",
+      "whe-justiniano"
+     ]
+    },
+    {
+     "id": "peste-de-justiniano",
+     "titulo": "Peste de Justiniano",
+     "curto": "Peste de Justiniano",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 541
+      },
+      "fim": {
+       "ano": 542
+      },
+      "texto": "541 a 542",
+      "tipo": "documentada"
+     },
+     "resumo": "A primeira pandemia de peste bubônica atinge o Mediterrâneo.",
+     "texto": [
+      "A doença apareceu no Egito e chegou a Constantinopla em 542. Procópio falou em 10 mil mortos por dia na capital, número que historiadores de hoje acham exagerado.",
+      "O DNA de sepulturas confirmou a bactéria da peste, Yersinia pestis. Os surtos voltaram por cerca de dois séculos."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-peste-justiniano"
+     ]
+    },
+    {
+     "id": "regra-de-sao-bento",
+     "titulo": "Regra de São Bento",
+     "curto": "Regra de São Bento",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 547
+      },
+      "texto": "por volta de 547",
+      "tipo": "aproximada",
+      "nota": "O texto não traz data. Sabe-se que foi escrito em Monte Cassino, mosteiro fundado em 529, e uma das fontes o coloca no fim da vida de Bento."
+     },
+     "resumo": "Um manual de vida em comum para monges.",
+     "texto": [
+      "Em Monte Cassino, na Itália, Bento de Núrsia escreveu regras para o dia do mosteiro: oração, trabalho manual, leitura e obediência ao abade.",
+      "O texto virou o padrão dos mosteiros da Igreja ocidental, com o impulso de Carlos Magno e de seu filho."
+     ],
+     "livros": [],
+     "referencias": [
+      "hoi-sao-bento",
+      "ebsco-sao-bento"
+     ]
+    },
+    {
+     "id": "pakal-de-palenque",
+     "titulo": "Pakal assume o trono de Palenque",
+     "curto": "Pakal",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 615
+      },
+      "texto": "615",
+      "tipo": "documentada"
+     },
+     "resumo": "Um rei maia de 12 anos começa um reinado de 68.",
+     "texto": [
+      "K'inich Janaab' Pakal governou Palenque, no atual sul do México, até morrer, em 683. Os maias gravavam datas e feitos em pedra, e é por essas inscrições que conhecemos sua vida.",
+      "Ele encheu a cidade de monumentos. O mais famoso é o Templo das Inscrições, construído para ser seu túmulo."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-pakal"
+     ]
+    },
+    {
+     "id": "dinastia-tang",
+     "titulo": "Começa a dinastia Tang",
+     "curto": "Dinastia Tang",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 618
+      },
+      "texto": "618",
+      "tipo": "documentada"
+     },
+     "resumo": "Um general toma o poder e funda uma dinastia de quase 300 anos.",
+     "texto": [
+      "Li Yuan se rebelou contra a dinastia Sui e virou o imperador Gaozu. Ele corrigiu políticas que tinham causado abusos no governo anterior.",
+      "Com capital em Chang'an, os Tang governaram a China até 907. O tempo do imperador Xuanzong é lembrado como uma era de ouro."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-tang"
+     ]
+    },
+    {
+     "id": "hegira",
+     "titulo": "Hégira",
+     "curto": "Hégira",
+     "peso": 1,
+     "marco": 1,
+     "data": {
+      "inicio": {
+       "ano": 622
+      },
+      "texto": "622",
+      "tipo": "documentada"
+     },
+     "resumo": "Maomé vai de Meca para Medina, e o calendário islâmico começa.",
+     "texto": [
+      "Segundo a tradição islâmica, Maomé recebeu a primeira revelação em 610, em Meca. Em 622 ele e seus seguidores migraram para Medina, mudança chamada de Hégira.",
+      "O ano da migração virou o ano 1 do calendário islâmico."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "whe-islam-crono",
+      "teachmideast-islam"
+     ]
+    },
+    {
+     "id": "morte-de-maome",
+     "titulo": "Morte de Maomé",
+     "curto": "Morte de Maomé",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 632
+      },
+      "texto": "632",
+      "tipo": "documentada"
+     },
+     "resumo": "A comunidade muçulmana precisa escolher quem a lidera.",
+     "texto": [
+      "Maomé morreu em Medina, dois anos depois de tomar Meca, sem deixar um sucessor nomeado com clareza. Abu Bakr se tornou o primeiro califa.",
+      "Em 656 a disputa pela liderança levou à primeira guerra civil entre muçulmanos."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "whe-islam-crono",
+      "teachmideast-islam"
+     ]
+    },
+    {
+     "id": "jerusalem-muculmana",
+     "titulo": "Jerusalém passa ao domínio muçulmano",
+     "curto": "Jerusalém muçulmana",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 637
+      },
+      "fim": {
+       "ano": 638
+      },
+      "texto": "637 ou 638",
+      "tipo": "disputada",
+      "nota": "As fontes antigas dão 636, 637 ou 638. Os estudos acadêmicos tendem a preferir 638."
+     },
+     "resumo": "A cidade se rende ao califa Omar depois de um cerco.",
+     "texto": [
+      "Jerusalém era do Império Bizantino. O patriarca Sofrônio aceitou entregá-la, com a condição de que o próprio califa viesse receber a rendição.",
+      "O acordo garantiu aos cristãos o culto, em troca de um imposto. Os judeus puderam voltar a morar na cidade."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "wp-jerusalem-637"
+     ]
+    },
+    {
+     "id": "muculmanos-na-iberia",
+     "titulo": "Muçulmanos chegam à Península Ibérica",
+     "curto": "Al-Andalus",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 711
+      },
+      "texto": "711",
+      "tipo": "documentada"
+     },
+     "resumo": "Um exército vindo do norte da África derrota o rei visigodo.",
+     "texto": [
+      "Tariq ibn Ziyad atravessou o estreito em 711, talvez perto de Gibraltar, e venceu o rei Rodrigo. Em poucos anos quase toda a península mudou de mãos.",
+      "O último reino muçulmano da região, Granada, só caiu em 1492."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "nwe-hispania"
+     ]
+    },
+    {
+     "id": "batalha-de-poitiers",
+     "titulo": "Batalha de Poitiers",
+     "curto": "Poitiers",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 732,
+       "mes": 10
+      },
+      "texto": "outubro de 732",
+      "tipo": "disputada",
+      "nota": "A data tradicional é 10 de outubro de 732. Alguns historiadores defendem outubro de 733."
+     },
+     "resumo": "Carlos Martel vence um exército do Califado Omíada.",
+     "texto": [
+      "Entre Tours e Poitiers, os francos derrotaram as tropas de Abd al-Rahman al-Ghafiqi, governador de Al-Andalus, que morreu na luta.",
+      "Durante muito tempo a batalha foi vista como o momento que salvou a Europa cristã. Muitos historiadores de hoje a tratam como a derrota de uma grande incursão, com peso menor."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-poitiers",
+      "lumen-carolingios"
+     ]
+    },
+    {
+     "id": "fundacao-de-bagda",
+     "titulo": "Fundação de Bagdá",
+     "curto": "Bagdá",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 762
+      },
+      "texto": "762",
+      "tipo": "documentada"
+     },
+     "resumo": "Os abássidas constroem uma capital redonda às margens do Tigre.",
+     "texto": [
+      "O califa Al-Mansur escolheu o lugar e as obras começaram em 762. O centro do governo ficava dentro de um enorme recinto circular, com muralha dupla.",
+      "Nos dois primeiros séculos, Bagdá foi a capital cultural e econômica do mundo islâmico."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "smart-bagda",
+      "whe-islam-crono"
+     ]
+    },
+    {
+     "id": "ataque-a-lindisfarne",
+     "titulo": "Vikings atacam Lindisfarne",
+     "curto": "Vikings",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 793,
+       "mes": 6,
+       "dia": 8
+      },
+      "texto": "8 de junho de 793",
+      "tipo": "documentada"
+     },
+     "resumo": "Um mosteiro inglês é saqueado e a notícia assusta a Europa.",
+     "texto": [
+      "Homens vindos do mar saquearam a igreja de São Cuteberto, numa ilha do norte da Inglaterra. O erudito Alcuíno viu no ataque um castigo pelos pecados do reino.",
+      "Já houvera um desembarque violento em 789, mas foi Lindisfarne que marcou época. Os ataques cresceram, e por volta de 870 começou a conquista de reinos ingleses pelos dinamarqueses."
+     ],
+     "livros": [],
+     "referencias": [
+      "eh-lindisfarne"
+     ]
+    },
+    {
+     "id": "coroacao-de-carlos-magno",
+     "titulo": "Carlos Magno é coroado imperador",
+     "curto": "Carlos Magno",
+     "peso": 1,
+     "marco": 4,
+     "data": {
+      "inicio": {
+       "ano": 800,
+       "mes": 12,
+       "dia": 25
+      },
+      "texto": "25 de dezembro de 800",
+      "tipo": "documentada"
+     },
+     "resumo": "No Natal, o papa faz do rei dos francos um imperador.",
+     "texto": [
+      "Leão III coroou Carlos Magno na antiga basílica de São Pedro, em Roma, com o título de imperador dos romanos.",
+      "A cerimônia criou um precedente: papas coroando imperadores. Depois da morte dele, em 814, o império entrou em declínio e se dividiu."
+     ],
+     "livros": [
+      "candido-silva-medieval"
+     ],
+     "referencias": [
+      "lumen-carolingios"
+     ]
+    },
+    {
+     "id": "tratado-de-verdun",
+     "titulo": "Tratado de Verdun",
+     "curto": "Verdun",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 843
+      },
+      "texto": "843",
+      "tipo": "documentada"
+     },
+     "resumo": "Três herdeiros de Carlos Magno dividem o império.",
+     "texto": [
+      "Carlos ficou com o oeste, Luís, o Germânico, com o leste, e Lotário com uma faixa no meio, do norte da Itália ao mar do Norte.",
+      "França e Alemanha ainda não existiam, mas a divisão entre oeste e leste durou. O reino do meio logo se desfez."
+     ],
+     "livros": [],
+     "referencias": [
+      "ebsco-verdun",
+      "lumen-carolingios"
+     ]
+    },
+    {
+     "id": "sutra-do-diamante",
+     "titulo": "Sutra do Diamante impresso",
+     "curto": "Sutra do Diamante",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 868,
+       "mes": 5,
+       "dia": 11
+      },
+      "texto": "11 de maio de 868",
+      "tipo": "documentada"
+     },
+     "resumo": "O livro impresso mais antigo com data conhecida.",
+     "texto": [
+      "O rolo chinês diz no fim quem o encomendou e quando: Wang Jie, em nome dos pais, para distribuição gratuita. É um texto budista.",
+      "Foi achado em 1900 numa caverna lacrada perto de Dunhuang, na China, e hoje está na Biblioteca Britânica."
+     ],
+     "livros": [],
+     "referencias": [
+      "oxford-diamante"
+     ]
+    },
+    {
+     "id": "coroacao-de-oto",
+     "titulo": "Oto I é coroado imperador",
+     "curto": "Oto I",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 962,
+       "mes": 2,
+       "dia": 2
+      },
+      "texto": "2 de fevereiro de 962",
+      "tipo": "documentada"
+     },
+     "resumo": "Um rei germânico recebe a coroa imperial em troca de ajuda ao papa.",
+     "texto": [
+      "João XII precisava de proteção contra Berengário, seu rival na Itália. Oto o ajudou e foi coroado imperador.",
+      "Os historiadores costumam tratá-lo como o primeiro imperador do Sacro Império. Mais tarde ele mesmo escolheu papas."
+     ],
+     "livros": [],
+     "referencias": [
+      "ht-oto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "idade-media-central",
+   "titulo": "Idade Média Central",
+   "curto": "Idade Média Central",
+   "data": {
+    "inicio": {
+     "ano": 1000
+    },
+    "fim": {
+     "ano": 1300
+    },
+    "texto": "1000 a 1300",
+    "tipo": "tradicional",
+    "nota": "Os anos 1000 e 1300 são números redondos, usados aqui para dividir a era."
+   },
+   "resumo": "Cruzadas, catedrais, universidades e o império dos mongóis.",
+   "texto": [
+    "Na Europa surgem universidades e catedrais, e os papas convocam cruzadas para tomar Jerusalém. A cidade troca de mãos mais de uma vez.",
+    "Na Ásia, o Khmer ergue Angkor Wat, o Japão passa a ser governado por xoguns e os mongóis criam o maior império contínuo por terra visto até então."
+   ],
+   "livros": [
+    "candido-silva-medieval",
+    "weatherford-gengis"
+   ],
+   "referencias": [
+    "medievalists-quando",
+    "whe-primeira-cruzada",
+    "whe-mongois"
+   ],
+   "filhos": [
+    {
+     "id": "nordicos-na-america",
+     "titulo": "Nórdicos na América",
+     "curto": "Vikings na América",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1021
+      },
+      "texto": "1021",
+      "tipo": "documentada"
+     },
+     "resumo": "Madeira cortada no Canadá prova a presença europeia, quase 500 anos antes de Colombo.",
+     "texto": [
+      "Em L'Anse aux Meadows, na ilha da Terra Nova, pesquisadores estudaram três peças de madeira cortadas com metal. Uma tempestade solar de 992 deixou marca nos anéis das árvores, e a contagem levou a 1021.",
+      "É o ano mais antigo confirmado de europeus nas Américas. A estadia parece ter sido curta."
+     ],
+     "livros": [],
+     "referencias": [
+      "groningen-1021"
+     ]
+    },
+    {
+     "id": "tipos-moveis-de-bi-sheng",
+     "titulo": "Bi Sheng inventa os tipos móveis",
+     "curto": "Tipos móveis",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1041
+      },
+      "fim": {
+       "ano": 1048
+      },
+      "texto": "entre 1041 e 1048",
+      "tipo": "aproximada",
+      "nota": "A única fonte sobre a invenção é um livro de Shen Kuo, escrito décadas depois."
+     },
+     "resumo": "Na China, letras de argila que podem ser reaproveitadas.",
+     "texto": [
+      "Bi Sheng fazia um tipo de argila cozida para cada caractere e os montava numa placa de ferro. Segundo Shen Kuo, o método era lento para poucas cópias e muito rápido para centenas.",
+      "Na China a impressão com blocos inteiros de madeira continuou sendo a mais usada."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-bi-sheng",
+      "hoi-bi-sheng"
+     ]
+    },
+    {
+     "id": "cisma-do-oriente",
+     "titulo": "Cisma do Oriente",
+     "curto": "Cisma do Oriente",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1054,
+       "mes": 7,
+       "dia": 16
+      },
+      "texto": "16 de julho de 1054",
+      "tipo": "tradicional",
+      "nota": "O dia é usado por tradição para marcar a separação. O papa já tinha morrido, e alguns historiadores acham que a excomunhão nem era válida."
+     },
+     "resumo": "As igrejas de Roma e de Constantinopla rompem.",
+     "texto": [
+      "O cardeal Humberto deixou no altar de Santa Sofia uma bula que excomungava o patriarca Miguel Cerulário. Ele não sabia que o papa Leão IX tinha morrido em abril.",
+      "A data costuma marcar a separação entre a Igreja Católica e a Igreja Ortodoxa."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-humberto"
+     ]
+    },
+    {
+     "id": "batalha-de-hastings",
+     "titulo": "Batalha de Hastings",
+     "curto": "Hastings",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1066,
+       "mes": 10,
+       "dia": 14
+      },
+      "texto": "14 de outubro de 1066",
+      "tipo": "documentada"
+     },
+     "resumo": "Um duque da Normandia conquista a Inglaterra.",
+     "texto": [
+      "Guilherme derrotou e matou o rei Haroldo II. No Natal do mesmo ano foi coroado em Westminster.",
+      "A nobreza normanda tomou o lugar da anglo-saxã e ergueu castelos por todo o reino. A Inglaterra ficou mais ligada à França."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-hastings"
+     ]
+    },
+    {
+     "id": "universidade-de-bolonha",
+     "titulo": "Universidade de Bolonha",
+     "curto": "Bolonha",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1088
+      },
+      "texto": "1088",
+      "tipo": "tradicional",
+      "nota": "O ano foi fixado no século 19 para comemorar os 800 anos da escola. A própria universidade diz que é uma convenção."
+     },
+     "resumo": "Uma escola livre que cresceu até virar universidade.",
+     "texto": [
+      "A escola de Bolonha não foi fundada por um rei nem por um papa. Nasceu da iniciativa de estudantes que procuravam mestres, entre eles Irnério.",
+      "Como não há documento de fundação, 1088 é uma data simbólica."
+     ],
+     "livros": [],
+     "referencias": [
+      "unibo-historia"
+     ]
+    },
+    {
+     "id": "primeira-cruzada",
+     "titulo": "Primeira Cruzada",
+     "curto": "Primeira Cruzada",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1095,
+       "mes": 11,
+       "dia": 27
+      },
+      "fim": {
+       "ano": 1099
+      },
+      "texto": "1095 a 1099",
+      "tipo": "documentada",
+      "nota": "Há quem estenda a cruzada até 1102, com as expedições que vieram depois da tomada de Jerusalém."
+     },
+     "resumo": "O papa chama à guerra, e um exército cristão chega a Jerusalém.",
+     "texto": [
+      "Os turcos seljúcidas avançavam sobre o Império Bizantino, e o imperador Aleixo I pediu ajuda. Em 27 de novembro de 1095, em Clermont, o papa Urbano II convocou os cristãos.",
+      "Os vencedores criaram estados próprios no Oriente Médio. Outras cruzadas vieram nos dois séculos seguintes, e a maioria fracassou."
+     ],
+     "livros": [
+      "candido-silva-medieval"
+     ],
+     "referencias": [
+      "whe-primeira-cruzada"
+     ],
+     "filhos": [
+      {
+       "id": "tomada-de-jerusalem",
+       "titulo": "Cruzados tomam Jerusalém",
+       "curto": "Tomada de Jerusalém",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": 1099,
+         "mes": 7,
+         "dia": 15
+        },
+        "texto": "15 de julho de 1099",
+        "tipo": "documentada"
+       },
+       "resumo": "A cidade cai e os moradores são massacrados.",
+       "texto": [
+        "Os cruzados mataram muçulmanos e judeus dentro da cidade. Os números de 10 mil ou 75 mil mortos são tidos como exagero. Uma fonte muçulmana da época fala em 3 mil.",
+        "Godofredo de Bulhão, que liderou o ataque, passou a governar Jerusalém."
+       ],
+       "livros": [],
+       "referencias": [
+        "whe-primeira-cruzada"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "angkor-wat",
+     "titulo": "Construção de Angkor Wat",
+     "curto": "Angkor Wat",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1113
+      },
+      "fim": {
+       "ano": 1150
+      },
+      "texto": "entre 1113 e 1150",
+      "tipo": "aproximada"
+     },
+     "resumo": "Um rei do Khmer ergue um templo de proporções enormes.",
+     "texto": [
+      "Suryavarman II mandou construí-lo no atual Camboja, dedicado ao deus hindu Vishnu. O conjunto ocupa mais de 160 hectares e a torre central tem 65 metros.",
+      "Mais tarde o lugar virou templo budista."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-angkor-wat"
+     ]
+    },
+    {
+     "id": "portugal-vira-reino",
+     "titulo": "Portugal vira reino",
+     "curto": "Portugal vira reino",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1143
+      },
+      "texto": "1143",
+      "tipo": "tradicional",
+      "nota": "Não há um dia único. Afonso Henriques venceu em Ourique em 1139, fez a paz com Leão em 1143 e só em 1179 o papa o reconheceu como rei."
+     },
+     "resumo": "Afonso Henriques se separa de Leão e funda uma dinastia.",
+     "texto": [
+      "Em 1128 Afonso venceu as tropas que apoiavam a própria mãe. O Tratado de Zamora, em 1143, selou a paz com seu primo, o rei de Leão.",
+      "Em 1147 tomou Lisboa dos muçulmanos, com ajuda de cruzados. O papa Alexandre III o reconheceu como rei em 1179."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-portugal-medieval"
+     ]
+    },
+    {
+     "id": "notre-dame-de-paris",
+     "titulo": "Começa a Notre-Dame de Paris",
+     "curto": "Notre-Dame",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1163
+      },
+      "texto": "1163",
+      "tipo": "documentada",
+      "nota": "O site da catedral também cita 1160 como começo das obras. 1163 é o ano da primeira pedra."
+     },
+     "resumo": "A primeira pedra de uma obra que levou gerações.",
+     "texto": [
+      "O bispo Maurício de Sully iniciou a catedral. A maior parte estava pronta por volta de 1260, e os retoques foram até 1345.",
+      "Um incêndio destruiu a agulha e o telhado em 2019. A catedral reabriu em dezembro de 2024."
+     ],
+     "livros": [],
+     "referencias": [
+      "ndp-construtores",
+      "wp-notre-dame"
+     ]
+    },
+    {
+     "id": "saladino-toma-jerusalem",
+     "titulo": "Saladino toma Jerusalém",
+     "curto": "Saladino",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1187,
+       "mes": 10,
+       "dia": 2
+      },
+      "texto": "2 de outubro de 1187",
+      "tipo": "documentada"
+     },
+     "resumo": "Depois de 88 anos, a cidade volta ao domínio muçulmano.",
+     "texto": [
+      "Saladino venceu os cristãos em Hattin, em julho, e entrou em Jerusalém em outubro. Os moradores tiveram 40 dias para pagar resgate, e cerca de 15 mil pessoas foram escravizadas.",
+      "A notícia abalou a Europa e levou à Terceira Cruzada, que não recuperou a cidade."
+     ],
+     "livros": [
+      "hourani-arabes"
+     ],
+     "referencias": [
+      "whe-saladino"
+     ]
+    },
+    {
+     "id": "xogunato-de-kamakura",
+     "titulo": "Yoritomo vira xogum",
+     "curto": "Xogum",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1192
+      },
+      "texto": "1192",
+      "tipo": "documentada"
+     },
+     "resumo": "No Japão, o poder passa aos chefes militares.",
+     "texto": [
+      "Minamoto no Yoritomo venceu o clã Taira em 1185 e recebeu o título de xogum em 1192. O imperador continuou acima dele no papel, mas na prática era o contrário.",
+      "O governo de Kamakura durou até 1333 e resistiu a duas invasões mongóis."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-kamakura"
+     ]
+    },
+    {
+     "id": "saque-de-constantinopla",
+     "titulo": "Quarta Cruzada saqueia Constantinopla",
+     "curto": "Quarta Cruzada",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1204,
+       "mes": 4,
+       "dia": 12
+      },
+      "texto": "12 de abril de 1204",
+      "tipo": "documentada"
+     },
+     "resumo": "Cruzados atacam a maior cidade cristã do Oriente.",
+     "texto": [
+      "O exército entrou pelas muralhas do porto e saqueou a cidade por três dias. Veneza, que participava da expedição, tinha interesse em derrubar uma rival no comércio.",
+      "O Império Bizantino foi restaurado em 1261, bem mais fraco."
+     ],
+     "livros": [
+      "crowley-1453"
+     ],
+     "referencias": [
+      "whe-saque-1204"
+     ]
+    },
+    {
+     "id": "gengis-khan",
+     "titulo": "Gengis Khan une os mongóis",
+     "curto": "Gengis Khan",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": 1206
+      },
+      "texto": "1206",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma assembleia de chefes escolhe Temujin como líder supremo.",
+     "texto": [
+      "Temujin uniu as tribos da estepe e recebeu o título de Gengis Khan, algo como líder universal. Adotou uma escrita para o mongol, um código de leis e um correio a cavalo.",
+      "Suas campanhas mataram um número enorme de pessoas. Ele morreu em 1227, e os sucessores levaram o império do mar Negro à Coreia."
+     ],
+     "livros": [
+      "weatherford-gengis"
+     ],
+     "referencias": [
+      "whe-gengis",
+      "whe-mongois"
+     ]
+    },
+    {
+     "id": "magna-carta",
+     "titulo": "Magna Carta",
+     "curto": "Magna Carta",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1215,
+       "mes": 6,
+       "dia": 15
+      },
+      "texto": "15 de junho de 1215",
+      "tipo": "documentada"
+     },
+     "resumo": "Barões ingleses obrigam o rei a aceitar limites por escrito.",
+     "texto": [
+      "Pressionado por uma revolta, o rei João selou o documento em Runnymede. O Parlamento britânico o descreve como o primeiro a pôr por escrito que o rei não está acima da lei.",
+      "A carta protegia sobretudo os barões, e o papa a anulou pouco mais de dois meses depois. Reeditada a partir de 1216, acabou virando símbolo de direitos."
+     ],
+     "livros": [],
+     "referencias": [
+      "uea-magna-carta",
+      "parl-magna-carta",
+      "bl-magna-carta"
+     ]
+    },
+    {
+     "id": "queda-de-bagda",
+     "titulo": "Mongóis tomam Bagdá",
+     "curto": "Queda de Bagdá",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1258,
+       "mes": 2,
+       "dia": 10
+      },
+      "texto": "10 de fevereiro de 1258",
+      "tipo": "documentada"
+     },
+     "resumo": "Hulagu, neto de Gengis Khan, acaba com o califado abássida.",
+     "texto": [
+      "A cidade se rendeu depois de poucos dias de ataque e foi saqueada por cerca de uma semana. O próprio Hulagu falou em 200 mil mortos, mas o total é desconhecido. O califa foi executado.",
+      "A queda costuma ser vista como o fim da era de ouro do islã. Pesquisas recentes acham o corte exagerado: grandes bibliotecas reabriram em dois anos."
+     ],
+     "livros": [
+      "hourani-arabes",
+      "weatherford-gengis"
+     ],
+     "referencias": [
+      "wp-queda-bagda",
+      "whe-mongois"
+     ]
+    },
+    {
+     "id": "viagem-de-marco-polo",
+     "titulo": "Viagem de Marco Polo",
+     "curto": "Marco Polo",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1271
+      },
+      "fim": {
+       "ano": 1295
+      },
+      "texto": "1271 a 1295",
+      "tipo": "documentada"
+     },
+     "resumo": "Um veneziano de 17 anos parte para a China e volta 24 anos depois.",
+     "texto": [
+      "Marco viajou com o pai e o tio até a corte de Kublai Khan, onde ficou cerca de 17 anos. De volta, foi preso pelos genoveses e contou suas viagens a um colega de cela, Rustichello de Pisa.",
+      "Muitos leitores duvidaram do livro. Vários detalhes foram depois confirmados por fontes chinesas e pela arqueologia."
+     ],
+     "livros": [
+      "weatherford-gengis"
+     ],
+     "referencias": [
+      "whe-marco-polo"
+     ]
+    },
+    {
+     "id": "comeco-dos-otomanos",
+     "titulo": "Começo dos otomanos",
+     "curto": "Otomanos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1299
+      },
+      "texto": "por volta de 1299",
+      "tipo": "tradicional",
+      "nota": "Não sobrou nenhum texto do tempo de Osman, e os relatos otomanos surgiram cerca de cem anos depois. 1299 é o ano mais citado para o início do reinado, e há quem prefira 1302."
+     },
+     "resumo": "Osman lidera um pequeno principado na borda do Império Bizantino.",
+     "texto": [
+      "Osman era um entre vários chefes turcos da Anatólia. Por volta de 1299 já podia deixar de pagar tributo aos senhores da região, e em 1302 venceu os bizantinos em Bafeu.",
+      "Um século e meio depois, seus descendentes tomariam Constantinopla."
+     ],
+     "livros": [
+      "crowley-1453"
+     ],
+     "referencias": [
+      "ebsco-osman",
+      "wp-osman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "baixa-idade-media",
+   "titulo": "Baixa Idade Média",
+   "curto": "Baixa Idade Média",
+   "data": {
+    "inicio": {
+     "ano": 1300
+    },
+    "fim": {
+     "ano": 1453
+    },
+    "texto": "1300 a 1453",
+    "tipo": "tradicional",
+    "nota": "1300 é um número redondo. 1453, ano da queda de Constantinopla, é um dos finais tradicionais da Idade Média. Outros preferem 1492."
+   },
+   "resumo": "Peste e guerra na Europa, impérios em ascensão na África e na América.",
+   "texto": [
+    "A peste mata dezenas de milhões de europeus, França e Inglaterra guerreiam por mais de um século e a Igreja chega a ter três papas ao mesmo tempo.",
+    "No mesmo período o Mali é famoso pelo ouro, os mexicas fundam Tenochtitlán, os incas constroem Machu Picchu e frotas chinesas chegam à África."
+   ],
+   "livros": [
+    "candido-silva-medieval",
+    "tuchman-espelho",
+    "fauvelle-rinoceronte"
+   ],
+   "referencias": [
+    "medievalists-quando",
+    "whe-peste-negra",
+    "whe-mansa-musa"
+   ],
+   "filhos": [
+    {
+     "id": "grande-zimbabue",
+     "titulo": "Auge do Grande Zimbábue",
+     "curto": "Grande Zimbábue",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1300
+      },
+      "fim": {
+       "ano": 1450
+      },
+      "texto": "por volta de 1300 a 1450",
+      "tipo": "aproximada"
+     },
+     "resumo": "Uma cidade de pedra no sul da África vive do ouro.",
+     "texto": [
+      "Os xonas ergueram grandes muralhas de pedra e chegaram a cerca de 18 mil moradores. O ouro e o marfim seguiam para os portos do oceano Índico, de onde vinha até porcelana chinesa.",
+      "A cidade perdeu força no século 15, talvez pelo fim do ouro, por secas ou pelo desgaste da terra."
+     ],
+     "livros": [
+      "fauvelle-rinoceronte"
+     ],
+     "referencias": [
+      "whe-grande-zimbabue"
+     ]
+    },
+    {
+     "id": "divina-comedia",
+     "titulo": "Dante termina a Divina Comédia",
+     "curto": "Divina Comédia",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1321
+      },
+      "texto": "por volta de 1321",
+      "tipo": "aproximada",
+      "nota": "Os anos exatos da escrita não são certos. As propostas vão de 1304 a 1319 e de cerca de 1308 a 1321."
+     },
+     "resumo": "Uma viagem pelo Inferno, Purgatório e Paraíso, escrita no exílio.",
+     "texto": [
+      "Dante foi expulso de Florença em 1302 e escreveu o poema longe da cidade. São cem cantos, em que Virgílio e depois Beatriz guiam o autor pelo outro mundo.",
+      "Ele escolheu a língua falada na Toscana, e não o latim. Isso ajudou a fazer dela a base do italiano."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-divina-comedia",
+      "whe-dante"
+     ]
+    },
+    {
+     "id": "mansa-musa-em-meca",
+     "titulo": "Mansa Musa viaja a Meca",
+     "curto": "Mansa Musa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1324
+      },
+      "texto": "1324",
+      "tipo": "documentada"
+     },
+     "resumo": "O rei do Mali distribui tanto ouro no Cairo que derruba o preço.",
+     "texto": [
+      "Mansa Musa, governante muçulmano do Mali, fez a peregrinação com uma comitiva enorme e camelos carregados de ouro. No Cairo, o dinar perdeu cerca de 20% do valor.",
+      "Na volta ele levou eruditos e livros e mandou construir mesquitas em Gao e Tombuctu. A viagem espalhou a fama da riqueza do Mali."
+     ],
+     "livros": [
+      "fauvelle-rinoceronte"
+     ],
+     "referencias": [
+      "whe-mansa-musa"
+     ]
+    },
+    {
+     "id": "fundacao-de-tenochtitlan",
+     "titulo": "Fundação de Tenochtitlán",
+     "curto": "Tenochtitlán",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1325
+      },
+      "texto": "1325",
+      "tipo": "tradicional",
+      "nota": "As fontes dão vários anos, e 1325 é o mais aceito. Há quem use 1345. O dia 13 de março foi escolhido em 1925, para a festa dos 600 anos."
+     },
+     "resumo": "Os mexicas constroem uma cidade no meio de um lago.",
+     "texto": [
+      "Segundo a lenda, o deus Huitzilopochtli indicou o lugar com uma águia pousada num cacto, devorando uma serpente. Ilhotas do lago já eram habitadas antes.",
+      "A cidade virou a capital dos astecas e passou de 200 mil moradores, segundo as estimativas mais comuns. Caiu diante dos espanhóis em 1521, e a Cidade do México foi feita por cima dela."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-tenochtitlan",
+      "whe-tenochtitlan",
+      "jpost-tenochtitlan"
+     ]
+    },
+    {
+     "id": "guerra-dos-cem-anos",
+     "titulo": "Guerra dos Cem Anos",
+     "curto": "Guerra dos Cem Anos",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1337
+      },
+      "fim": {
+       "ano": 1453
+      },
+      "texto": "1337 a 1453",
+      "tipo": "documentada"
+     },
+     "resumo": "Inglaterra e França lutam, com pausas, por 116 anos.",
+     "texto": [
+      "O rei inglês Eduardo III dizia ter direito à coroa da França por parte de mãe, e os dois reinos disputavam a Gasconha. Houve longos períodos de paz no meio.",
+      "A França venceu. A Inglaterra ficou só com Calais, e os dois reinos saíram com um sentimento nacional mais forte."
+     ],
+     "livros": [
+      "tuchman-espelho"
+     ],
+     "referencias": [
+      "whe-cem-anos"
+     ],
+     "filhos": [
+      {
+       "id": "batalha-de-crecy",
+       "titulo": "Batalha de Crécy",
+       "curto": "Crécy",
+       "peso": 4,
+       "data": {
+        "inicio": {
+         "ano": 1346,
+         "mes": 8,
+         "dia": 26
+        },
+        "texto": "26 de agosto de 1346",
+        "tipo": "documentada"
+       },
+       "resumo": "Arqueiros ingleses derrotam um exército francês maior.",
+       "texto": [
+        "Um bom arqueiro com arco longo atirava cerca de 15 flechas por minuto, bem mais que os besteiros do lado francês. As perdas francesas foram muito maiores.",
+        "No ano seguinte os ingleses tomaram Calais."
+       ],
+       "livros": [
+        "tuchman-espelho"
+       ],
+       "referencias": [
+        "whe-crecy"
+       ]
+      },
+      {
+       "id": "batalha-de-azincourt",
+       "titulo": "Batalha de Azincourt",
+       "curto": "Azincourt",
+       "peso": 4,
+       "data": {
+        "inicio": {
+         "ano": 1415,
+         "mes": 10,
+         "dia": 25
+        },
+        "texto": "25 de outubro de 1415",
+        "tipo": "documentada"
+       },
+       "resumo": "Lama, flechas e uma vitória improvável de Henrique V.",
+       "texto": [
+        "Os ingleses eram talvez 7 mil contra 20 mil ou mais. O campo recém-arado e encharcado travou os cavaleiros franceses.",
+        "Em 1420, pelo Tratado de Troyes, Henrique V foi reconhecido herdeiro da coroa francesa. Ele morreu em 1422, antes de herdá-la."
+       ],
+       "livros": [],
+       "referencias": [
+        "whe-azincourt"
+       ]
+      },
+      {
+       "id": "joana-darc-em-orleans",
+       "titulo": "Joana d'Arc em Orléans",
+       "curto": "Joana d'Arc",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": 1429,
+         "mes": 5,
+         "dia": 8
+        },
+        "texto": "8 de maio de 1429",
+        "tipo": "documentada"
+       },
+       "resumo": "O cerco inglês é levantado e a guerra muda de rumo.",
+       "texto": [
+        "Camponesa de 17 anos, Joana dizia ouvir santos que a mandavam expulsar os ingleses. Ela entrou em Orléans no fim de abril, e em pouco mais de uma semana os ingleses foram embora.",
+        "Capturada em 1430, foi queimada em Rouen em 30 de maio de 1431."
+       ],
+       "livros": [],
+       "referencias": [
+        "ebsco-joana",
+        "whe-cem-anos"
+       ]
+      },
+      {
+       "id": "batalha-de-castillon",
+       "titulo": "Batalha de Castillon",
+       "curto": "Castillon",
+       "peso": 4,
+       "data": {
+        "inicio": {
+         "ano": 1453,
+         "mes": 7,
+         "dia": 17
+        },
+        "texto": "17 de julho de 1453",
+        "tipo": "documentada"
+       },
+       "resumo": "Canhões franceses encerram a guerra.",
+       "texto": [
+        "O exército inglês de John Talbot avançou contra um acampamento protegido por até 300 peças de artilharia. Talbot morreu na batalha.",
+        "Em outubro os franceses retomaram Bordeaux. Castillon é considerada a última batalha da guerra."
+       ],
+       "livros": [],
+       "referencias": [
+        "wp-castillon",
+        "whe-cem-anos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "peste-negra",
+     "titulo": "Peste Negra",
+     "curto": "Peste Negra",
+     "peso": 1,
+     "marco": 2,
+     "data": {
+      "inicio": {
+       "ano": 1347
+      },
+      "fim": {
+       "ano": 1352
+      },
+      "texto": "1347 a 1352",
+      "tipo": "documentada"
+     },
+     "resumo": "Em cinco anos morre cerca de um terço dos europeus nas áreas atingidas.",
+     "texto": [
+      "A doença veio da Ásia pelo mar Negro e entrou na Europa por navios genoveses que chegaram à Sicília. As estimativas falam em 25 a 30 milhões de mortos na Europa, e os totais são incertos.",
+      "Com menos gente para trabalhar, os salários subiram e a servidão enfraqueceu. Judeus foram acusados sem motivo e atacados, e milhares fugiram para a Polônia."
+     ],
+     "livros": [
+      "tuchman-espelho"
+     ],
+     "referencias": [
+      "whe-peste-negra"
+     ]
+    },
+    {
+     "id": "cisma-do-ocidente",
+     "titulo": "Cisma do Ocidente",
+     "curto": "Cisma do Ocidente",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1378
+      },
+      "fim": {
+       "ano": 1417
+      },
+      "texto": "1378 a 1417",
+      "tipo": "documentada"
+     },
+     "resumo": "Dois papas, depois três, ao mesmo tempo.",
+     "texto": [
+      "Os cardeais elegeram Urbano VI em Roma, se arrependeram e escolheram Clemente VII, que ficou em Avignon. Cada reino apoiou um lado. Em 1409 um concílio em Pisa tentou resolver e criou um terceiro papa.",
+      "O Concílio de Constança encerrou a disputa ao eleger Martinho V em 1417."
+     ],
+     "livros": [
+      "tuchman-espelho"
+     ],
+     "referencias": [
+      "lumen-cisma"
+     ]
+    },
+    {
+     "id": "batalha-de-aljubarrota",
+     "titulo": "Batalha de Aljubarrota",
+     "curto": "Aljubarrota",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1385,
+       "mes": 8,
+       "dia": 14
+      },
+      "texto": "14 de agosto de 1385",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal derrota Castela e garante a independência.",
+     "texto": [
+      "O rei D. Fernando morreu em 1383, e sua única filha era casada com o rei de Castela. Parte dos portugueses preferiu D. João, Mestre de Avis, e Castela invadiu.",
+      "Comandados por ele e por Nuno Álvares Pereira, os portugueses venceram. O rei de Castela fugiu, e a dinastia de Avis se firmou."
+     ],
+     "livros": [],
+     "referencias": [
+      "infopedia-aljubarrota",
+      "wp-portugal-medieval"
+     ]
+    },
+    {
+     "id": "viagens-de-zheng-he",
+     "titulo": "Viagens de Zheng He",
+     "curto": "Zheng He",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1405
+      },
+      "fim": {
+       "ano": 1433
+      },
+      "texto": "1405 a 1433",
+      "tipo": "documentada"
+     },
+     "resumo": "Sete expedições chinesas pelo oceano Índico.",
+     "texto": [
+      "A primeira frota tinha 317 navios e pelo menos 20 mil pessoas. As viagens passaram pelo sudeste da Ásia, pela Índia e pela Arábia e chegaram à costa leste da África.",
+      "Zheng He morreu na sétima viagem. O imperador encerrou as expedições, que custavam mais do que rendiam."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-zheng-he"
+     ]
+    },
+    {
+     "id": "conquista-de-ceuta",
+     "titulo": "Portugueses tomam Ceuta",
+     "curto": "Ceuta",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1415,
+       "mes": 8,
+       "dia": 21
+      },
+      "texto": "21 de agosto de 1415",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal conquista uma cidade no norte da África.",
+     "texto": [
+      "D. João I comandou a frota, com os filhos D. Duarte e D. Henrique à frente do ataque. A cidade ajudava a controlar o estreito de Gibraltar.",
+      "A data costuma ser usada como começo da expansão portuguesa. Ceuta passou à Espanha em 1668."
+     ],
+     "livros": [],
+     "referencias": [
+      "eve-ceuta",
+      "wp-ceuta"
+     ]
+    },
+    {
+     "id": "machu-picchu",
+     "titulo": "Machu Picchu começa a ser usada",
+     "curto": "Machu Picchu",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1420
+      },
+      "texto": "por volta de 1420",
+      "tipo": "aproximada",
+      "nota": "Os textos coloniais sugeriam uma data depois de 1440. Um estudo de 2021, com carbono 14 em restos de 26 pessoas, recuou para cerca de 1420."
+     },
+     "resumo": "Um estudo de 2021 mostra que ela é mais antiga do que se pensava.",
+     "texto": [
+      "O lugar costuma ser ligado ao imperador inca Pachacuti, que segundo os textos coloniais tomou o poder em 1438. A nova data indica que sua ascensão pode ter começado antes.",
+      "Machu Picchu foi usada até cerca de 1530."
+     ],
+     "livros": [],
+     "referencias": [
+      "yale-machu-picchu"
+     ]
+    },
+    {
+     "id": "queda-de-constantinopla",
+     "titulo": "Queda de Constantinopla",
+     "curto": "Constantinopla cai",
+     "peso": 1,
+     "marco": 4,
+     "data": {
+      "inicio": {
+       "ano": 1453,
+       "mes": 5,
+       "dia": 29
+      },
+      "texto": "29 de maio de 1453",
+      "tipo": "documentada"
+     },
+     "resumo": "Os otomanos acabam com o que restava do Império Romano.",
+     "texto": [
+      "Mehmed II cercou a cidade em abril, com canhões capazes de lançar bolas de 500 quilos. Os defensores eram poucos milhares. O último imperador, Constantino XI, morreu no ataque final.",
+      "Constantinopla virou a capital otomana e Santa Sofia, uma mesquita. O ano é um dos marcos tradicionais do fim da Idade Média."
+     ],
+     "livros": [
+      "crowley-1453"
+     ],
+     "referencias": [
+      "whe-queda-1453",
+      "medievalists-quando"
+     ]
+    }
+   ]
+  }
+ ]
+}

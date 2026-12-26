@@ -1,0 +1,1209 @@
+{
+ "id": "antigo-oriente",
+ "titulo": "Antigo Oriente",
+ "natureza": "historia",
+ "data": {
+  "inicio": {
+   "ano": -3300
+  },
+  "fim": {
+   "ano": -330
+  },
+  "texto": "cerca de 3300 a 330 a.C.",
+  "tipo": "aproximada",
+  "nota": "As datas mais antigas são estimativas. No Egito, elas só são seguras a partir de 664 a.C."
+ },
+ "resumo": "Das primeiras tabuinhas de argila à queda do Império Persa.",
+ "texto": [
+  "Em três mil anos surgem a escrita, os primeiros impérios, leis escritas e o alfabeto. Os centros principais são a Mesopotâmia, entre os rios Tigre e Eufrates, e o Egito, no vale do Nilo.",
+  "Impérios sobem e caem um depois do outro. O último desta era é o persa, que acaba com Alexandre em 330 a.C."
+ ],
+ "livros": [
+  "liverani-antigo-oriente",
+  "kriwaczek-babilonia",
+  "desplancques-egito"
+ ],
+ "referencias": [
+  "whe-crono-mesopotamia",
+  "ucl-crono-egito"
+ ],
+ "filhos": [
+  {
+   "id": "primeiras-cidades",
+   "titulo": "Primeiras cidades",
+   "curto": "Primeiras cidades",
+   "data": {
+    "inicio": {
+     "ano": -3300
+    },
+    "fim": {
+     "ano": -2000
+    },
+    "texto": "cerca de 3300 a 2000 a.C.",
+    "tipo": "aproximada"
+   },
+   "resumo": "Cidades, escrita, pirâmides e os primeiros grandes reinos.",
+   "texto": [
+    "No sul da Mesopotâmia, cidades como Uruk e Ur crescem em volta dos templos. O Egito vira um reino só e ergue as pirâmides. No vale do Indo aparecem cidades planejadas."
+   ],
+   "livros": [
+    "liverani-antigo-oriente",
+    "kriwaczek-babilonia"
+   ],
+   "referencias": [
+    "whe-crono-mesopotamia",
+    "whe-crono-egito"
+   ],
+   "filhos": [
+    {
+     "id": "escrita-em-uruk",
+     "titulo": "A escrita nasce em Uruk",
+     "curto": "Escrita",
+     "peso": 1,
+     "marco": 1,
+     "data": {
+      "inicio": {
+       "ano": -3300
+      },
+      "texto": "por volta de 3300 a.C.",
+      "tipo": "aproximada",
+      "nota": "As tabuinhas mais antigas de Uruk são situadas entre cerca de 3350 e 3000 a.C."
+     },
+     "resumo": "Contas de grãos e animais, riscadas em argila.",
+     "texto": [
+      "Uruk, no sul do atual Iraque, era a maior cidade do seu tempo. Os templos precisavam controlar o que entrava e saía, e os primeiros sinais registram grãos, peixes e animais.",
+      "Os desenhos viraram marcas em forma de cunha, e daí vem o nome da escrita cuneiforme. O Egito criou seus hieróglifos na mesma época ou pouco depois."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "met-escrita",
+      "antiquity-escrita",
+      "getty-escrita"
+     ]
+    },
+    {
+     "id": "unificacao-do-egito",
+     "titulo": "Unificação do Egito",
+     "curto": "Egito unido",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -3100
+      },
+      "texto": "por volta de 3100 a.C.",
+      "tipo": "aproximada",
+      "nota": "Há fontes que preferem cerca de 3150 a.C."
+     },
+     "resumo": "O Alto e o Baixo Egito passam a ter um só rei.",
+     "texto": [
+      "A união costuma ser atribuída a Narmer, que aparece com as duas coroas numa placa de pedra famosa. A maioria dos estudiosos acha que ele é o Menes das listas antigas de reis, mas isso não é certo.",
+      "Também se discute se houve conquista ou um processo mais lento."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-narmer",
+      "ucl-crono-egito"
+     ]
+    },
+    {
+     "id": "piramide-de-djoser",
+     "titulo": "Pirâmide de degraus de Djoser",
+     "curto": "Djoser",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -2670
+      },
+      "texto": "por volta de 2670 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "A primeira pirâmide do Egito, em seis degraus.",
+     "texto": [
+      "O vizir Imhotep empilhou seis plataformas de pedra, uma menor que a outra, para o túmulo do rei Djoser em Saqqara. Com 62 metros, era a construção mais alta da época. Serviu de modelo para as pirâmides seguintes."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "whe-djoser"
+     ]
+    },
+    {
+     "id": "cidades-do-indo",
+     "titulo": "Cidades do vale do Indo",
+     "curto": "Vale do Indo",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -2600
+      },
+      "texto": "por volta de 2600 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Harappa e Mohenjo-daro, com ruas em grade e esgoto.",
+     "texto": [
+      "As duas cidades já floresciam nessa época, com ruas planejadas e rede de esgoto nas casas. A escrita do Indo ainda não foi decifrada, e não se sabe ao certo por que as cidades foram abandonadas."
+     ],
+     "referencias": [
+      "whe-indo"
+     ]
+    },
+    {
+     "id": "tumbas-reais-de-ur",
+     "titulo": "Tumbas reais de Ur",
+     "curto": "Tumbas de Ur",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -2600
+      },
+      "fim": {
+       "ano": -2500
+      },
+      "texto": "cerca de 2600 a 2500 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Ouro, lápis-lazúli e criados enterrados junto.",
+     "texto": [
+      "Entre cerca de 1.800 sepulturas de Ur, dezesseis eram tumbas de pedra cheias de objetos ricos. Uma delas pode ser da rainha Puabi. Soldados e servidoras foram enterrados com os mortos importantes.",
+      "O arqueólogo Leonard Woolley escavou a cidade a partir de 1922."
+     ],
+     "livros": [
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "met-ur"
+     ]
+    },
+    {
+     "id": "grande-piramide-de-gize",
+     "titulo": "Grande Pirâmide de Gizé",
+     "curto": "Pirâmide de Gizé",
+     "peso": 1,
+     "marco": 2,
+     "data": {
+      "inicio": {
+       "ano": -2560
+      },
+      "texto": "por volta de 2560 a.C.",
+      "tipo": "aproximada",
+      "nota": "As estimativas variam. A maioria das recentes fica entre 2700 e 2500 a.C."
+     },
+     "resumo": "O túmulo do faraó Quéops, com 146 metros de altura.",
+     "texto": [
+      "A pirâmide usou cerca de 2,3 milhões de blocos e foi a construção mais alta do mundo por mais de 3.700 anos. As evidências atuais apontam para trabalhadores egípcios convocados ou pagos, e não para escravos.",
+      "Papiros achados em 2013 trazem o diário de um chefe de equipe que levava pedra até Gizé."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-grande-piramide",
+      "whe-grande-piramide"
+     ]
+    },
+    {
+     "id": "sargao-de-acadia",
+     "titulo": "Sargão de Acádia",
+     "curto": "Sargão",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -2334
+      },
+      "fim": {
+       "ano": -2279
+      },
+      "texto": "cerca de 2334 a 2279 a.C.",
+      "tipo": "aproximada",
+      "nota": "São as datas mais usadas para o reinado. Outras contas variam alguns anos."
+     },
+     "resumo": "Um rei junta as cidades da Mesopotâmia num império.",
+     "texto": [
+      "Sargão conquista as cidades sumérias e governa a partir de Acádia, cidade que ainda não foi localizada. Seu reino é muitas vezes chamado de primeiro império da história, embora se discuta o quanto ele controlava as terras distantes.",
+      "A filha dele, Enheduanna, sacerdotisa em Ur, é considerada a primeira autora conhecida pelo nome."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "whe-sargao",
+      "wp-sargao"
+     ]
+    },
+    {
+     "id": "fim-do-reino-antigo",
+     "titulo": "Fim do Reino Antigo no Egito",
+     "curto": "Fim do Reino Antigo",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -2181
+      },
+      "texto": "por volta de 2181 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "O poder escapa do faraó para os chefes das províncias.",
+     "texto": [
+      "Governadores e sacerdotes já tinham muito poder quando o longo reinado de Pepi II terminou sem sucessor claro. Uma seca grave piorou a crise. O país ficou dividido por mais de um século."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "whe-primeiro-intermediario",
+      "ucl-crono-egito"
+     ]
+    },
+    {
+     "id": "codigo-de-ur-nammu",
+     "titulo": "Código de Ur-Nammu",
+     "curto": "Leis de Ur-Nammu",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -2100
+      },
+      "fim": {
+       "ano": -2050
+      },
+      "texto": "cerca de 2100 a 2050 a.C.",
+      "tipo": "aproximada",
+      "nota": "Pode ser obra de Ur-Nammu ou do filho dele, Shulgi."
+     },
+     "resumo": "O código de leis mais antigo que chegou até nós.",
+     "texto": [
+      "Escrito em Ur séculos antes de Hamurabi, ele pune boa parte dos crimes com multas em prata. Só restam cópias posteriores e incompletas."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "whe-hamurabi",
+      "wp-ur-iii"
+     ]
+    },
+    {
+     "id": "queda-de-ur",
+     "titulo": "Queda de Ur",
+     "curto": "Queda de Ur",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -2004
+      },
+      "texto": "por volta de 2004 a.C.",
+      "tipo": "aproximada",
+      "nota": "Pela cronologia média, a mais usada. Outras contas põem a queda décadas depois."
+     },
+     "resumo": "Os elamitas destroem o reino sumério de Ur.",
+     "texto": [
+      "O reino de Ur já sofria com falta de comida e ataques quando um exército vindo de Elam, no atual Irã, o destruiu. Depois disso, reis amoritas passam a dominar cidades como a Babilônia."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "wp-ur-iii",
+      "whe-crono-mesopotamia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reinos-e-imperios",
+   "titulo": "Reinos e impérios",
+   "curto": "Reinos e impérios",
+   "data": {
+    "inicio": {
+     "ano": -2000
+    },
+    "fim": {
+     "ano": -1200
+    },
+    "texto": "cerca de 2000 a 1200 a.C.",
+    "tipo": "aproximada"
+   },
+   "resumo": "Babilônia, Egito e hititas disputam a região.",
+   "texto": [
+    "A Babilônia cresce com Hamurabi e depois é saqueada pelos hititas. O Egito do Reino Novo chega até a Síria. No fim, egípcios e hititas brigam e acabam assinando a paz."
+   ],
+   "livros": [
+    "liverani-antigo-oriente",
+    "desplancques-egito"
+   ],
+   "referencias": [
+    "whe-crono-mesopotamia",
+    "whe-crono-egito"
+   ],
+   "filhos": [
+    {
+     "id": "epopeia-de-gilgamesh",
+     "titulo": "Epopeia de Gilgámesh",
+     "curto": "Gilgámesh",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -1800
+      },
+      "fim": {
+       "ano": -1701
+      },
+      "texto": "século 18 a.C.",
+      "tipo": "aproximada",
+      "nota": "Data da versão em babilônico antigo, a primeira que junta as histórias. Os poemas sumérios são mais velhos, e a versão mais completa é posterior."
+     },
+     "resumo": "Um rei perde o amigo e sai em busca da vida eterna.",
+     "texto": [
+      "Histórias soltas sobre Gilgámesh, rei de Uruk, viram um poema único. Ele perde o amigo Enkidu, procura não morrer e descobre que a morte é o destino de todos.",
+      "A versão mais completa traz um dilúvio em que um homem se salva num barco e solta pássaros para achar terra. Ela voltou a ser lida em 1872, por George Smith, do Museu Britânico."
+     ],
+     "livros": [
+      "epopeia-gilgamesh",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "wp-gilgamesh"
+     ]
+    },
+    {
+     "id": "codigo-de-hamurabi",
+     "titulo": "Código de Hamurabi",
+     "curto": "Hamurabi",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": -1750
+      },
+      "texto": "por volta de 1750 a.C.",
+      "tipo": "aproximada",
+      "nota": "Hamurabi reinou de cerca de 1792 a 1750 a.C. Há fontes que põem o código perto de 1772 a.C."
+     },
+     "resumo": "O rei da Babilônia manda gravar 282 decisões em pedra.",
+     "texto": [
+      "A pedra tem mais de dois metros e trata de família, propriedade, comércio e trabalho. É dali o \"olho por olho\": a pena devia ter o tamanho do dano.",
+      "Séculos depois, um rei elamita levou a pedra para Susa como saque de guerra. Ela foi achada em escavações no começo do século 20 e está no Louvre."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "louvre-hamurabi",
+      "whe-hamurabi"
+     ]
+    },
+    {
+     "id": "hicsos-no-egito",
+     "titulo": "Hicsos governam o norte do Egito",
+     "curto": "Hicsos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1650
+      },
+      "fim": {
+       "ano": -1550
+      },
+      "texto": "cerca de 1650 a 1550 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Reis de origem estrangeira no delta do Nilo.",
+     "texto": [
+      "Povos vindos de Canaã já viviam no delta havia mais de um século quando seus reis passaram a governar de Aváris. Um autor antigo, Manetão, falou em invasão violenta, mas a maioria dos estudiosos hoje rejeita essa ideia.",
+      "O faraó Ahmés I os derrota, e começa o Reino Novo."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-hicsos",
+      "whe-hicsos"
+     ]
+    },
+    {
+     "id": "hititas-saqueiam-babilonia",
+     "titulo": "Hititas saqueiam a Babilônia",
+     "curto": "Saque da Babilônia",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1595
+      },
+      "texto": "por volta de 1595 a.C.",
+      "tipo": "aproximada",
+      "nota": "Data da cronologia média, a mais aceita. Na cronologia curta, o saque cai décadas depois."
+     },
+     "resumo": "O rei Mursili I vem de longe, saqueia e vai embora.",
+     "texto": [
+      "O ataque encerra a dinastia de Hamurabi e abre caminho para os cassitas na Babilônia. De volta para casa, Mursili é assassinado pelo próprio cunhado."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "wp-mursili",
+      "whe-crono-mesopotamia"
+     ]
+    },
+    {
+     "id": "hatshepsut",
+     "titulo": "Hatshepsut",
+     "curto": "Hatshepsut",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -1479
+      },
+      "fim": {
+       "ano": -1458
+      },
+      "texto": "cerca de 1479 a 1458 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Uma mulher governa o Egito como faraó.",
+     "texto": [
+      "Ela começa como regente do enteado, Tutmés III, e depois é coroada faraó. Seu governo é lembrado pela expedição comercial à terra de Punt e pelo templo de Deir el-Bahri.",
+      "Mais tarde, Tutmés III mandou apagar o nome dela dos monumentos."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "whe-hatshepsut"
+     ]
+    },
+    {
+     "id": "batalha-de-megido",
+     "titulo": "Batalha de Megido",
+     "curto": "Megido",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1457
+      },
+      "texto": "por volta de 1457 a.C.",
+      "tipo": "aproximada",
+      "nota": "É o ano 23 de Tutmés III. A conversão para o nosso calendário depende da cronologia adotada."
+     },
+     "resumo": "Tutmés III vence uma aliança de reis cananeus.",
+     "texto": [
+      "O faraó escolhe um desfiladeiro estreito que o inimigo deixou quase sem guarda. Depois da batalha, a cidade ainda resiste a meses de cerco. É a primeira batalha com registro considerado razoavelmente confiável, embora só do lado egípcio."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-megido",
+      "whe-crono-egito"
+     ]
+    },
+    {
+     "id": "akhenaton",
+     "titulo": "Akhenaton e o culto de Aton",
+     "curto": "Akhenaton",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -1353
+      },
+      "fim": {
+       "ano": -1336
+      },
+      "texto": "cerca de 1353 a 1336 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Um faraó troca os velhos deuses por um só, o disco do Sol.",
+     "texto": [
+      "Ele abandona o culto de Amon, fecha templos e constrói uma capital nova, em Amarna. Discute-se até hoje se isso foi monoteísmo e se o motivo era fé ou política.",
+      "Depois da morte dele, os antigos cultos voltaram e seu nome foi apagado."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "whe-akhenaton"
+     ]
+    },
+    {
+     "id": "tutancamon",
+     "titulo": "Tutancâmon",
+     "curto": "Tutancâmon",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -1336
+      },
+      "fim": {
+       "ano": -1327
+      },
+      "texto": "cerca de 1336 a 1327 a.C.",
+      "tipo": "aproximada",
+      "nota": "Outra conta bastante usada é 1332 a 1323 a.C."
+     },
+     "resumo": "O rei menino, famoso por causa do seu túmulo.",
+     "texto": [
+      "Virou faraó com 8 ou 9 anos e morreu com cerca de 18. No reinado dele, o culto de Amon foi restaurado.",
+      "O túmulo, quase intacto, foi achado em 4 de novembro de 1922 pela equipe de Howard Carter. Tinha mais de 5 mil objetos."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "met-tutancamon",
+      "wp-tutancamon"
+     ]
+    },
+    {
+     "id": "batalha-de-kadesh",
+     "titulo": "Batalha de Kadesh",
+     "curto": "Kadesh",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -1274
+      },
+      "texto": "por volta de 1274 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Ramsés II e os hititas se enfrentam na Síria.",
+     "texto": [
+      "O faraó queria tomar Kadesh do rei hitita Muwatalli II. Ramsés se declarou vencedor, mas não ficou com a cidade, e hoje a batalha é vista como empate."
+     ],
+     "livros": [
+      "desplancques-egito",
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "whe-kadesh",
+      "wp-tratado-kadesh"
+     ]
+    },
+    {
+     "id": "abu-simbel",
+     "titulo": "Templos de Abu Simbel",
+     "curto": "Abu Simbel",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1264
+      },
+      "fim": {
+       "ano": -1244
+      },
+      "texto": "cerca de 1264 a 1244 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Ramsés II manda abrir dois templos na rocha.",
+     "texto": [
+      "Os templos ficam na Núbia e serviam para mostrar a força do Egito. O menor é dedicado à deusa Hátor e à rainha Nefertari.",
+      "Nos anos 1960 eles foram cortados em blocos e montados num lugar mais alto, para não sumir sob o lago da represa de Assuã."
+     ],
+     "livros": [
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-abu-simbel",
+      "whe-crono-egito"
+     ]
+    },
+    {
+     "id": "tratado-egipcio-hitita",
+     "titulo": "Tratado de paz egípcio-hitita",
+     "curto": "Paz com os hititas",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1259
+      },
+      "texto": "por volta de 1259 a.C.",
+      "tipo": "aproximada",
+      "nota": "Algumas fontes dão 1258 a.C."
+     },
+     "resumo": "O tratado de paz mais antigo que ainda se conserva.",
+     "texto": [
+      "Ramsés II e Hattusili III prometem não se atacar e ajudar um ao outro em caso de guerra. As versões dos dois lados sobreviveram. Uma cópia está na sede da ONU."
+     ],
+     "livros": [
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "wp-tratado-kadesh",
+      "whe-kadesh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colapso-e-recomeco",
+   "titulo": "Colapso e recomeço",
+   "curto": "Colapso e recomeço",
+   "data": {
+    "inicio": {
+     "ano": -1200
+    },
+    "fim": {
+     "ano": -550
+    },
+    "texto": "cerca de 1200 a 550 a.C.",
+    "tipo": "aproximada"
+   },
+   "resumo": "Reinos caem, e surgem o alfabeto e o império assírio.",
+   "texto": [
+    "Por volta de 1200 a.C., boa parte dos reinos do Mediterrâneo oriental desaba. Nos séculos seguintes, os fenícios espalham o alfabeto, a Assíria domina a região e, no fim, a Babilônia toma o lugar dela."
+   ],
+   "livros": [
+    "liverani-antigo-oriente",
+    "kriwaczek-babilonia",
+    "cline-1177"
+   ],
+   "referencias": [
+    "ebsco-colapso",
+    "whe-neoassirio"
+   ],
+   "filhos": [
+    {
+     "id": "colapso-da-idade-do-bronze",
+     "titulo": "Colapso da Idade do Bronze",
+     "curto": "Colapso do Bronze",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -1200
+      },
+      "fim": {
+       "ano": -1150
+      },
+      "texto": "por volta de 1200 a 1150 a.C.",
+      "tipo": "aproximada",
+      "nota": "Os limites variam. Há quem conte desde cerca de 1225 a.C."
+     },
+     "resumo": "Em poucas décadas, vários reinos desaparecem.",
+     "texto": [
+      "O Império Hitita acaba, os palácios micênicos da Grécia caem e o porto de Ugarit, na Síria, é destruído. O Egito resiste, mas sai enfraquecido.",
+      "Seca, fome, terremotos, invasões e comércio interrompido são as causas mais citadas. A ideia mais aceita é a de uma soma de crises. Um levantamento de Jesse Millek indica que muitas destruições foram mal datadas ou nem aconteceram."
+     ],
+     "livros": [
+      "cline-1177",
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "ebsco-colapso",
+      "wp-colapso-bronze"
+     ]
+    },
+    {
+     "id": "ramses-iii-povos-do-mar",
+     "titulo": "Ramsés III e os Povos do Mar",
+     "curto": "Povos do Mar",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -1175
+      },
+      "texto": "por volta de 1175 a.C.",
+      "tipo": "aproximada",
+      "nota": "Foi no oitavo ano do reinado. As contas vão de 1179 a 1175 a.C."
+     },
+     "resumo": "O Egito barra invasores na foz do Nilo.",
+     "texto": [
+      "Navios egípcios e arqueiros nas margens cercam a frota inimiga dentro do delta. A cena está gravada no templo de Medinet Habu. A origem desses povos ainda é discutida, e as imagens mostram também mulheres e crianças em carroças."
+     ],
+     "livros": [
+      "cline-1177",
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-batalha-delta",
+      "ebsco-colapso"
+     ]
+    },
+    {
+     "id": "alfabeto-fenicio",
+     "titulo": "Alfabeto fenício",
+     "curto": "Alfabeto",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": -1050
+      },
+      "texto": "por volta de 1050 a.C.",
+      "tipo": "aproximada",
+      "nota": "A data é uma convenção. As inscrições mais antigas conhecidas são do século 10 a.C."
+     },
+     "resumo": "Vinte e duas letras no lugar de centenas de sinais.",
+     "texto": [
+      "Cada letra representa uma consoante. Isso torna a escrita bem mais simples do que o cuneiforme e os hieróglifos. Comerciantes fenícios levam o sistema pelo Mediterrâneo.",
+      "Dele vem o alfabeto grego, que deu origem ao nosso. O hebraico e o árabe também descendem dele, pelo aramaico."
+     ],
+     "livros": [
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "wp-alfabeto-fenicio",
+      "wp-ahiram"
+     ]
+    },
+    {
+     "id": "templo-de-salomao",
+     "titulo": "Templo de Salomão",
+     "curto": "Templo de Salomão",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -958
+      },
+      "texto": "por volta de 958 a.C.",
+      "tipo": "tradicional",
+      "nota": "A data vem de cálculos com a Bíblia e com o historiador Flávio Josefo. Não há prova arqueológica direta do templo."
+     },
+     "resumo": "Segundo a Bíblia, o primeiro templo de Jerusalém.",
+     "texto": [
+      "O livro dos Reis conta que Salomão levou cerca de sete anos para erguer o templo, com ajuda do rei de Tiro. Alguns estudiosos acham plausível um templo nessa época. Outros o situam no século 8 ou 7 a.C."
+     ],
+     "referencias": [
+      "wp-templo-salomao"
+     ]
+    },
+    {
+     "id": "nimrud-capital",
+     "titulo": "Nimrud vira capital da Assíria",
+     "curto": "Nimrud",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -879
+      },
+      "texto": "879 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um palácio novo e uma festa de dez dias.",
+     "texto": [
+      "O rei Assurnasírpal II muda a capital para Kalhu, hoje Nimrud. Uma pedra gravada diz que a festa de inauguração teve 69.574 convidados. O número é o que o próprio rei mandou escrever."
+     ],
+     "livros": [
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "whe-banquete",
+      "wp-neoassirio"
+     ]
+    },
+    {
+     "id": "queda-de-samaria",
+     "titulo": "Queda de Samaria",
+     "curto": "Samaria",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -722
+      },
+      "texto": "722 a.C.",
+      "tipo": "documentada",
+      "nota": "Pode ter havido uma segunda tomada por volta de 720 a.C., já com Sargão II."
+     },
+     "resumo": "A Assíria acaba com o reino de Israel, no norte.",
+     "texto": [
+      "As fontes dão o crédito a dois reis: Salmanasar V, segundo a Bíblia e uma crônica babilônica, e Sargão II, em suas próprias inscrições. Sargão diz ter deportado 27.280 pessoas."
+     ],
+     "livros": [
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "wp-samerina",
+      "wp-neoassirio"
+     ]
+    },
+    {
+     "id": "senaqueribe-e-jerusalem",
+     "titulo": "Senaqueribe ameaça Jerusalém",
+     "curto": "Senaqueribe",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -701
+      },
+      "texto": "701 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Jerusalém é cercada, mas não cai.",
+     "texto": [
+      "O rei assírio toma Laquis e diz ter prendido o povo de Jerusalém dentro da cidade. A Bíblia atribui a salvação à intervenção de Deus. Os textos assírios contam a campanha como um sucesso, e o rei Ezequias pagou um tributo pesado."
+     ],
+     "livros": [
+      "liverani-antigo-oriente"
+     ],
+     "referencias": [
+      "whe-neoassirio",
+      "wp-neoassirio"
+     ]
+    },
+    {
+     "id": "assiria-invade-egito",
+     "titulo": "Assíria toma Mênfis, no Egito",
+     "curto": "Assíria no Egito",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -671
+      },
+      "texto": "671 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O rei Assaradão derrota o faraó Taharqa.",
+     "texto": [
+      "Taharqa era da dinastia de Cuxe, reino ao sul do Egito, e foge para o sul. Dois anos depois ele retoma Mênfis, e a guerra continua. Em 663 a.C. os assírios saqueiam Tebas."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "wp-assiria-egito",
+      "whe-crono-egito"
+     ]
+    },
+    {
+     "id": "biblioteca-de-assurbanipal",
+     "titulo": "Biblioteca de Assurbanípal",
+     "curto": "Assurbanípal",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -668
+      },
+      "fim": {
+       "ano": -627
+      },
+      "texto": "cerca de 668 a 627 a.C.",
+      "tipo": "aproximada",
+      "nota": "São as datas do reinado de Assurbanípal."
+     },
+     "resumo": "Um rei junta em Nínive textos de todo o império.",
+     "texto": [
+      "Ele mandou reunir e copiar obras das terras que governava. Cerca de 30 mil tabuinhas e fragmentos foram achados no século 19, entre eles algumas das melhores cópias da Epopeia de Gilgámesh.",
+      "O incêndio que destruiu o palácio cozeu parte da argila e ajudou a conservá-la."
+     ],
+     "livros": [
+      "kriwaczek-babilonia",
+      "epopeia-gilgamesh"
+     ],
+     "referencias": [
+      "wp-biblioteca-nineveh",
+      "whe-neoassirio",
+      "wp-gilgamesh"
+     ]
+    },
+    {
+     "id": "queda-de-ninive",
+     "titulo": "Queda de Nínive",
+     "curto": "Queda de Nínive",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -612,
+       "mes": 5
+      },
+      "fim": {
+       "ano": -612,
+       "mes": 8
+      },
+      "texto": "maio a agosto de 612 a.C.",
+      "tipo": "documentada",
+      "nota": "As fontes divergem sobre a duração do cerco: dois ou três meses."
+     },
+     "resumo": "Babilônios e medos destroem a capital assíria.",
+     "texto": [
+      "Uma crônica babilônica fala em três meses de cerco e diz que a cidade virou um monte de ruínas. O rei Sinsharishkun morreu na defesa. O último resto da Assíria cai em 609 a.C., em Harã."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "livius-ninive",
+      "wp-queda-ninive",
+      "wp-neoassirio"
+     ]
+    },
+    {
+     "id": "destruicao-de-jerusalem-587",
+     "titulo": "Nabucodonosor destrói Jerusalém",
+     "curto": "Queda de Jerusalém",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -587
+      },
+      "texto": "587 ou 586 a.C.",
+      "tipo": "disputada",
+      "nota": "Os estudiosos se dividem entre 587 e 586 a.C., conforme o modo de contar os anos do reinado."
+     },
+     "resumo": "O templo é queimado, e a elite de Judá vai para a Babilônia.",
+     "texto": [
+      "O rei Zedequias tinha se rebelado contra a Babilônia. Depois de um longo cerco, a cidade é queimada. Escavações acharam sinais de incêndio e de muros derrubados."
+     ],
+     "livros": [
+      "liverani-antigo-oriente",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "wp-cerco-jerusalem"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperio-persa",
+   "titulo": "Império Persa",
+   "curto": "Império Persa",
+   "data": {
+    "inicio": {
+     "ano": -550
+    },
+    "fim": {
+     "ano": -330
+    },
+    "texto": "cerca de 550 a 330 a.C.",
+    "tipo": "aproximada"
+   },
+   "resumo": "Um império que vai da Índia ao Egito.",
+   "texto": [
+    "Ciro, Cambises e Dario juntam o Irã, a Mesopotâmia, a Anatólia e o Egito sob um só rei. O império dura pouco mais de dois séculos, até Alexandre."
+   ],
+   "livros": [
+    "llewellyn-persas"
+   ],
+   "referencias": [
+    "met-aquemenida",
+    "whe-crono-aquemenida"
+   ],
+   "filhos": [
+    {
+     "id": "ciro-funda-imperio",
+     "titulo": "Ciro funda o Império Persa",
+     "curto": "Ciro, o Grande",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -550
+      },
+      "texto": "por volta de 550 a.C.",
+      "tipo": "aproximada",
+      "nota": "A revolta contra os medos começou antes. Há fontes que põem o início em 553 a.C."
+     },
+     "resumo": "Um rei persa derrota os medos e começa a expansão.",
+     "texto": [
+      "Ciro II vence Astíages, rei dos medos. Poucos anos depois ele já controla a Anatólia. O império que nasce aí é chamado de aquemênida."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "met-aquemenida",
+      "whe-crono-aquemenida"
+     ]
+    },
+    {
+     "id": "ciro-toma-babilonia",
+     "titulo": "Ciro toma a Babilônia",
+     "curto": "Ciro na Babilônia",
+     "peso": 1,
+     "marco": 5,
+     "data": {
+      "inicio": {
+       "ano": -539,
+       "mes": 10
+      },
+      "texto": "outubro de 539 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A Mesopotâmia passa para os persas.",
+     "texto": [
+      "Depois de vencer em Ópis, Ciro entra na Babilônia. Um cilindro de argila escrito em seu nome diz que ele restaurou templos e devolveu povos deslocados às suas cidades. O texto não cita os judeus, mas a Bíblia conta que ele os deixou voltar a Jerusalém.",
+      "O cilindro já foi chamado de primeira carta de direitos humanos. A maioria dos historiadores considera essa leitura anacrônica."
+     ],
+     "livros": [
+      "llewellyn-persas",
+      "kriwaczek-babilonia"
+     ],
+     "referencias": [
+      "livius-ciro",
+      "wp-cilindro-ciro",
+      "met-aquemenida"
+     ]
+    },
+    {
+     "id": "cambises-no-egito",
+     "titulo": "Cambises conquista o Egito",
+     "curto": "Cambises",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -525,
+       "mes": 5
+      },
+      "texto": "maio de 525 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os persas vencem em Pelúsio e tomam Mênfis.",
+     "texto": [
+      "Heródoto descreve Cambises como um rei louco que matou o touro sagrado Ápis. Documentos egípcios da época contradizem essa história."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "whe-cambises",
+      "met-aquemenida"
+     ]
+    },
+    {
+     "id": "dario-behistun",
+     "titulo": "Dario e a inscrição de Behistun",
+     "curto": "Dario",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -520
+      },
+      "texto": "por volta de 520 a.C.",
+      "tipo": "aproximada",
+      "nota": "A inscrição foi encomendada depois das revoltas do começo do reinado. Não se sabe quando ficou pronta."
+     },
+     "resumo": "O novo rei conta sua versão no alto de um penhasco.",
+     "texto": [
+      "Dario chega ao trono em 522 a.C. e sufoca várias revoltas. O texto, em persa antigo, elamita e acádio, diz que o rei anterior era um impostor. Ter a mesma história em três línguas ajudou os estudiosos a decifrar o cuneiforme."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "whe-behistun"
+     ]
+    },
+    {
+     "id": "persepolis",
+     "titulo": "Dario funda Persépolis",
+     "curto": "Persépolis",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -518
+      },
+      "texto": "por volta de 518 a.C.",
+      "tipo": "aproximada",
+      "nota": "As fontes variam entre 519 e 515 a.C."
+     },
+     "resumo": "Palácios num terraço meio natural, meio construído.",
+     "texto": [
+      "Persépolis era usada sobretudo para festas e recepções dos reis. As obras seguiram com Xerxes e só terminaram mais de cem anos depois do início. Desde 1979 é Patrimônio Mundial."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "unesco-persepolis",
+      "wp-persepolis"
+     ]
+    },
+    {
+     "id": "reinado-de-xerxes",
+     "titulo": "Reinado de Xerxes",
+     "curto": "Xerxes",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -486
+      },
+      "fim": {
+       "ano": -465
+      },
+      "texto": "486 a 465 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O rei que invadiu a Grécia e voltou derrotado.",
+     "texto": [
+      "Em 480 a.C. ele vence nas Termópilas e saqueia Atenas, mas perde a frota em Salamina. No ano seguinte, os gregos vencem em Plateia. Em Persépolis, ele completa palácios começados pelo pai, Dario."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "met-aquemenida",
+      "whe-crono-aquemenida",
+      "wp-persepolis"
+     ]
+    },
+    {
+     "id": "egito-livre-dos-persas",
+     "titulo": "Egito escapa dos persas",
+     "curto": "Egito independente",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -404
+      },
+      "fim": {
+       "ano": -343
+      },
+      "texto": "404 a 343 a.C.",
+      "tipo": "documentada",
+      "nota": "Para a reconquista persa, há fontes que dão 341 a.C."
+     },
+     "resumo": "Seis décadas de faraós próprios, até a reconquista.",
+     "texto": [
+      "O Egito se separa no tempo de Artaxerxes II. O rei Artaxerxes III o toma de volta, mas o segundo domínio persa dura só até a chegada de Alexandre, em 332 a.C."
+     ],
+     "livros": [
+      "llewellyn-persas",
+      "desplancques-egito"
+     ],
+     "referencias": [
+      "ucl-crono-egito",
+      "met-aquemenida",
+      "whe-crono-egito"
+     ]
+    },
+    {
+     "id": "fim-do-imperio-persa",
+     "titulo": "Alexandre queima Persépolis",
+     "curto": "Fim da Pérsia",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -330,
+       "mes": 5
+      },
+      "texto": "maio de 330 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Cai a capital cerimonial, e com ela o império.",
+     "texto": [
+      "Depois de vencer Dario III, Alexandre toma Persépolis, e o fogo destrói os palácios. Uns autores antigos falam em vingança pelo incêndio de Atenas. Outros, em uma festa com muita bebida.",
+      "No mesmo ano, Dario III é morto por um dos seus generais, e o império passa para Alexandre."
+     ],
+     "livros": [
+      "llewellyn-persas"
+     ],
+     "referencias": [
+      "whe-persepolis-fogo",
+      "whe-crono-aquemenida",
+      "met-aquemenida"
+     ]
+    }
+   ]
+  }
+ ]
+}

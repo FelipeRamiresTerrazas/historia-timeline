@@ -19,8 +19,12 @@ a{color:var(--link)}
 #palco.arrasta{cursor:grabbing}
 #tela{position:absolute;inset:0;width:100%;height:100%}
 #nomes button{position:absolute;left:0;top:0;height:30px;padding:0 10px;font-size:14px;line-height:30px;font-weight:700;white-space:nowrap;background:#fff;color:var(--noite);border-radius:0 4px 4px 0;visibility:hidden;touch-action:none}
-#nomes .p1{background:var(--agua);font-size:15px}
-#nomes .p4,#nomes .p5{background:var(--pedra);font-weight:600;color:var(--noite)}
+#nomes button{box-shadow:inset 5px 0 var(--dela);padding-left:13px}
+#nomes .p1{background:var(--dela);font-size:15px}
+#nomes .p4,#nomes .p5{background:#f0e9e4;font-weight:600}
+#eras button{position:absolute;left:0;top:0;height:20px;line-height:20px;font-size:14px;font-weight:700;white-space:nowrap;color:#1c1210;visibility:hidden;pointer-events:none}
+#eras .fora{color:#fff}
+
 #nomes button:hover,#nomes button.aberto{background:var(--noite);color:#fff}
 #topo{position:absolute;inset:0 0 auto;padding:10px 16px 0;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px 12px;pointer-events:none}
 #topo>*{pointer-events:auto}
@@ -28,11 +32,12 @@ a{color:var(--link)}
 #onde b{display:block;font:400 clamp(26px,4vw,38px)/1.1 Marcellus,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #onde span{font-size:15px}
 #lupa{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
-#lupa:hover,#lupa[aria-expanded=true]{background:var(--terra)}
+#lupa:hover,#lupa[aria-expanded=true]{background:#0004}
+#onde:disabled{color:inherit;cursor:inherit}
 #mapa{grid-column:1/-1;position:relative;height:22px;touch-action:none;cursor:pointer}
-#mapa::before{content:"";position:absolute;inset:8px 0;background:var(--terra)}
-#mapa u{position:absolute;top:8px;height:6px;background:var(--sombra);opacity:.8}
-#janela{position:absolute;top:4px;height:14px;min-width:6px;background:var(--agua);border-radius:2px;z-index:1}
+#mapa::before{content:"";position:absolute;inset:0;background:#0005;border-radius:3px}
+#mapa u{position:absolute;height:5px;min-width:3px}
+#janela{position:absolute;top:-3px;bottom:-3px;min-width:8px;border:2px solid #fff;border-radius:4px;z-index:1;box-shadow:0 0 0 1px #0006}
 #procura{position:absolute;top:64px;left:16px;right:16px;max-width:420px;margin-left:auto;z-index:3}
 #procura input{width:100%;height:48px;font:inherit;padding:0 14px;color:var(--ink);background:var(--bg);border:0;border-radius:8px;box-shadow:0 8px 28px #0006}
 #achados{max-height:min(46vh,360px);overflow:auto;margin-top:6px;background:var(--bg);color:var(--ink);border-radius:8px;box-shadow:0 8px 28px #0006;touch-action:pan-y}
@@ -42,9 +47,9 @@ a{color:var(--link)}
 #achados p{margin:0;padding:12px 14px;color:var(--leve)}
 #dica{margin:0;height:44px;max-width:236px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:15px;line-height:1.25}
 #botoes{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:10px;pointer-events:none}
-#botoes button{pointer-events:auto;height:44px;min-width:52px;padding:0 16px;font-weight:700;border-radius:6px;background:var(--campo);color:#fff}
+#botoes button{pointer-events:auto;height:44px;min-width:52px;padding:0 16px;font-weight:700;border-radius:6px;background:#0007;color:#fff}
 #menos,#mais{font-size:24px;line-height:1}
-#botoes button:hover{background:var(--noite)}
+#botoes button:hover{background:#000a}
 #botoes button:disabled{opacity:.4;cursor:default}
 
 /* O texto só aparece quando um evento é tocado */
@@ -55,6 +60,7 @@ a{color:var(--link)}
 #ficha h2{font:400 28px/1.1 Marcellus,Georgia,serif;margin:0;text-wrap:balance}
 #ficha h2:focus{outline:none}
 #ficha time{display:block;margin-top:4px;color:var(--leve);font-size:15px;line-height:1.35}
+#ficha time b{display:block}
 #fechar{width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;background:var(--faixa);color:var(--link)}
 .resumo{font-size:19px;line-height:1.35;font-weight:600;margin:16px 0 10px}
 #ficha p{margin:0 0 12px}

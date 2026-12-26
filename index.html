@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linha do tempo da história</title>
-<meta name="claude:search" content="Linha do tempo interativa da história, em português, começando por Roma Antiga. Ocupa a tela toda: a pessoa arrasta, dá zoom com pinça ou toca num arco para entrar em cem anos, dez anos ou um ano, e novos eventos aparecem. O texto, os livros e as fontes só abrem ao tocar num evento. Um aqueduto sobre fundo vermelho serve de régua dos anos. Também: infográfico histórico, cronologia com zoom.">
+<meta name="claude:search" content="Linha do tempo interativa da história, em português, com seis eras juntas numa linha só: Antigo Oriente, Grécia Antiga, Roma Antiga, Idade Média, Idade Moderna e Idade Contemporânea. Ocupa a tela toda: a pessoa toca numa era ou num arco, arrasta e dá zoom com pinça, e chega a séculos, décadas e anos. O texto, os livros e as fontes só abrem ao tocar num evento. Cada era tem sua cor, sobre um aqueduto que serve de régua. Também: infográfico histórico, cronologia com zoom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="estilo.css">
@@ -12,6 +12,7 @@
 <body>
 <main id="palco">
   <canvas id="tela" aria-hidden="true"></canvas>
+  <div id="eras" role="group" aria-label="Eras"></div>
   <div id="nomes" role="group" aria-label="Eventos visíveis"></div>
   <div id="topo">
     <button id="onde" type="button"><b>Abrindo a linha do tempo…</b><span></span></button>
@@ -25,8 +26,8 @@
   </div>
   <div id="botoes">
     <button id="menos" type="button" aria-label="Afastar">−</button>
-    <p id="dica">Toque num arco para entrar em cem anos</p>
-    <button id="tudo" type="button" hidden>Roma inteira</button>
+    <p id="dica">Toque numa era ou num arco para entrar</p>
+    <button id="tudo" type="button" hidden>Ver todas as eras</button>
     <button id="mais" type="button" aria-label="Aproximar">+</button>
   </div>
 </main>

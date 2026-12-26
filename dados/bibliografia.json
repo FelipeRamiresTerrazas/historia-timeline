@@ -227,114 +227,3894 @@
    "nivel": "aprofunde",
    "porque": "Usa a arqueologia para defender que a queda foi mesmo uma ruptura, com perda real de conforto e técnica. Bom contraponto à ideia de simples transformação.",
    "conferido": "https://ribac.cimac.pt/Record/bmar_263174/Details?lng=fr"
+  },
+  "liverani-antigo-oriente": {
+   "titulo": "Antigo Oriente: História, Sociedade e Economia",
+   "autor": "Mario Liverani",
+   "edicao": "Edusp, 2016",
+   "paginas": 832,
+   "isbn": "9788531415685",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Obra grande, que cobre de 3500 a 500 a.C. e passa por sumérios, hititas, assírios, babilônios, judeus e fenícios. Tem tabelas de datas, mapas e textos antigos comentados.",
+   "conferido": "https://www.travessa.com.br/antigo-oriente-historia-sociedade-e-economia/artigo/251d4b61-9f38-4ee8-accd-b5e96b7995de"
+  },
+  "kriwaczek-babilonia": {
+   "titulo": "Babilônia: a Mesopotâmia e o nascimento da civilização",
+   "autor": "Paul Kriwaczek",
+   "edicao": "Zahar, 2018",
+   "paginas": 382,
+   "isbn": "9788537817193",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Conta a história da Mesopotâmia desde os primeiros povoados até a chegada dos persas. A Babilônia de Hamurabi fica no centro.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788537817193/babilonia"
+  },
+  "cline-1177": {
+   "titulo": "1177 a.C.: o ano em que a civilização entrou em colapso",
+   "autor": "Eric H. Cline",
+   "edicao": "Avis Rara, 2023",
+   "paginas": 224,
+   "isbn": "9786559573561",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Defende que o fim da Idade do Bronze veio de várias crises ligadas entre si, e não só dos Povos do Mar.",
+   "conferido": "https://www.livrariamegafauna.com.br/produto/1177-a-c-o-ano-em-que-a-civilizacao-entrou-em-colapso-346909"
+  },
+  "epopeia-gilgamesh": {
+   "titulo": "Ele que o abismo viu: Epopeia de Gilgámesh",
+   "autor": "Sin-léqi-unnínni, tradução de Jacyntho Lins Brandão",
+   "edicao": "Autêntica, 2017",
+   "paginas": 336,
+   "isbn": "9788551302835",
+   "idioma": "pt-BR",
+   "nivel": "fonte antiga",
+   "porque": "O próprio poema, na versão acádia mais completa, traduzido e comentado em português.",
+   "conferido": "https://www.martinsfontespaulista.com.br/ele-que-o-abismo-viu--epopeia-de-gilgamesh-823504/p"
+  },
+  "desplancques-egito": {
+   "titulo": "Egito Antigo: uma breve introdução",
+   "autor": "Sophie Desplancques",
+   "edicao": "L&PM, 2023",
+   "paginas": 128,
+   "isbn": "9786556663852",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Livro curto que percorre os principais períodos do Egito dos faraós.",
+   "conferido": "https://www.martinsfontespaulista.com.br/egito-antigo--uma-breve-introducao-1058527/p"
+  },
+  "llewellyn-persas": {
+   "titulo": "Os Persas: a era dos grandes reis",
+   "autor": "Lloyd Llewellyn-Jones",
+   "edicao": "Desassossego, 2023",
+   "paginas": 416,
+   "isbn": "9789899138421",
+   "idioma": "pt-PT",
+   "nivel": "aprofunde",
+   "porque": "Conta o império de Ciro, Dario e Xerxes a partir de fontes persas e da arqueologia no Irã, e não só pelos relatos gregos.",
+   "conferido": "https://www.martinsfontespaulista.com.br/os-persas-1067642/p"
+  },
+  "finley-gregos": {
+   "titulo": "Os Gregos Antigos",
+   "autor": "M. I. Finley",
+   "edicao": "Edições 70 (Portugal), 2002",
+   "paginas": 180,
+   "isbn": "9789724403304",
+   "idioma": "pt-PT",
+   "nivel": "comece por aqui",
+   "porque": "Panorama curto, do período arcaico ao helenístico, com política, literatura, artes e ciência. É de 1963, então vale completar com leitura mais nova.",
+   "conferido": "https://www.skoob.com.br/book/352242"
+  },
+  "vernant-origens": {
+   "titulo": "As origens do pensamento grego",
+   "autor": "Jean-Pierre Vernant (tradução de Ísis Borges B. da Fonseca)",
+   "edicao": "Record, 2002",
+   "paginas": 144,
+   "isbn": "9788574320267",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Liga o nascimento da razão grega à vida da cidade e ao debate público na praça. Vai da realeza micênica a uma nova imagem do mundo.",
+   "conferido": "https://www.record.com.br/en/products/as-origens-do-pensamento-grego"
+  },
+  "herodoto-historia": {
+   "titulo": "História",
+   "autor": "Heródoto (tradução de Mário da Gama Kury)",
+   "edicao": "Madamu, 2ª edição, 2023",
+   "paginas": 728,
+   "isbn": "9786586224351",
+   "idioma": "pt-BR",
+   "nivel": "fonte antiga",
+   "porque": "A principal narrativa antiga das guerras contra a Pérsia, traduzida direto do grego. Conta também lendas e costumes de outros povos.",
+   "conferido": "https://www.martinsfontespaulista.com.br/herodotos---historia-1064879/p"
+  },
+  "tucidides-peloponeso": {
+   "titulo": "História da Guerra do Peloponeso",
+   "autor": "Tucídides (tradução de Mário da Gama Kury)",
+   "edicao": "Madamu, 3ª edição, 2022",
+   "paginas": 628,
+   "isbn": "9786586224252",
+   "idioma": "pt-BR",
+   "nivel": "fonte antiga",
+   "porque": "O relato de um general ateniense que viveu a guerra. Esta edição traz os oito livros, mapas e mais de 600 notas.",
+   "conferido": "https://www.martinsfontespaulista.com.br/historia-da-guerra-do-peloponeso-1064880/p"
+  },
+  "platao-apologia": {
+   "titulo": "Apologia de Sócrates",
+   "autor": "Platão (tradução de André Malta)",
+   "edicao": "L&PM, 2008",
+   "paginas": 144,
+   "isbn": "9788525417671",
+   "idioma": "pt-BR",
+   "nivel": "fonte antiga",
+   "porque": "A defesa de Sócrates no tribunal, contada por seu aluno. O volume traz também Êutifron e Críton, dois diálogos ligados ao processo.",
+   "conferido": "https://www.martinsfontespaulista.com.br/apologia-de-socrates---vol--701-517758/p"
+  },
+  "alexandre-bio": {
+   "titulo": "Alexandre, o Grande: um homem e seu tempo",
+   "autor": "Thomas R. Martin e Christopher W. Blackwell (tradução de Maria Luiza X. de A. Borges)",
+   "edicao": "Zahar, 2020",
+   "paginas": 264,
+   "isbn": "9788537818671",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Biografia para quem não é especialista. Tenta entender Alexandre pelos valores do tempo dele e mostra como foi lembrado depois.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788537818671/alexandre-o-grande"
+  },
+  "candido-silva-medieval": {
+   "titulo": "História Medieval",
+   "autor": "Marcelo Cândido da Silva",
+   "edicao": "Contexto, 2019",
+   "paginas": 160,
+   "isbn": "9788552001386",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Introdução curta, escrita por um professor da USP para quem começa a estudar o período. Mostra os contrastes: fome, peste e guerra, mas também paz e prosperidade.",
+   "conferido": "https://www.touchelivros.com.br/historia-medieval-2/"
+  },
+  "hourani-arabes": {
+   "titulo": "Uma história dos povos árabes",
+   "autor": "Albert Hourani",
+   "edicao": "Companhia de Bolso, 2006",
+   "paginas": 704,
+   "isbn": "9788535908671",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "História dos povos árabes escrita por um professor de Oxford, com rigor e linguagem clara. Bom para ver o mesmo período fora da Europa.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788535908671/uma-historia-dos-povos-arabes"
+  },
+  "weatherford-gengis": {
+   "titulo": "Gengis Khan e a formação do mundo moderno",
+   "autor": "Jack Weatherford",
+   "edicao": "Bertrand Brasil, 2010",
+   "paginas": 462,
+   "isbn": "9788528614497",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Acompanha Gengis Khan e seus descendentes e defende que os mongóis mudaram o mundo não só pela violência. É uma tese simpática a eles, bom ler sabendo disso.",
+   "conferido": "https://www.skoob.com.br/book/150523"
+  },
+  "fauvelle-rinoceronte": {
+   "titulo": "The Golden Rhinoceros: Histories of the African Middle Ages",
+   "autor": "François-Xavier Fauvelle",
+   "edicao": "Princeton University Press, 2021",
+   "paginas": 282,
+   "isbn": "9780691217147",
+   "idioma": "en",
+   "nivel": "aprofunde",
+   "porque": "A África do século 7º ao 15, com reinos como Gana, Núbia e Zimbábue, contada a partir de textos e da arqueologia. Há edição brasileira pela Edusp, de 2018.",
+   "conferido": "https://press.princeton.edu/index%2Ephp/node/43947"
+  },
+  "tuchman-espelho": {
+   "titulo": "A Distant Mirror: The Calamitous 14th Century",
+   "autor": "Barbara W. Tuchman",
+   "edicao": "Random House, 1987",
+   "paginas": 784,
+   "isbn": "9780345349576",
+   "idioma": "en",
+   "nivel": "aprofunde",
+   "porque": "A Europa do século 14: a peste, a divisão da Igreja e a Guerra dos Cem Anos, com atenção também à vida de todo dia.",
+   "conferido": "https://www.penguinrandomhouse.com/books/180834/a-distant-mirror-by-barbara-w-tuchman/9780345349576/"
+  },
+  "crowley-1453": {
+   "titulo": "1453: The Holy War for Constantinople and the Clash of Islam and the West",
+   "autor": "Roger Crowley",
+   "edicao": "Grand Central Publishing, 2005",
+   "paginas": 320,
+   "isbn": "9781401301910",
+   "idioma": "en",
+   "nivel": "aprofunde",
+   "porque": "Conta o cerco de Constantinopla quase só a partir de testemunhos da época, e o liga à longa tensão entre cristãos e muçulmanos.",
+   "conferido": "https://www.hachettebookgroup.com/titles/roger-crowley/1453/9781401301910/"
+  },
+  "schwarcz-starling-brasil": {
+   "titulo": "Brasil: uma biografia",
+   "autor": "Lilia Moritz Schwarcz e Heloisa Murgel Starling",
+   "edicao": "Companhia das Letras, 2015",
+   "paginas": 808,
+   "isbn": "9788535925661",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Cobre mais de quinhentos anos num volume só e junta a grande política com o cotidiano, a cultura e a escravidão. Bom fio condutor para o Brasil colonial.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788535925661/brasil-uma-biografia"
+  },
+  "crowley-conquistadores": {
+   "titulo": "Conquistadores",
+   "autor": "Roger Crowley",
+   "edicao": "Crítica, 2016",
+   "paginas": 420,
+   "isbn": "9788542208801",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Narra como Portugal, pequeno e pobre, abriu a rota para o Índico e montou um império, com base em cartas e testemunhos da época.",
+   "conferido": "https://www.skoob.com.br/conquistadores-619210ed619855.html"
+  },
+  "mann-1493": {
+   "titulo": "1493: como o intercâmbio entre o novo e o velho mundo moldou os dias de hoje",
+   "autor": "Charles C. Mann",
+   "edicao": "Verus, 2012",
+   "paginas": 635,
+   "isbn": "9788576861782",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Segue o que aconteceu com plantas, animais, doenças e pessoas depois de Colombo. Mostra a América, a África, a Europa e a China como partes da mesma história.",
+   "conferido": "https://www.skoob.com.br/book/276631"
+  },
+  "gomes-escravidao": {
+   "titulo": "Escravidão, volume 1: do primeiro leilão de cativos em Portugal até a morte de Zumbi dos Palmares",
+   "autor": "Laurentino Gomes",
+   "edicao": "Globo Livros, 2019",
+   "paginas": 504,
+   "isbn": "9786580634019",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Primeiro volume de uma trilogia feita com seis anos de pesquisa em 12 países. Vai do início do tráfico português até o fim de Palmares.",
+   "conferido": "https://www.skoob.com.br/book/930558"
+  },
+  "mello-brasil-holandes": {
+   "titulo": "O Brasil holandês",
+   "autor": "Evaldo Cabral de Mello (organização)",
+   "edicao": "Penguin-Companhia, 2010",
+   "paginas": 512,
+   "isbn": "9788563560001",
+   "idioma": "pt-BR",
+   "nivel": "fonte da época",
+   "porque": "Reúne relatos de viajantes, funcionários e estudiosos que viram a ocupação holandesa, com introdução e contexto de um especialista no tema.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788563560001/o-brasil-holandes"
+  },
+  "wootton-ciencia": {
+   "titulo": "The Invention of Science: A New History of the Scientific Revolution",
+   "autor": "David Wootton",
+   "edicao": "Penguin, 2016",
+   "paginas": 784,
+   "isbn": "9780141040837",
+   "idioma": "en",
+   "nivel": "aprofunde",
+   "porque": "Defende que a ciência moderna precisou de ideias e palavras novas, não só de descobertas. Passa pelo telescópio, por Galileu e por Newton.",
+   "conferido": "https://www.penguin.co.uk/books/132992/the-invention-of-science/9780141040837.html"
+  },
+  "hobsbawm-revolucoes": {
+   "titulo": "A era das revoluções: 1789-1848",
+   "autor": "Eric Hobsbawm",
+   "edicao": "Paz & Terra, 2025",
+   "paginas": 532,
+   "isbn": "9788577530991",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Trata a Revolução Francesa e a Revolução Industrial como duas faces da mesma mudança e segue seus efeitos até 1848.",
+   "conferido": "https://www.skoob.com.br/book/122569449"
+  },
+  "hobsbawm-extremos": {
+   "titulo": "Era dos extremos: o breve século XX, 1914-1991",
+   "autor": "Eric Hobsbawm",
+   "edicao": "Companhia das Letras, 1995",
+   "paginas": 632,
+   "isbn": "9788571644687",
+   "idioma": "pt-BR",
+   "nivel": "comece por aqui",
+   "porque": "Vai da Primeira Guerra ao fim da União Soviética, contado por um historiador que viveu boa parte desse tempo.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos"
+  },
+  "fausto-brasil": {
+   "titulo": "História do Brasil",
+   "autor": "Boris Fausto",
+   "edicao": "Edusp, 1995",
+   "paginas": 664,
+   "isbn": "8531402409",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Panorama centrado nas instituições, como o sistema colonial, a escravidão e os regimes autoritários do século XX, aberto a interpretações diferentes.",
+   "conferido": "https://www.skoob.com.br/book/15346"
+  },
+  "hazareesingh-toussaint": {
+   "titulo": "O maior revolucionário das Américas: a vida épica de Toussaint Louverture",
+   "autor": "Sudhir Hazareesingh",
+   "edicao": "Zahar, 2021",
+   "paginas": 600,
+   "isbn": "9786559790227",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Biografia do principal líder da Revolução Haitiana, da revolta de 1791 à Constituição que ele promulgou.",
+   "conferido": "https://www.companhiadasletras.com.br/9786559790227-o-maior-revolucionario-das-americas-4746/p"
+  },
+  "doratioto-maldita": {
+   "titulo": "Maldita guerra: nova história da Guerra do Paraguai",
+   "autor": "Francisco Doratioto",
+   "edicao": "Companhia das Letras, nova edição, 2022",
+   "paginas": 664,
+   "isbn": "9786559212866",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Mais de quinze anos de pesquisa em arquivos do Brasil, do Prata e da Europa. Discute as causas da guerra e rejeita a tese de que o imperialismo britânico a provocou.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9786559212866/maldita-guerra-nova-edicao"
+  },
+  "gilbert-segunda-guerra-1": {
+   "titulo": "A Segunda Guerra Mundial, volume 1: 1939-1942",
+   "autor": "Martin Gilbert",
+   "edicao": "Objetiva, 2023",
+   "paginas": 632,
+   "isbn": "9788539007578",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Panorama da guerra em várias frentes que usa diários, cartas e memórias de testemunhas dos dois lados.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788539007578/a-segunda-guerra-mundial-vol1-1939-1942"
+  },
+  "gilbert-segunda-guerra-2": {
+   "titulo": "A Segunda Guerra Mundial, volume 2: 1943-1945",
+   "autor": "Martin Gilbert",
+   "edicao": "Objetiva, 2025",
+   "paginas": 528,
+   "isbn": "9788539007585",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Continua do ponto em que a derrota alemã começa a aparecer. Passa pela Normandia, por Berlim e por Hiroshima, em ordem de data.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788539007585/a-segunda-guerra-mundial-vol2-1943-1945"
+  },
+  "judt-pos-guerra": {
+   "titulo": "Pós-guerra: uma história da Europa desde 1945",
+   "autor": "Tony Judt",
+   "edicao": "Objetiva, 2008",
+   "paginas": 880,
+   "isbn": "9788573028799",
+   "idioma": "pt-BR",
+   "nivel": "aprofunde",
+   "porque": "Conta a Europa do Leste e a do Oeste numa história só, das ruínas de 1945 até depois da queda do Muro.",
+   "conferido": "https://www.companhiadasletras.com.br/livro/9788573028799/pos-guerra"
   }
  },
  "referencias": {
-  "whe-roma": { "autor": "Joshua J. Mark", "titulo": "Ancient Rome", "obra": "World History Encyclopedia", "ano": "2009", "idioma": "en", "url": "https://www.worldhistory.org/Rome/" },
-  "whe-romulo": { "autor": "Brittany Garcia", "titulo": "Romulus and Remus", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/Romulus_and_Remus/" },
-  "wp-fundacao": { "autor": "Vários autores", "titulo": "Founding of Rome", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Founding_of_Rome" },
-  "wp-servio": { "autor": "Vários autores", "titulo": "Servius Tullius", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Servius_Tullius" },
-  "lumen-reis": { "autor": "Boundless", "titulo": "The Seven Kings", "obra": "Lumen Learning, Western Civilizations I", "ano": "s.d.", "idioma": "en", "url": "https://courses.lumenlearning.com/suny-fmcc-worldhistory/chapter/the-seven-kings/" },
-  "wp-queda-monarquia": { "autor": "Vários autores", "titulo": "Overthrow of the Roman monarchy", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Roman_monarchy" },
-  "whe-secessao": { "autor": "Harrison W. Mark", "titulo": "Secession of the Plebs", "obra": "World History Encyclopedia", "ano": "2026", "idioma": "en", "url": "https://www.worldhistory.org/Secession_of_the_Plebs/" },
-  "whe-doze-tabuas": { "autor": "Mark Cartwright", "titulo": "Twelve Tables", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/twelve_tables/" },
-  "whe-cartago": { "autor": "Joshua J. Mark", "titulo": "Carthage", "obra": "World History Encyclopedia", "ano": "2020", "idioma": "en", "url": "https://www.worldhistory.org/carthage/" },
-  "whe-segunda-punica": { "autor": "Mark Cartwright", "titulo": "Second Punic War", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/Second_Punic_War/" },
-  "whe-canas": { "autor": "Joshua J. Mark", "titulo": "Battle of Cannae", "obra": "World History Encyclopedia", "ano": "2020", "idioma": "en", "url": "https://www.worldhistory.org/Battle_of_Cannae/" },
-  "whe-anibal": { "autor": "Joshua J. Mark", "titulo": "Hannibal", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/hannibal/" },
-  "whe-terceira-punica": { "autor": "Mark Cartwright", "titulo": "Third Punic War", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/Third_Punic_War/" },
-  "wp-crise-republica": { "autor": "Vários autores", "titulo": "Crisis of the Roman Republic", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Roman_Republic" },
-  "whe-gracos": { "autor": "Donald L. Wasson", "titulo": "Gracchi Brothers", "obra": "World History Encyclopedia", "ano": "2023", "idioma": "en", "url": "https://www.worldhistory.org/Gracchi_Brothers/" },
-  "whe-sula": { "autor": "Jesse Sifuentes", "titulo": "Sulla's Reforms as Dictator", "obra": "World History Encyclopedia", "ano": "2019", "idioma": "en", "url": "https://www.worldhistory.org/article/1481/sullas-reforms-as-dictator/" },
-  "whe-espartaco": { "autor": "Donald L. Wasson", "titulo": "Spartacus", "obra": "World History Encyclopedia", "ano": "2014", "idioma": "en", "url": "https://www.worldhistory.org/spartacus/" },
-  "whe-triunvirato": { "autor": "Donald L. Wasson", "titulo": "First Triumvirate", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/First_Triumvirate/" },
-  "whe-cesar": { "autor": "Joshua J. Mark", "titulo": "Julius Caesar", "obra": "World History Encyclopedia", "ano": "2011", "idioma": "en", "url": "https://www.worldhistory.org/Julius_Caesar/" },
-  "osu-rubicao": { "autor": "Alyssa Kotva", "titulo": "Julius Caesar Crosses the Rubicon", "obra": "Origins, Ohio State University", "ano": "2024", "idioma": "en", "url": "https://origins.osu.edu/read/julius-caesar-crosses-rubicon" },
-  "antigone-rubicao": { "autor": "Robin Alington Maguire", "titulo": "How Julius Caesar Crossed the Rubicon and Took Ariminum: Part I", "obra": "Antigone", "ano": "2023", "idioma": "en", "url": "https://www.antigonejournal.com/2023/09/julius-caesar-crossing-rubicon/" },
-  "suetonio-julio": { "autor": "Suetônio", "titulo": "Vida de Júlio César", "obra": "edição Loeb de 1913, em LacusCurtius", "ano": "séc. 2 d.C.", "idioma": "en", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html", "antiga": true },
-  "suetonio-81-89": { "autor": "Suetônio", "titulo": "Vida de Júlio César, capítulos 81 a 89", "obra": "tradução de J. C. Rolfe, em Lexundria", "ano": "séc. 2 d.C.", "idioma": "en", "url": "https://lexundria.com/suet_jul/81-89/r", "antiga": true },
-  "suetonio-morte": { "autor": "Suetônio", "titulo": "Vida de Júlio César, capítulos 80 a 82", "obra": "tradução de Joseph Gavorse, em Livius.org", "ano": "séc. 2 d.C.", "idioma": "en", "url": "https://www.livius.org/sources/content/suetonius/suetonius-on-the-death-of-caesar/", "antiga": true },
-  "plutarco-61": { "autor": "Plutarco", "titulo": "Vida de César, capítulo 61 (as Lupercais)", "obra": "tradução de Robin Seager, em Livius.org", "ano": "séc. 1 a 2 d.C.", "idioma": "en", "url": "https://www.livius.org/sources/content/plutarch/plutarchs-caesar/the-lupercalia-incident/", "antiga": true },
-  "plutarco-66": { "autor": "Plutarco", "titulo": "Vida de César, capítulo 66 (o ataque)", "obra": "tradução de Bernadotte Perrin, em Lexundria", "ano": "séc. 1 a 2 d.C.", "idioma": "en", "url": "https://lexundria.com/plut_caes/66/prr", "antiga": true },
-  "wp-assassinato": { "autor": "Vários autores", "titulo": "Assassination of Julius Caesar", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Liberatores" },
-  "whe-assassinato": { "autor": "Donald L. Wasson (tradução de Ricardo Albuquerque)", "titulo": "O Assassinato de Júlio César", "obra": "World History Encyclopedia", "ano": "2023", "idioma": "pt", "url": "https://www.worldhistory.org/trans/pt/2-803/o-assassinato-de-julio-cesar/" },
-  "grout-idos": { "autor": "Encyclopaedia Romana", "titulo": "Ides of March: The Death of Caesar", "obra": "Universidade de Chicago", "ano": "s.d.", "idioma": "en", "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/calendar/ides.html" },
-  "whe-cassio": { "autor": "Harrison W. Mark", "titulo": "Gaius Cassius Longinus: Liberator, Tyrannicide, or Traitor?", "obra": "World History Encyclopedia", "ano": "2026", "idioma": "en", "url": "https://www.worldhistory.org/Gaius_Cassius_Longinus/" },
-  "whe-filipos": { "autor": "Mark Cartwright", "titulo": "The Battle of Philippi 42 BCE", "obra": "World History Encyclopedia", "ano": "2014", "idioma": "en", "url": "https://www.worldhistory.org/article/773/the-battle-of-philippi-42-bce/" },
-  "apiano-filipos": { "autor": "Apiano", "titulo": "Guerras Civis, livro 4 (Filipos)", "obra": "tradução de Horace White, em Livius.org", "ano": "séc. 2 d.C.", "idioma": "en", "url": "https://livius.org/articles/battle/philippi-42-bce", "antiga": true },
-  "whe-segundo-triunvirato": { "autor": "Donald L. Wasson", "titulo": "Second Triumvirate", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/Second_Triumvirate/" },
-  "whe-acio": { "autor": "Joshua J. Mark", "titulo": "Battle of Actium", "obra": "World History Encyclopedia", "ano": "2019", "idioma": "en", "url": "https://www.worldhistory.org/Battle_of_Actium/" },
-  "whe-augusto": { "autor": "Joshua J. Mark", "titulo": "Augustus", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/augustus/" },
-  "livius-augusto": { "autor": "Jona Lendering", "titulo": "Augustus", "obra": "Livius.org", "ano": "2014, revisto em 2020", "idioma": "en", "url": "https://www.livius.org/person/augustus/" },
-  "whe-imperio": { "autor": "Joshua J. Mark", "titulo": "Roman Empire", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/Roman_Empire/" },
-  "whe-nero": { "autor": "Harrison W. Mark", "titulo": "Nero: The Artist Who Became an Emperor Who Became a Tyrant", "obra": "World History Encyclopedia", "ano": "2026", "idioma": "en", "url": "https://www.worldhistory.org/Nero/" },
-  "whe-pompeia": { "autor": "Mark Cartwright", "titulo": "Pompeii", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/pompeii/" },
-  "getty-vesuvio": { "autor": "Kenneth Lapatin", "titulo": "When Did Vesuvius Erupt? The Evidence for and against August 24", "obra": "Getty", "ano": "2019", "idioma": "en", "url": "https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/" },
-  "whe-coliseu": { "autor": "Mark Cartwright", "titulo": "Colosseum", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/Colosseum/" },
-  "whe-trajano": { "autor": "Donald L. Wasson", "titulo": "Trajan", "obra": "World History Encyclopedia", "ano": "2013", "idioma": "en", "url": "https://worldhistory.org/trajan/" },
-  "whe-extensao": { "autor": "Donald L. Wasson", "titulo": "The Extent of the Roman Empire", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/article/851/the-extent-of-the-roman-empire/" },
-  "wp-marco-aurelio": { "autor": "Vários autores", "titulo": "Marcus Aurelius", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius" },
-  "wp-caracala": { "autor": "Vários autores", "titulo": "Constitutio Antoniniana", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana" },
-  "whe-crise-iii": { "autor": "Joshua J. Mark", "titulo": "The Crisis of the Third Century", "obra": "World History Encyclopedia", "ano": "2026", "idioma": "en", "url": "https://www.worldhistory.org/Crisis_of_the_Third_Century/" },
-  "whe-diocleciano": { "autor": "Donald L. Wasson (tradução de Jessica da Costa Minati Moraes)", "titulo": "Diocleciano", "obra": "World History Encyclopedia", "ano": "2025", "idioma": "pt", "url": "https://www.worldhistory.org/trans/pt/1-697/diocleciano/" },
-  "wp-milao": { "autor": "Vários autores", "titulo": "Edict of Milan", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Edict_of_Milan" },
-  "oup-constantinopla": { "autor": "OUPblog", "titulo": "Constantine dedicates Constantinople", "obra": "Oxford University Press", "ano": "2012", "idioma": "en", "url": "https://blog.oup.com/2012/05/constantine-dedicates-constantinople/" },
-  "wp-teodosio": { "autor": "Vários autores", "titulo": "Theodosius I", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Theodosius_I" },
-  "whe-saque-410": { "autor": "Donald L. Wasson", "titulo": "Sack of Rome 410 CE", "obra": "World History Encyclopedia", "ano": "2019", "idioma": "en", "url": "https://www.worldhistory.org/article/1449/sack-of-rome-410-ce/" },
-  "ebsco-410": { "autor": "Mary Evelyn Jegen e Nicholas Birns", "titulo": "Gothic Armies Sack Rome", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://www.ebsco.com/research-starters/history/gothic-armies-sack-rome" },
-  "whe-odoacro": { "autor": "Joshua J. Mark", "titulo": "Odoacer", "obra": "World History Encyclopedia", "ano": "2014", "idioma": "en", "url": "https://www.worldhistory.org/Odoacer/" },
-  "whe-continuidade": { "autor": "Michael Arnheim", "titulo": "Continuity and Change after the Fall of the Roman Empire", "obra": "World History Encyclopedia", "ano": "2022", "idioma": "en", "url": "https://www.worldhistory.org/article/2027/continuity-and-change-after-the-fall-of-the-roman/" },
-  "imperium-reis": { "autor": "Jakub Jasiński", "titulo": "Roman kings", "obra": "IMPERIUM ROMANUM", "ano": "s.d.", "idioma": "en", "url": "https://imperiumromanum.pl/en/roman-constitution/roman-kingdom/roman-kings/" },
-  "wp-tulo": { "autor": "Vários autores", "titulo": "Tullus Hostilius", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Tullus_Hostilius" },
-  "unrv-inicio": { "autor": "UNRV", "titulo": "Founding of Rome (cronologia)", "obra": "UNRV.com", "ano": "s.d.", "idioma": "en", "url": "https://www.unrv.com/empire/early-roman-timeline.php" },
-  "unrv-5": { "autor": "UNRV", "titulo": "Roman Timeline of the 5th Century BC", "obra": "UNRV.com", "ano": "s.d.", "idioma": "en", "url": "https://www.unrv.com/empire/roman-timeline-5th-century.php" },
-  "unrv-4": { "autor": "UNRV", "titulo": "Roman Timeline of Events (século 4 a.C.)", "obra": "UNRV.com", "ano": "s.d.", "idioma": "en", "url": "https://unrv.com/empire/roman-timeline-4th-century.php" },
-  "unrv-3": { "autor": "UNRV", "titulo": "Roman Timeline of the 3rd Century BC", "obra": "UNRV.com", "ano": "s.d.", "idioma": "en", "url": "https://www.unrv.com/empire/roman-timeline-3rd-century.php" },
-  "unrv-2": { "autor": "UNRV", "titulo": "Roman Timeline of the 2nd Century BC", "obra": "UNRV.com", "ano": "s.d.", "idioma": "en", "url": "https://www.unrv.com/empire/roman-timeline-2nd-century.php" },
-  "whe-crono-roma": { "autor": "World History Encyclopedia", "titulo": "Timeline: Rome", "obra": "World History Encyclopedia", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://www.worldhistory.org/timeline/Rome/" },
-  "whe-crono-republica": { "autor": "World History Encyclopedia", "titulo": "Timeline: Roman Republic", "obra": "World History Encyclopedia", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://worldhistory.org/timeline/Roman_Republic" },
-  "whe-porsena": { "autor": "Mark Cartwright", "titulo": "Lars Porsenna", "obra": "World History Encyclopedia", "ano": "2017", "idioma": "en", "url": "https://www.worldhistory.org/Lars_Porsenna/" },
-  "whe-cincinato": { "autor": "Donald L. Wasson", "titulo": "Cincinnatus", "obra": "World History Encyclopedia", "ano": "2017", "idioma": "en", "url": "https://www.worldhistory.org/Cincinnatus/" },
-  "livius-camilo": { "autor": "Jona Lendering", "titulo": "Marcus Furius Camillus (2)", "obra": "Livius.org", "ano": "s.d.", "idioma": "en", "url": "https://www.livius.org/articles/person/furius-camillus-1/marcus-furius-camillus-2/" },
-  "whe-saque-gaules": { "autor": "Ludwig Heinrich Dyck", "titulo": "The Sack of Rome by the Gauls, 390 BCE", "obra": "World History Encyclopedia", "ano": "2018", "idioma": "en", "url": "https://www.worldhistory.org/article/910/the-sack-of-rome-by-the-gauls-390-bce" },
-  "natgeo-saque": { "autor": "Javier Negrete", "titulo": "The first sack of Rome wasn't when you think it was", "obra": "National Geographic", "ano": "2024", "idioma": "en", "url": "https://www.nationalgeographic.com/premium/article/first-sack-of-rome-gaul" },
-  "wp-samnitas": { "autor": "Vários autores", "titulo": "Timeline of the Samnite Wars", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Samnite_Wars" },
-  "wp-apio": { "autor": "Vários autores", "titulo": "Appius Claudius Caecus", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Appius_Claudius_Caecus" },
-  "ebsco-aqueduto": { "autor": "M. Joseph Costelloe e Amy Ackerberg-Hastings", "titulo": "First Roman Aqueduct Is Built", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://ebsco.com/research-starters/anthropology/first-roman-aqueduct-built" },
-  "whe-pirro": { "autor": "Mark Cartwright", "titulo": "Pyrrhus", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/pyrrhus" },
-  "archaeology-arena": { "autor": "Shelby Brown", "titulo": "The Roman Arena", "obra": "Archaeology", "ano": "2007", "idioma": "en", "url": "https://archaeology.org/issues/online/features/the-roman-arena/" },
-  "nyu-siracusa": { "autor": "New York University", "titulo": "Siege of Syracuse", "obra": "Archimedes, NYU", "ano": "s.d.", "idioma": "en", "url": "https://math.nyu.edu/Archimedes/Siege/Summary.html" },
-  "ebsco-macedonia": { "autor": "Craige B. Champion", "titulo": "Macedonian Wars", "obra": "EBSCO Research Starters", "ano": "2019", "idioma": "en", "url": "https://ebsco.com/research-starters/history/macedonian-wars" },
-  "collector-magnesia": { "autor": "Neil Middleton", "titulo": "How Antiochus the Great's Brilliant Plan to Crush Rome Backfired", "obra": "TheCollector", "ano": "2026", "idioma": "en", "url": "https://www.thecollector.com/battle-magnesia-rome-seleucids/" },
-  "ebsco-corinto": { "autor": "James T. Chambers", "titulo": "Sack of Corinth", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://ebsco.com/research-starters/history/sack-corinth" },
-  "whe-mario": { "autor": "Marc Hyden", "titulo": "Gaius Marius", "obra": "World History Encyclopedia", "ano": "2017", "idioma": "en", "url": "https://www.worldhistory.org/Gaius_Marius/" },
-  "whe-guerra-social": { "autor": "Donald L. Wasson", "titulo": "Social War", "obra": "World History Encyclopedia", "ano": "2022", "idioma": "en", "url": "https://www.worldhistory.org/Social_War/" },
-  "whe-pompeu": { "autor": "James Lloyd", "titulo": "Pompey", "obra": "World History Encyclopedia", "ano": "2013", "idioma": "en", "url": "https://www.worldhistory.org/pompey/" },
-  "whe-catilina": { "autor": "Donald L. Wasson (tradução de Ricardo Albuquerque)", "titulo": "Cícero e a Conspiração de Catilina", "obra": "World History Encyclopedia", "ano": "2022", "idioma": "pt", "url": "https://www.worldhistory.org/trans/pt/2-861/cicero-e-a-conspiracao-de-catilina/" },
-  "whe-cicero": { "autor": "James Lloyd", "titulo": "Cicero", "obra": "World History Encyclopedia", "ano": "2013", "idioma": "en", "url": "https://worldhistory.org/Cicero/" },
-  "whe-teutoburgo": { "autor": "Karen Schousboe", "titulo": "Battle of Teutoburg Forest", "obra": "World History Encyclopedia", "ano": "2017", "idioma": "en", "url": "https://www.worldhistory.org/article/1010/battle-of-teutoburg-forest" },
-  "ebsco-jesus": { "autor": "Paul L. Redditt", "titulo": "Crucifixion of Jesus Christ", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://www.ebsco.com/research-starters/history/crucifixion-jesus-christ" },
-  "ebsco-caligula": { "autor": "EBSCO", "titulo": "Emperor Caligula Is Assassinated", "obra": "EBSCO Research Starters", "ano": "2019", "idioma": "en", "url": "https://ebsco.com/research-starters/history/emperor-caligula-assassinated" },
-  "whe-britania": { "autor": "Donald L. Wasson", "titulo": "Roman Britain", "obra": "World History Encyclopedia", "ano": "2017", "idioma": "en", "url": "https://www.worldhistory.org/Roman_Britain" },
-  "ebsco-quatro": { "autor": "Thomas I. Crimando", "titulo": "Year of the Four Emperors", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://ebsco.com/research-starters/history/year-four-emperors" },
-  "whe-jerusalem": { "autor": "Tyler Perry", "titulo": "The Siege of Jerusalem in 70 CE", "obra": "World History Encyclopedia", "ano": "2022", "idioma": "en", "url": "https://www.worldhistory.org/article/1993/the-siege-of-jerusalem-in-70-ce/" },
-  "livius-massada": { "autor": "Jona Lendering", "titulo": "Roman-Jewish Wars (6): Masada", "obra": "Livius.org", "ano": "s.d.", "idioma": "en", "url": "https://livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-6" },
-  "whe-adriano": { "autor": "Joshua J. Mark", "titulo": "Hadrian", "obra": "World History Encyclopedia", "ano": "2021", "idioma": "en", "url": "https://www.worldhistory.org/hadrian/" },
-  "whe-peste": { "autor": "John Horgan", "titulo": "Antonine Plague", "obra": "World History Encyclopedia", "ano": "2019", "idioma": "en", "url": "https://www.worldhistory.org/Antonine_Plague/" },
-  "whe-severo": { "autor": "Patrick Hurley", "titulo": "Septimius Severus", "obra": "World History Encyclopedia", "ano": "2011", "idioma": "en", "url": "https://worldhistory.org/Septimius_Severus" },
-  "ebsco-termas": { "autor": "Eric Bullard", "titulo": "Baths of Caracalla", "obra": "EBSCO Research Starters", "ano": "2019", "idioma": "en", "url": "https://ebsco.com/research-starters/anthropology/baths-caracalla" },
-  "luc-decio": { "autor": "Geoffrey Nathan e Robin McMahon", "titulo": "Trajan Decius (249-251 A.D.) and Usurpers During His Reign", "obra": "Loyola University Chicago", "ano": "s.d.", "idioma": "en", "url": "https://roman-emperors.sites.luc.edu/decius.htm" },
-  "aramco-milenio": { "autor": "Frank L. Holt", "titulo": "The Roman Millennium", "obra": "Saudi Aramco World", "ano": "2000", "idioma": "en", "url": "https://archive.aramcoworld.com/issue/200001/the.roman.millennium.htm" },
-  "wp-valeriano": { "autor": "Vários autores", "titulo": "Valerian (emperor)", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Valerian_(emperor)" },
-  "whe-aureliano": { "autor": "Patrick Hurley", "titulo": "Aurelian", "obra": "World History Encyclopedia", "ano": "2011", "idioma": "en", "url": "https://www.worldhistory.org/Aurelian/" },
-  "wp-precos": { "autor": "Vários autores", "titulo": "Edict on Maximum Prices", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Edict_on_Prices" },
-  "ht-milvia": { "autor": "History Today", "titulo": "The Battle of the Milvian Bridge", "obra": "History Today", "ano": "s.d.", "idioma": "en", "url": "https://www.historytoday.com/archive/battle-milvian-bridge" },
-  "wp-niceia": { "autor": "Vários autores", "titulo": "First Council of Nicaea", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea" },
-  "ebsco-juliano": { "autor": "Michael B. Hornum", "titulo": "Julian the Apostate", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/julian-apostate" },
-  "historynet-adrianopolis": { "autor": "Adrian Goldsworthy", "titulo": "The Roman Empire Loses Its Grip at Adrianople in 378 A.D.", "obra": "HistoryNet", "ano": "s.d.", "idioma": "en", "url": "https://historynet.com/the-roman-empire-loses-its-grip-at-adrianople-in-ad-378/" },
-  "wp-reno": { "autor": "Vários autores", "titulo": "Crossing of the Rhine", "obra": "Wikipédia em inglês", "ano": "consulta em dez. 2026", "idioma": "en", "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Rhine" },
-  "whe-vandalos": { "autor": "Joshua J. Mark", "titulo": "Vandals", "obra": "World History Encyclopedia", "ano": "2014", "idioma": "en", "url": "https://www.worldhistory.org/Vandals/" },
-  "ebsco-vandalos": { "autor": "Mary Evelyn Jegen e Nicholas Birns", "titulo": "Vandals Seize Carthage", "obra": "EBSCO Research Starters", "ano": "2022", "idioma": "en", "url": "https://ebsco.com/research-starters/history/vandals-seize-carthage" },
-  "whe-catalaunicos": { "autor": "Joshua J. Mark", "titulo": "The Battle of the Catalaunian Fields", "obra": "World History Encyclopedia", "ano": "2016", "idioma": "en", "url": "https://www.worldhistory.org/article/995/the-battle-of-the-catalaunian-fields/" }
+  "whe-roma": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Ancient Rome",
+   "obra": "World History Encyclopedia",
+   "ano": "2009",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Rome/"
+  },
+  "whe-romulo": {
+   "autor": "Brittany Garcia",
+   "titulo": "Romulus and Remus",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Romulus_and_Remus/"
+  },
+  "wp-fundacao": {
+   "autor": "Vários autores",
+   "titulo": "Founding of Rome",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Founding_of_Rome"
+  },
+  "wp-servio": {
+   "autor": "Vários autores",
+   "titulo": "Servius Tullius",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Servius_Tullius"
+  },
+  "lumen-reis": {
+   "autor": "Boundless",
+   "titulo": "The Seven Kings",
+   "obra": "Lumen Learning, Western Civilizations I",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://courses.lumenlearning.com/suny-fmcc-worldhistory/chapter/the-seven-kings/"
+  },
+  "wp-queda-monarquia": {
+   "autor": "Vários autores",
+   "titulo": "Overthrow of the Roman monarchy",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Overthrow_of_the_Roman_monarchy"
+  },
+  "whe-secessao": {
+   "autor": "Harrison W. Mark",
+   "titulo": "Secession of the Plebs",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Secession_of_the_Plebs/"
+  },
+  "whe-doze-tabuas": {
+   "autor": "Mark Cartwright",
+   "titulo": "Twelve Tables",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/twelve_tables/"
+  },
+  "whe-cartago": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Carthage",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/carthage/"
+  },
+  "whe-segunda-punica": {
+   "autor": "Mark Cartwright",
+   "titulo": "Second Punic War",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Second_Punic_War/"
+  },
+  "whe-canas": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Battle of Cannae",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Battle_of_Cannae/"
+  },
+  "whe-anibal": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Hannibal",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/hannibal/"
+  },
+  "whe-terceira-punica": {
+   "autor": "Mark Cartwright",
+   "titulo": "Third Punic War",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Third_Punic_War/"
+  },
+  "wp-crise-republica": {
+   "autor": "Vários autores",
+   "titulo": "Crisis of the Roman Republic",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Crisis_of_the_Roman_Republic"
+  },
+  "whe-gracos": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Gracchi Brothers",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Gracchi_Brothers/"
+  },
+  "whe-sula": {
+   "autor": "Jesse Sifuentes",
+   "titulo": "Sulla's Reforms as Dictator",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1481/sullas-reforms-as-dictator/"
+  },
+  "whe-espartaco": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Spartacus",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/spartacus/"
+  },
+  "whe-triunvirato": {
+   "autor": "Donald L. Wasson",
+   "titulo": "First Triumvirate",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/First_Triumvirate/"
+  },
+  "whe-cesar": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Julius Caesar",
+   "obra": "World History Encyclopedia",
+   "ano": "2011",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Julius_Caesar/"
+  },
+  "osu-rubicao": {
+   "autor": "Alyssa Kotva",
+   "titulo": "Julius Caesar Crosses the Rubicon",
+   "obra": "Origins, Ohio State University",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://origins.osu.edu/read/julius-caesar-crosses-rubicon"
+  },
+  "antigone-rubicao": {
+   "autor": "Robin Alington Maguire",
+   "titulo": "How Julius Caesar Crossed the Rubicon and Took Ariminum: Part I",
+   "obra": "Antigone",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.antigonejournal.com/2023/09/julius-caesar-crossing-rubicon/"
+  },
+  "suetonio-julio": {
+   "autor": "Suetônio",
+   "titulo": "Vida de Júlio César",
+   "obra": "edição Loeb de 1913, em LacusCurtius",
+   "ano": "séc. 2 d.C.",
+   "idioma": "en",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html",
+   "antiga": true
+  },
+  "suetonio-81-89": {
+   "autor": "Suetônio",
+   "titulo": "Vida de Júlio César, capítulos 81 a 89",
+   "obra": "tradução de J. C. Rolfe, em Lexundria",
+   "ano": "séc. 2 d.C.",
+   "idioma": "en",
+   "url": "https://lexundria.com/suet_jul/81-89/r",
+   "antiga": true
+  },
+  "suetonio-morte": {
+   "autor": "Suetônio",
+   "titulo": "Vida de Júlio César, capítulos 80 a 82",
+   "obra": "tradução de Joseph Gavorse, em Livius.org",
+   "ano": "séc. 2 d.C.",
+   "idioma": "en",
+   "url": "https://www.livius.org/sources/content/suetonius/suetonius-on-the-death-of-caesar/",
+   "antiga": true
+  },
+  "plutarco-61": {
+   "autor": "Plutarco",
+   "titulo": "Vida de César, capítulo 61 (as Lupercais)",
+   "obra": "tradução de Robin Seager, em Livius.org",
+   "ano": "séc. 1 a 2 d.C.",
+   "idioma": "en",
+   "url": "https://www.livius.org/sources/content/plutarch/plutarchs-caesar/the-lupercalia-incident/",
+   "antiga": true
+  },
+  "plutarco-66": {
+   "autor": "Plutarco",
+   "titulo": "Vida de César, capítulo 66 (o ataque)",
+   "obra": "tradução de Bernadotte Perrin, em Lexundria",
+   "ano": "séc. 1 a 2 d.C.",
+   "idioma": "en",
+   "url": "https://lexundria.com/plut_caes/66/prr",
+   "antiga": true
+  },
+  "wp-assassinato": {
+   "autor": "Vários autores",
+   "titulo": "Assassination of Julius Caesar",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Liberatores"
+  },
+  "whe-assassinato": {
+   "autor": "Donald L. Wasson (tradução de Ricardo Albuquerque)",
+   "titulo": "O Assassinato de Júlio César",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/2-803/o-assassinato-de-julio-cesar/"
+  },
+  "grout-idos": {
+   "autor": "Encyclopaedia Romana",
+   "titulo": "Ides of March: The Death of Caesar",
+   "obra": "Universidade de Chicago",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/calendar/ides.html"
+  },
+  "whe-cassio": {
+   "autor": "Harrison W. Mark",
+   "titulo": "Gaius Cassius Longinus: Liberator, Tyrannicide, or Traitor?",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Gaius_Cassius_Longinus/"
+  },
+  "whe-filipos": {
+   "autor": "Mark Cartwright",
+   "titulo": "The Battle of Philippi 42 BCE",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/773/the-battle-of-philippi-42-bce/"
+  },
+  "apiano-filipos": {
+   "autor": "Apiano",
+   "titulo": "Guerras Civis, livro 4 (Filipos)",
+   "obra": "tradução de Horace White, em Livius.org",
+   "ano": "séc. 2 d.C.",
+   "idioma": "en",
+   "url": "https://livius.org/articles/battle/philippi-42-bce",
+   "antiga": true
+  },
+  "whe-segundo-triunvirato": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Second Triumvirate",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Second_Triumvirate/"
+  },
+  "whe-acio": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Battle of Actium",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Battle_of_Actium/"
+  },
+  "whe-augusto": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Augustus",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/augustus/"
+  },
+  "livius-augusto": {
+   "autor": "Jona Lendering",
+   "titulo": "Augustus",
+   "obra": "Livius.org",
+   "ano": "2014, revisto em 2020",
+   "idioma": "en",
+   "url": "https://www.livius.org/person/augustus/"
+  },
+  "whe-imperio": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Roman Empire",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Roman_Empire/"
+  },
+  "whe-nero": {
+   "autor": "Harrison W. Mark",
+   "titulo": "Nero: The Artist Who Became an Emperor Who Became a Tyrant",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Nero/"
+  },
+  "whe-pompeia": {
+   "autor": "Mark Cartwright",
+   "titulo": "Pompeii",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/pompeii/"
+  },
+  "getty-vesuvio": {
+   "autor": "Kenneth Lapatin",
+   "titulo": "When Did Vesuvius Erupt? The Evidence for and against August 24",
+   "obra": "Getty",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/"
+  },
+  "whe-coliseu": {
+   "autor": "Mark Cartwright",
+   "titulo": "Colosseum",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Colosseum/"
+  },
+  "whe-trajano": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Trajan",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://worldhistory.org/trajan/"
+  },
+  "whe-extensao": {
+   "autor": "Donald L. Wasson",
+   "titulo": "The Extent of the Roman Empire",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/851/the-extent-of-the-roman-empire/"
+  },
+  "wp-marco-aurelio": {
+   "autor": "Vários autores",
+   "titulo": "Marcus Aurelius",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Aurelius"
+  },
+  "wp-caracala": {
+   "autor": "Vários autores",
+   "titulo": "Constitutio Antoniniana",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana"
+  },
+  "whe-crise-iii": {
+   "autor": "Joshua J. Mark",
+   "titulo": "The Crisis of the Third Century",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Crisis_of_the_Third_Century/"
+  },
+  "whe-diocleciano": {
+   "autor": "Donald L. Wasson (tradução de Jessica da Costa Minati Moraes)",
+   "titulo": "Diocleciano",
+   "obra": "World History Encyclopedia",
+   "ano": "2025",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/1-697/diocleciano/"
+  },
+  "wp-milao": {
+   "autor": "Vários autores",
+   "titulo": "Edict of Milan",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  },
+  "oup-constantinopla": {
+   "autor": "OUPblog",
+   "titulo": "Constantine dedicates Constantinople",
+   "obra": "Oxford University Press",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://blog.oup.com/2012/05/constantine-dedicates-constantinople/"
+  },
+  "wp-teodosio": {
+   "autor": "Vários autores",
+   "titulo": "Theodosius I",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Theodosius_I"
+  },
+  "whe-saque-410": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Sack of Rome 410 CE",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1449/sack-of-rome-410-ce/"
+  },
+  "ebsco-410": {
+   "autor": "Mary Evelyn Jegen e Nicholas Birns",
+   "titulo": "Gothic Armies Sack Rome",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/history/gothic-armies-sack-rome"
+  },
+  "whe-odoacro": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Odoacer",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Odoacer/"
+  },
+  "whe-continuidade": {
+   "autor": "Michael Arnheim",
+   "titulo": "Continuity and Change after the Fall of the Roman Empire",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/2027/continuity-and-change-after-the-fall-of-the-roman/"
+  },
+  "imperium-reis": {
+   "autor": "Jakub Jasiński",
+   "titulo": "Roman kings",
+   "obra": "IMPERIUM ROMANUM",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://imperiumromanum.pl/en/roman-constitution/roman-kingdom/roman-kings/"
+  },
+  "wp-tulo": {
+   "autor": "Vários autores",
+   "titulo": "Tullus Hostilius",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Tullus_Hostilius"
+  },
+  "unrv-inicio": {
+   "autor": "UNRV",
+   "titulo": "Founding of Rome (cronologia)",
+   "obra": "UNRV.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.unrv.com/empire/early-roman-timeline.php"
+  },
+  "unrv-5": {
+   "autor": "UNRV",
+   "titulo": "Roman Timeline of the 5th Century BC",
+   "obra": "UNRV.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.unrv.com/empire/roman-timeline-5th-century.php"
+  },
+  "unrv-4": {
+   "autor": "UNRV",
+   "titulo": "Roman Timeline of Events (século 4 a.C.)",
+   "obra": "UNRV.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://unrv.com/empire/roman-timeline-4th-century.php"
+  },
+  "unrv-3": {
+   "autor": "UNRV",
+   "titulo": "Roman Timeline of the 3rd Century BC",
+   "obra": "UNRV.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.unrv.com/empire/roman-timeline-3rd-century.php"
+  },
+  "unrv-2": {
+   "autor": "UNRV",
+   "titulo": "Roman Timeline of the 2nd Century BC",
+   "obra": "UNRV.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.unrv.com/empire/roman-timeline-2nd-century.php"
+  },
+  "whe-crono-roma": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Timeline: Rome",
+   "obra": "World History Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Rome/"
+  },
+  "whe-crono-republica": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Timeline: Roman Republic",
+   "obra": "World History Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://worldhistory.org/timeline/Roman_Republic"
+  },
+  "whe-porsena": {
+   "autor": "Mark Cartwright",
+   "titulo": "Lars Porsenna",
+   "obra": "World History Encyclopedia",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Lars_Porsenna/"
+  },
+  "whe-cincinato": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Cincinnatus",
+   "obra": "World History Encyclopedia",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Cincinnatus/"
+  },
+  "livius-camilo": {
+   "autor": "Jona Lendering",
+   "titulo": "Marcus Furius Camillus (2)",
+   "obra": "Livius.org",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.livius.org/articles/person/furius-camillus-1/marcus-furius-camillus-2/"
+  },
+  "whe-saque-gaules": {
+   "autor": "Ludwig Heinrich Dyck",
+   "titulo": "The Sack of Rome by the Gauls, 390 BCE",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/910/the-sack-of-rome-by-the-gauls-390-bce"
+  },
+  "natgeo-saque": {
+   "autor": "Javier Negrete",
+   "titulo": "The first sack of Rome wasn't when you think it was",
+   "obra": "National Geographic",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://www.nationalgeographic.com/premium/article/first-sack-of-rome-gaul"
+  },
+  "wp-samnitas": {
+   "autor": "Vários autores",
+   "titulo": "Timeline of the Samnite Wars",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Samnite_Wars"
+  },
+  "wp-apio": {
+   "autor": "Vários autores",
+   "titulo": "Appius Claudius Caecus",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Appius_Claudius_Caecus"
+  },
+  "ebsco-aqueduto": {
+   "autor": "M. Joseph Costelloe e Amy Ackerberg-Hastings",
+   "titulo": "First Roman Aqueduct Is Built",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/anthropology/first-roman-aqueduct-built"
+  },
+  "whe-pirro": {
+   "autor": "Mark Cartwright",
+   "titulo": "Pyrrhus",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/pyrrhus"
+  },
+  "archaeology-arena": {
+   "autor": "Shelby Brown",
+   "titulo": "The Roman Arena",
+   "obra": "Archaeology",
+   "ano": "2007",
+   "idioma": "en",
+   "url": "https://archaeology.org/issues/online/features/the-roman-arena/"
+  },
+  "nyu-siracusa": {
+   "autor": "New York University",
+   "titulo": "Siege of Syracuse",
+   "obra": "Archimedes, NYU",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://math.nyu.edu/Archimedes/Siege/Summary.html"
+  },
+  "ebsco-macedonia": {
+   "autor": "Craige B. Champion",
+   "titulo": "Macedonian Wars",
+   "obra": "EBSCO Research Starters",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/macedonian-wars"
+  },
+  "collector-magnesia": {
+   "autor": "Neil Middleton",
+   "titulo": "How Antiochus the Great's Brilliant Plan to Crush Rome Backfired",
+   "obra": "TheCollector",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.thecollector.com/battle-magnesia-rome-seleucids/"
+  },
+  "ebsco-corinto": {
+   "autor": "James T. Chambers",
+   "titulo": "Sack of Corinth",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/sack-corinth"
+  },
+  "whe-mario": {
+   "autor": "Marc Hyden",
+   "titulo": "Gaius Marius",
+   "obra": "World History Encyclopedia",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Gaius_Marius/"
+  },
+  "whe-guerra-social": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Social War",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Social_War/"
+  },
+  "whe-pompeu": {
+   "autor": "James Lloyd",
+   "titulo": "Pompey",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/pompey/"
+  },
+  "whe-catilina": {
+   "autor": "Donald L. Wasson (tradução de Ricardo Albuquerque)",
+   "titulo": "Cícero e a Conspiração de Catilina",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/2-861/cicero-e-a-conspiracao-de-catilina/"
+  },
+  "whe-cicero": {
+   "autor": "James Lloyd",
+   "titulo": "Cicero",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Cicero/"
+  },
+  "whe-teutoburgo": {
+   "autor": "Karen Schousboe",
+   "titulo": "Battle of Teutoburg Forest",
+   "obra": "World History Encyclopedia",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1010/battle-of-teutoburg-forest"
+  },
+  "ebsco-jesus": {
+   "autor": "Paul L. Redditt",
+   "titulo": "Crucifixion of Jesus Christ",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/history/crucifixion-jesus-christ"
+  },
+  "ebsco-caligula": {
+   "autor": "EBSCO",
+   "titulo": "Emperor Caligula Is Assassinated",
+   "obra": "EBSCO Research Starters",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/emperor-caligula-assassinated"
+  },
+  "whe-britania": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Roman Britain",
+   "obra": "World History Encyclopedia",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Roman_Britain"
+  },
+  "ebsco-quatro": {
+   "autor": "Thomas I. Crimando",
+   "titulo": "Year of the Four Emperors",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/year-four-emperors"
+  },
+  "whe-jerusalem": {
+   "autor": "Tyler Perry",
+   "titulo": "The Siege of Jerusalem in 70 CE",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1993/the-siege-of-jerusalem-in-70-ce/"
+  },
+  "livius-massada": {
+   "autor": "Jona Lendering",
+   "titulo": "Roman-Jewish Wars (6): Masada",
+   "obra": "Livius.org",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-6"
+  },
+  "whe-adriano": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Hadrian",
+   "obra": "World History Encyclopedia",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/hadrian/"
+  },
+  "whe-peste": {
+   "autor": "John Horgan",
+   "titulo": "Antonine Plague",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Antonine_Plague/"
+  },
+  "whe-severo": {
+   "autor": "Patrick Hurley",
+   "titulo": "Septimius Severus",
+   "obra": "World History Encyclopedia",
+   "ano": "2011",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Septimius_Severus"
+  },
+  "ebsco-termas": {
+   "autor": "Eric Bullard",
+   "titulo": "Baths of Caracalla",
+   "obra": "EBSCO Research Starters",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/anthropology/baths-caracalla"
+  },
+  "luc-decio": {
+   "autor": "Geoffrey Nathan e Robin McMahon",
+   "titulo": "Trajan Decius (249-251 A.D.) and Usurpers During His Reign",
+   "obra": "Loyola University Chicago",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://roman-emperors.sites.luc.edu/decius.htm"
+  },
+  "aramco-milenio": {
+   "autor": "Frank L. Holt",
+   "titulo": "The Roman Millennium",
+   "obra": "Saudi Aramco World",
+   "ano": "2000",
+   "idioma": "en",
+   "url": "https://archive.aramcoworld.com/issue/200001/the.roman.millennium.htm"
+  },
+  "wp-valeriano": {
+   "autor": "Vários autores",
+   "titulo": "Valerian (emperor)",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Valerian_(emperor)"
+  },
+  "whe-aureliano": {
+   "autor": "Patrick Hurley",
+   "titulo": "Aurelian",
+   "obra": "World History Encyclopedia",
+   "ano": "2011",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Aurelian/"
+  },
+  "wp-precos": {
+   "autor": "Vários autores",
+   "titulo": "Edict on Maximum Prices",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Edict_on_Prices"
+  },
+  "ht-milvia": {
+   "autor": "History Today",
+   "titulo": "The Battle of the Milvian Bridge",
+   "obra": "History Today",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.historytoday.com/archive/battle-milvian-bridge"
+  },
+  "wp-niceia": {
+   "autor": "Vários autores",
+   "titulo": "First Council of Nicaea",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  },
+  "ebsco-juliano": {
+   "autor": "Michael B. Hornum",
+   "titulo": "Julian the Apostate",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/julian-apostate"
+  },
+  "historynet-adrianopolis": {
+   "autor": "Adrian Goldsworthy",
+   "titulo": "The Roman Empire Loses Its Grip at Adrianople in 378 A.D.",
+   "obra": "HistoryNet",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://historynet.com/the-roman-empire-loses-its-grip-at-adrianople-in-ad-378/"
+  },
+  "wp-reno": {
+   "autor": "Vários autores",
+   "titulo": "Crossing of the Rhine",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Rhine"
+  },
+  "whe-vandalos": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Vandals",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Vandals/"
+  },
+  "ebsco-vandalos": {
+   "autor": "Mary Evelyn Jegen e Nicholas Birns",
+   "titulo": "Vandals Seize Carthage",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/vandals-seize-carthage"
+  },
+  "whe-catalaunicos": {
+   "autor": "Joshua J. Mark",
+   "titulo": "The Battle of the Catalaunian Fields",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/995/the-battle-of-the-catalaunian-fields/"
+  },
+  "whe-crono-mesopotamia": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Mesopotamia Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Mesopotamia/"
+  },
+  "whe-crono-egito": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Ancient Egypt Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/egypt/"
+  },
+  "whe-crono-aquemenida": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Achaemenid Empire Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://worldhistory.org/timeline/Achaemenid_Empire"
+  },
+  "ucl-crono-egito": {
+   "autor": "University College London",
+   "titulo": "Egyptian Chronology",
+   "obra": "Digital Egypt for Universities",
+   "ano": "2000",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/museums-static/digitalegypt//chronology/index.html"
+  },
+  "met-escrita": {
+   "autor": "Ira Spar",
+   "titulo": "The Origins of Writing",
+   "obra": "The Metropolitan Museum of Art",
+   "ano": "2004",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/en/essays/the-origins-of-writing"
+  },
+  "antiquity-escrita": {
+   "autor": "Antiquity",
+   "titulo": "Rolling back the origins of writing",
+   "obra": "Antiquity, notícias",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://www.antiquity.ac.uk/index.php/news/2024/rolling-back-origins-writing"
+  },
+  "getty-escrita": {
+   "autor": "Shelby Brown",
+   "titulo": "Where Did Writing Come From?",
+   "obra": "Getty",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.getty.edu/news/where-did-writing-come-from/"
+  },
+  "wp-narmer": {
+   "autor": "Vários autores",
+   "titulo": "Narmer",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Narmer"
+  },
+  "whe-djoser": {
+   "autor": "Joshua J. Mark",
+   "titulo": "The Step Pyramid of Djoser at Saqqara",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/862/the-step-pyramid-of-djoser-at-saqqara/"
+  },
+  "whe-indo": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Indus Valley Civilization",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Indus_Valley/"
+  },
+  "met-ur": {
+   "autor": "Department of Ancient Near Eastern Art",
+   "titulo": "Ur: The Royal Graves",
+   "obra": "The Metropolitan Museum of Art",
+   "ano": "2003",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/en/essays/ur-the-royal-graves"
+  },
+  "wp-grande-piramide": {
+   "autor": "Vários autores",
+   "titulo": "Great Pyramid of Giza",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid"
+  },
+  "whe-grande-piramide": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Great Pyramid of Giza",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Great_Pyramid_of_Giza"
+  },
+  "whe-sargao": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Sargon of Akkad",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Sargon_of_Akkad/"
+  },
+  "wp-sargao": {
+   "autor": "Vários autores",
+   "titulo": "Sargon of Akkad",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Sargon_of_Akkad"
+  },
+  "whe-primeiro-intermediario": {
+   "autor": "Joshua J. Mark",
+   "titulo": "First Intermediate Period of Egypt",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://worldhistory.org/First_Intermediate_Period_of_Egypt"
+  },
+  "wp-ur-iii": {
+   "autor": "Vários autores",
+   "titulo": "Third Dynasty of Ur",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur"
+  },
+  "whe-hamurabi": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Code of Hammurabi",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Code_of_Hammurabi/"
+  },
+  "louvre-hamurabi": {
+   "autor": "Musée du Louvre",
+   "titulo": "The Code of Hammurabi",
+   "obra": "Louvre",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+  },
+  "wp-gilgamesh": {
+   "autor": "Vários autores",
+   "titulo": "Epic of Gilgamesh",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh"
+  },
+  "wp-hicsos": {
+   "autor": "Vários autores",
+   "titulo": "Hyksos",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Hyksos"
+  },
+  "whe-hicsos": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Hyksos",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Hyksos/"
+  },
+  "wp-mursili": {
+   "autor": "Vários autores",
+   "titulo": "Mursili I",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Mursili_I"
+  },
+  "whe-hatshepsut": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Hatshepsut",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Hatshepsut/"
+  },
+  "wp-megido": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Megiddo (15th century BC)",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)"
+  },
+  "whe-akhenaton": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Akhenaten",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/akhenaten/"
+  },
+  "met-tutancamon": {
+   "autor": "The Metropolitan Museum of Art",
+   "titulo": "Tutankhamun 100",
+   "obra": "The Metropolitan Museum of Art",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/en/hubs/tutankhamun-100"
+  },
+  "wp-tutancamon": {
+   "autor": "Vários autores",
+   "titulo": "Tutankhamun",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Tutankhamun"
+  },
+  "whe-kadesh": {
+   "autor": "Joshua J. Mark",
+   "titulo": "The Battle of Kadesh & the First Peace Treaty",
+   "obra": "World History Encyclopedia",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/78/the-battle-of-kadesh--the-first-peace-treaty/"
+  },
+  "wp-tratado-kadesh": {
+   "autor": "Vários autores",
+   "titulo": "Egyptian–Hittite peace treaty",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Kadesh"
+  },
+  "wp-abu-simbel": {
+   "autor": "Vários autores",
+   "titulo": "Abu Simbel",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+  },
+  "ebsco-colapso": {
+   "autor": "Richard Sheposh",
+   "titulo": "Late Bronze Age collapse",
+   "obra": "EBSCO Research Starters",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/anthropology/late-bronze-age-collapse"
+  },
+  "wp-colapso-bronze": {
+   "autor": "Vários autores",
+   "titulo": "Late Bronze Age collapse",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+  },
+  "wp-batalha-delta": {
+   "autor": "Vários autores",
+   "titulo": "Battle of the Delta",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta"
+  },
+  "wp-alfabeto-fenicio": {
+   "autor": "Vários autores",
+   "titulo": "Phoenician alphabet",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Phoenician_alphabet"
+  },
+  "wp-ahiram": {
+   "autor": "Vários autores",
+   "titulo": "Ahiram sarcophagus",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Ahiram_sarcophagus"
+  },
+  "wp-templo-salomao": {
+   "autor": "Vários autores",
+   "titulo": "Solomon's Temple",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Hekhal"
+  },
+  "whe-banquete": {
+   "autor": "Joshua J. Mark",
+   "titulo": "The Banquet Stele of Ashurnasirpal II",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://worldhistory.org/article/730"
+  },
+  "wp-neoassirio": {
+   "autor": "Vários autores",
+   "titulo": "Neo-Assyrian Empire",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire"
+  },
+  "whe-neoassirio": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Neo-Assyrian Empire",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Neo-Assyrian_Empire/"
+  },
+  "wp-samerina": {
+   "autor": "Vários autores",
+   "titulo": "Samerina",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Samerina"
+  },
+  "wp-assiria-egito": {
+   "autor": "Vários autores",
+   "titulo": "Assyrian conquest of Egypt",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Assyrian_conquest_of_Egypt"
+  },
+  "wp-biblioteca-nineveh": {
+   "autor": "Vários autores",
+   "titulo": "Library of Ashurbanipal",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+  },
+  "wp-queda-ninive": {
+   "autor": "Vários autores",
+   "titulo": "Fall of Nineveh",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Nineveh"
+  },
+  "livius-ninive": {
+   "autor": "Livius.org",
+   "titulo": "ABC 3 (Fall of Nineveh Chronicle)",
+   "obra": "Livius",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle"
+  },
+  "wp-cerco-jerusalem": {
+   "autor": "Vários autores",
+   "titulo": "Siege of Jerusalem (587 BC)",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)"
+  },
+  "met-aquemenida": {
+   "autor": "Department of Ancient Near Eastern Art",
+   "titulo": "The Achaemenid Persian Empire (550–330 B.C.)",
+   "obra": "The Metropolitan Museum of Art",
+   "ano": "2004",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/essays/the-achaemenid-persian-empire-550-330-b-c"
+  },
+  "livius-ciro": {
+   "autor": "Livius.org",
+   "titulo": "Cyrus Cylinder",
+   "obra": "Livius",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://livius.org/sources/content/cyrus-cylinder"
+  },
+  "wp-cilindro-ciro": {
+   "autor": "Vários autores",
+   "titulo": "Cyrus Cylinder",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Cyrus_cylinder"
+  },
+  "whe-cambises": {
+   "autor": "Daan Nijssen",
+   "titulo": "Cambyses II",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Cambyses_II/"
+  },
+  "whe-behistun": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Behistun Inscription",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Behistun_Inscription"
+  },
+  "unesco-persepolis": {
+   "autor": "UNESCO",
+   "titulo": "Persepolis",
+   "obra": "World Heritage Centre",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://whc.unesco.org/en/list/114"
+  },
+  "wp-persepolis": {
+   "autor": "Vários autores",
+   "titulo": "Persepolis",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Persepolis"
+  },
+  "whe-persepolis-fogo": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Alexander the Great & the Burning of Persepolis",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/214/alexander-the-great--the-burning-of-persepolis"
+  },
+  "wp-grecia-arcaica": {
+   "autor": "Vários autores",
+   "titulo": "Archaic Greece",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Archaic_Greece"
+  },
+  "wp-helenistico": {
+   "autor": "Vários autores",
+   "titulo": "Hellenistic period",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Hellenists"
+  },
+  "wp-alfabeto-grego": {
+   "autor": "Vários autores",
+   "titulo": "History of the Greek alphabet",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_Greek_alphabet"
+  },
+  "wp-cumas": {
+   "autor": "Vários autores",
+   "titulo": "Cumae",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Cumae"
+  },
+  "wp-eclipse-tales": {
+   "autor": "Vários autores",
+   "titulo": "Eclipse of Thales",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Eclipse_of_Thales"
+  },
+  "wp-pisistrato": {
+   "autor": "Vários autores",
+   "titulo": "Pisistratus",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Pisistratus"
+  },
+  "wp-tespis": {
+   "autor": "Vários autores",
+   "titulo": "Thespis",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Thespis"
+  },
+  "wp-guerra-peloponeso": {
+   "autor": "Vários autores",
+   "titulo": "Peloponnesian War",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Decelean_War"
+  },
+  "wp-peste-atenas": {
+   "autor": "Vários autores",
+   "titulo": "Plague of Athens",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Plague_of_Athens"
+  },
+  "wp-egospotamos": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Aegospotami",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Aegospotami"
+  },
+  "wp-julgamento-socrates": {
+   "autor": "Vários autores",
+   "titulo": "Trial of Socrates",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates"
+  },
+  "wp-crono-alexandre": {
+   "autor": "Vários autores",
+   "titulo": "Chronology of the expedition of Alexander the Great into Asia",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Chronology_of_the_expedition_of_Alexander_the_Great_into_Asia"
+  },
+  "wp-anticitera": {
+   "autor": "Vários autores",
+   "titulo": "Antikythera mechanism",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  },
+  "whe-grecia": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Ancient Greece",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/greece/"
+  },
+  "whe-arcaico": {
+   "autor": "James Lloyd",
+   "titulo": "Greek Archaic Period",
+   "obra": "World History Encyclopedia",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Archaic_Period/"
+  },
+  "whe-crono-atenas": {
+   "autor": "Vários autores",
+   "titulo": "Athens Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Athens/"
+  },
+  "whe-crono-helenismo": {
+   "autor": "Vários autores",
+   "titulo": "Hellenistic Period Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://worldhistory.org/timeline/Hellenistic_Period"
+  },
+  "whe-crono-alexandre": {
+   "autor": "Vários autores",
+   "titulo": "Alexander the Great Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://worldhistory.org/timeline/Alexander_the_Great"
+  },
+  "whe-olimpiadas": {
+   "autor": "Mark Cartwright",
+   "titulo": "Ancient Olympic Games",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Olympic_Games/"
+  },
+  "whe-homero": {
+   "autor": "James Lloyd",
+   "titulo": "Homer",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/homer/"
+  },
+  "whe-siracusa": {
+   "autor": "Mark Cartwright",
+   "titulo": "Syracuse",
+   "obra": "World History Encyclopedia",
+   "ano": "2011",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/syracuse/"
+  },
+  "whe-dracon": {
+   "autor": "Antonios Loizides",
+   "titulo": "Draco's Law Code",
+   "obra": "World History Encyclopedia",
+   "ano": "2015",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Dracos_Law_Code/"
+  },
+  "whe-solon": {
+   "autor": "Mark Cartwright",
+   "titulo": "Solon",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/solon/"
+  },
+  "whe-clistenes": {
+   "autor": "Mark Cartwright",
+   "titulo": "Cleisthenes",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Cleisthenes/"
+  },
+  "whe-guerras-persas": {
+   "autor": "Mark Cartwright",
+   "titulo": "Persian Wars",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Persian_Wars/"
+  },
+  "whe-liga-de-delos": {
+   "autor": "Mark Cartwright",
+   "titulo": "Delian League",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Delian_League/"
+  },
+  "whe-partenon": {
+   "autor": "Mark Cartwright",
+   "titulo": "Parthenon",
+   "obra": "World History Encyclopedia",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/parthenon/"
+  },
+  "whe-antigona": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Antigone",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Antigone/"
+  },
+  "whe-leuctra": {
+   "autor": "Mark Cartwright",
+   "titulo": "Battle of Leuctra",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Battle_of_Leuctra/"
+  },
+  "whe-queroneia": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Battle of Chaeronea",
+   "obra": "World History Encyclopedia",
+   "ano": "2009",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Battle_of_Chaeronea/"
+  },
+  "whe-hidaspes": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Battle of Hydaspes",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/660/battle-of-hydaspes/"
+  },
+  "whe-euclides": {
+   "autor": "N.S. Palmer",
+   "titulo": "Euclid",
+   "obra": "World History Encyclopedia",
+   "ano": "2015",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Euclid/"
+  },
+  "whe-farol": {
+   "autor": "Mark Cartwright",
+   "titulo": "Lighthouse of Alexandria",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Lighthouse_of_Alexandria/"
+  },
+  "whe-biblioteca": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Library of Alexandria",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Library_of_Alexandria/"
+  },
+  "whe-colosso": {
+   "autor": "Mark Cartwright",
+   "titulo": "Colossus of Rhodes",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Colossus_of_Rhodes/"
+  },
+  "whe-eratostenes": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Eratosthenes",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/eratosthenes"
+  },
+  "whe-roseta": {
+   "autor": "Mark Cartwright",
+   "titulo": "Rosetta Stone",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Rosetta_Stone/"
+  },
+  "whe-macabeus": {
+   "autor": "Harry Oates",
+   "titulo": "The Maccabean Revolt",
+   "obra": "World History Encyclopedia",
+   "ano": "2015",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/827/the-maccabean-revolt/"
+  },
+  "whe-egito-romano": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Roman Egypt",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Roman_Egypt/"
+  },
+  "whe-herodoto": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Herodotus",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/herodotus/"
+  },
+  "sep-pitagoras": {
+   "autor": "Carl Huffman",
+   "titulo": "Pythagoras",
+   "obra": "Stanford Encyclopedia of Philosophy",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://plato.stanford.edu/archives/win2014/entries/pythagoras/"
+  },
+  "iep-academia": {
+   "autor": "Lewis Trelawny-Cassity",
+   "titulo": "Plato: The Academy",
+   "obra": "Internet Encyclopedia of Philosophy",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://iep.utm.edu/plato-academy/"
+  },
+  "iep-liceu": {
+   "autor": "William Morison",
+   "titulo": "The Lyceum",
+   "obra": "Internet Encyclopedia of Philosophy",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://iep.utm.edu/lyceum/"
+  },
+  "iep-jardim": {
+   "autor": "William Morison",
+   "titulo": "The Garden of Epicurus",
+   "obra": "Internet Encyclopedia of Philosophy",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://iep.utm.edu/garden/"
+  },
+  "ebsco-revolta-jonica": {
+   "autor": "Eugene Larson",
+   "titulo": "Ionian Revolt",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/ionian-revolt"
+  },
+  "ebsco-eratostenes": {
+   "autor": "EBSCO",
+   "titulo": "Eratosthenes Measures Earth's Circumference",
+   "obra": "EBSCO Research Starters",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/history/eratosthenes-measures-earths-circumference"
+  },
+  "livius-crono-alexandre": {
+   "autor": "Jona Lendering",
+   "titulo": "Alexander the Great: Chronology",
+   "obra": "Livius.org",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.livius.org/articles/person/alexander-the-great/alexander-the-great-5/"
+  },
+  "livius-alexandre": {
+   "autor": "Jona Lendering",
+   "titulo": "Alexander the Great",
+   "obra": "Livius.org",
+   "ano": "2015",
+   "idioma": "en",
+   "url": "https://livius.org/articles/person/alexander-the-great"
+  },
+  "livius-sicilia": {
+   "autor": "Jona Lendering",
+   "titulo": "Sicilian Expedition",
+   "obra": "Livius.org",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.livius.org/articles/concept/peloponnesian-war/sicilian-expedition/"
+  },
+  "livius-ipso": {
+   "autor": "Jona Lendering",
+   "titulo": "The battle of Ipsus",
+   "obra": "Livius.org",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://livius.org/articles/battle/ipsus"
+  },
+  "history-alexandre": {
+   "autor": "Editores do HISTORY.com",
+   "titulo": "Alexander the Great",
+   "obra": "HISTORY.com",
+   "ano": "2009",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/alexander-the-great"
+  },
+  "mactutor-aristarco": {
+   "autor": "J. J. O'Connor e E. F. Robertson",
+   "titulo": "Aristarchus of Samos",
+   "obra": "MacTutor, Universidade de St Andrews",
+   "ano": "1999",
+   "idioma": "en",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aristarchus"
+  },
+  "isaw-anticitera": {
+   "autor": "Alexander Jones",
+   "titulo": "The Epoch Dates of the Antikythera Mechanism",
+   "obra": "ISAW Papers 17, New York University",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://dlib.nyu.edu/awdl/isaw/isaw-papers/17"
+  },
+  "wp-macabeus": {
+   "autor": "Vários autores",
+   "titulo": "Maccabean Revolt",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Maccabean_Revolt"
+  },
+  "wp-corebo": {
+   "autor": "Vários autores",
+   "titulo": "Coroebus of Elis",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Coroebus_of_Elis"
+  },
+  "wp-venus-de-milo": {
+   "autor": "Vários autores",
+   "titulo": "Venus de Milo",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Venus_de_Milo"
+  },
+  "medievalists-quando": {
+   "autor": "Medievalists.net",
+   "titulo": "When were the Middle Ages?",
+   "obra": "Medievalists.net",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.medievalists.net/2026/01/when-middle-ages/"
+  },
+  "whe-islam-crono": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Islam Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/islam/"
+  },
+  "teachmideast-islam": {
+   "autor": "TeachMideast",
+   "titulo": "Timeline of Early Islamic History",
+   "obra": "TeachMideast, Middle East Policy Council",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://teachmideast.org/timeline-of-early-islamic-history/"
+  },
+  "whe-tang": {
+   "autor": "Emily Mark",
+   "titulo": "Tang Dynasty",
+   "obra": "World History Encyclopedia",
+   "ano": "2016",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/tang_dynasty/"
+  },
+  "ebsco-clovis": {
+   "autor": "Lawrence N. Langer",
+   "titulo": "Baptism of Clovis",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/religion-and-philosophy/baptism-clovis"
+  },
+  "whe-clovis": {
+   "autor": "Donald L. Wasson",
+   "titulo": "Clovis I",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Clovis%5FI/"
+  },
+  "whe-corpus-juris": {
+   "autor": "Mark Cartwright",
+   "titulo": "Corpus Juris Civilis",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Corpus_Juris_Civilis/"
+  },
+  "whe-justiniano": {
+   "autor": "Will Wyeth",
+   "titulo": "Justinian I",
+   "obra": "World History Encyclopedia",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Justinian_I/"
+  },
+  "ebsco-santa-sofia": {
+   "autor": "Frederick B. Chary",
+   "titulo": "Hagia Sophia",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/hagia-sophia"
+  },
+  "whe-peste-justiniano": {
+   "autor": "John Horgan",
+   "titulo": "Justinian's Plague (541-542 CE)",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/782/justinians-plague-541-542-ce"
+  },
+  "hoi-sao-bento": {
+   "autor": "History of Information",
+   "titulo": "St. Benedict Founds the Abbey at Monte Cassino and Later Formulates his Rule",
+   "obra": "History of Information",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.historyofinformation.com/detail.php?id=16"
+  },
+  "ebsco-sao-bento": {
+   "autor": "James Edward McGoldrick",
+   "titulo": "Saint Benedict of Nursia",
+   "obra": "EBSCO Research Starters",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/biography/saint-benedict-nursia"
+  },
+  "whe-pakal": {
+   "autor": "Joshua J. Mark",
+   "titulo": "K'inich Janaab' Pakal",
+   "obra": "World History Encyclopedia",
+   "ano": "2014",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Kinich_Janaab_Pacal/"
+  },
+  "wp-jerusalem-637": {
+   "autor": "Vários autores",
+   "titulo": "First Muslim conquest of Jerusalem",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/First_Muslim_conquest_of_Jerusalem"
+  },
+  "nwe-hispania": {
+   "autor": "Vários autores",
+   "titulo": "Umayyad conquest of Hispania",
+   "obra": "New World Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://newworldencyclopedia.org/entry/Umayyad_conquest_of_Hispania"
+  },
+  "wp-poitiers": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Tours",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tours"
+  },
+  "lumen-carolingios": {
+   "autor": "Lumen Learning",
+   "titulo": "The Carolingian Dynasty",
+   "obra": "Boundless World History",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-carolingian-dynasty/"
+  },
+  "smart-bagda": {
+   "autor": "Smarthistory",
+   "titulo": "Baghdad",
+   "obra": "Smarthistory",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://smarthistory.org/baghdad"
+  },
+  "eh-lindisfarne": {
+   "autor": "Joanna Story",
+   "titulo": "The Viking Raid on Lindisfarne",
+   "obra": "English Heritage",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid"
+  },
+  "ebsco-verdun": {
+   "autor": "M. E. Jegen e J. Q. Imholte",
+   "titulo": "Treaty of Verdun",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/treaty-verdun"
+  },
+  "oxford-diamante": {
+   "autor": "Howard Hotson",
+   "titulo": "The world's earliest dated printed book: The Diamond Sutra, 868 CE",
+   "obra": "Cabinet, Universidade de Oxford",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.cabinet.ox.ac.uk/worlds-earliest-dated-printed-book-diamond-sutra-868-ce"
+  },
+  "ht-oto": {
+   "autor": "History Today",
+   "titulo": "Otto the Great is crowned Emperor of the Romans",
+   "obra": "History Today",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.historytoday.com/archive/otto-great-crowned-emperor-romans"
+  },
+  "groningen-1021": {
+   "autor": "Universidade de Groningen",
+   "titulo": "Europeans in the Americas 1000 years ago",
+   "obra": "Universidade de Groningen",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.rug.nl/news/2021/10/europeans-in-the-americas-1000-years-ago?lang=en"
+  },
+  "wp-bi-sheng": {
+   "autor": "Vários autores",
+   "titulo": "Bi Sheng",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Bi_Sheng"
+  },
+  "hoi-bi-sheng": {
+   "autor": "History of Information",
+   "titulo": "The Invention of Movable Type in China",
+   "obra": "History of Information",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://historyofinformation.com/detail.php?id=19"
+  },
+  "wp-humberto": {
+   "autor": "Vários autores",
+   "titulo": "Humbert of Silva Candida",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Humbert_of_Silva_Candida"
+  },
+  "whe-hastings": {
+   "autor": "Mark Cartwright",
+   "titulo": "Battle of Hastings",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Battle_of_Hastings"
+  },
+  "unibo-historia": {
+   "autor": "Universidade de Bolonha",
+   "titulo": "Nine centuries of history",
+   "obra": "Universidade de Bolonha",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.unibo.it/en/university/who-we-are/our-history/nine-centuries-of-history/nine-centuries-of-history"
+  },
+  "whe-primeira-cruzada": {
+   "autor": "Mark Cartwright",
+   "titulo": "First Crusade",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/First_Crusade/"
+  },
+  "whe-angkor-wat": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Angkor Wat",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/1-12950/angkor-wat/"
+  },
+  "wp-portugal-medieval": {
+   "autor": "Vários autores",
+   "titulo": "Portugal in the Middle Ages",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Independence_of_Portugal"
+  },
+  "ndp-construtores": {
+   "autor": "Catedral Notre-Dame de Paris",
+   "titulo": "The Builders",
+   "obra": "Site oficial da catedral",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://notredamedeparis.fr/en/?p=3418"
+  },
+  "wp-notre-dame": {
+   "autor": "Vários autores",
+   "titulo": "Notre-Dame de Paris",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+  },
+  "whe-saladino": {
+   "autor": "Syed Muhammad Khan",
+   "titulo": "Saladin's Conquest of Jerusalem (1187 CE)",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1553/saladins-conquest-of-jerusalem-1187/"
+  },
+  "whe-kamakura": {
+   "autor": "Mark Cartwright",
+   "titulo": "Kamakura Period",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Kamakura_Period"
+  },
+  "whe-saque-1204": {
+   "autor": "Mark Cartwright",
+   "titulo": "1204: The Sack of Constantinople",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1188/1204-the-sack-of-constantinople/"
+  },
+  "whe-gengis": {
+   "autor": "Mark Cartwright",
+   "titulo": "Genghis Khan",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Genghis%5FKhan/"
+  },
+  "whe-mongois": {
+   "autor": "Mark Cartwright",
+   "titulo": "Mongol Empire",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/mongol_empire/"
+  },
+  "uea-magna-carta": {
+   "autor": "The Magna Carta Project",
+   "titulo": "Historical Introduction",
+   "obra": "Universidade de East Anglia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://magnacarta.cmp.uea.ac.uk/about/historical_intro"
+  },
+  "parl-magna-carta": {
+   "autor": "Parlamento do Reino Unido",
+   "titulo": "Magna Carta",
+   "obra": "parliament.uk",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.parliament.uk/magnacarta"
+  },
+  "bl-magna-carta": {
+   "autor": "British Library",
+   "titulo": "Shameful and demeaning: the annulment of Magna Carta",
+   "obra": "British Library",
+   "ano": "2015",
+   "idioma": "en",
+   "url": "https://www.bl.uk/stories/blogs/posts/shameful-and-demeaning-the-annulment-of-magna-carta"
+  },
+  "wp-queda-bagda": {
+   "autor": "Vários autores",
+   "titulo": "Siege of Baghdad",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Baghdad"
+  },
+  "whe-marco-polo": {
+   "autor": "Mark Cartwright",
+   "titulo": "Marco Polo",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Marco_Polo/"
+  },
+  "ebsco-osman": {
+   "autor": "J. R. Broadus",
+   "titulo": "Osman I",
+   "obra": "EBSCO Research Starters",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/biography/osman-i"
+  },
+  "wp-osman": {
+   "autor": "Vários autores",
+   "titulo": "Osman I",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Osman_I"
+  },
+  "whe-peste-negra": {
+   "autor": "Mark Cartwright",
+   "titulo": "Black Death",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Black_Death"
+  },
+  "whe-mansa-musa": {
+   "autor": "Mark Cartwright",
+   "titulo": "Mansa Musa I",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Mansa_Musa_I"
+  },
+  "whe-grande-zimbabue": {
+   "autor": "Mark Cartwright",
+   "titulo": "Great Zimbabwe",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Great_Zimbabwe"
+  },
+  "wp-divina-comedia": {
+   "autor": "Vários autores",
+   "titulo": "Divine Comedy",
+   "obra": "Wikipédia em inglês, via Wikiwand",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.wikiwand.com/en/articles/Divine_Comedy"
+  },
+  "whe-dante": {
+   "autor": "Mark Cartwright",
+   "titulo": "Dante Alighieri",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Dante_Alighieri/"
+  },
+  "wp-tenochtitlan": {
+   "autor": "Vários autores",
+   "titulo": "Tenochtitlan",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Tenocha"
+  },
+  "whe-tenochtitlan": {
+   "autor": "Mark Cartwright",
+   "titulo": "Tenochtitlan",
+   "obra": "World History Encyclopedia",
+   "ano": "2013",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Tenochtitlan/"
+  },
+  "jpost-tenochtitlan": {
+   "autor": "Redação do Jerusalem Post",
+   "titulo": "The founding myth of 700-year-old Tenochtitlan",
+   "obra": "The Jerusalem Post",
+   "ano": "2025",
+   "idioma": "en",
+   "url": "https://www.jpost.com/archaeology/archaeology-around-the-world/article-848361"
+  },
+  "whe-cem-anos": {
+   "autor": "Mark Cartwright",
+   "titulo": "Hundred Years' War",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Hundred_Years%27_War/"
+  },
+  "whe-crecy": {
+   "autor": "Mark Cartwright",
+   "titulo": "Batalha de Crécy",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/2-1510/batalha-de-crecy/"
+  },
+  "whe-azincourt": {
+   "autor": "Mark Cartwright",
+   "titulo": "Battle of Agincourt",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Battle_of_Agincourt/"
+  },
+  "ebsco-joana": {
+   "autor": "K. Fred Gillum",
+   "titulo": "Joan of Arc's Relief of Orléans",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/history/joan-arcs-relief-orleans"
+  },
+  "wp-castillon": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Castillon",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Castillon"
+  },
+  "lumen-cisma": {
+   "autor": "Lumen Learning",
+   "titulo": "The Western Schism",
+   "obra": "Boundless World History",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-western-schism/"
+  },
+  "infopedia-aljubarrota": {
+   "autor": "Porto Editora",
+   "titulo": "Batalha de Aljubarrota",
+   "obra": "Infopédia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt",
+   "url": "https://www.infopedia.pt/$batalha-de-aljubarrota"
+  },
+  "whe-zheng-he": {
+   "autor": "Mark Cartwright",
+   "titulo": "The Seven Voyages of Zheng He",
+   "obra": "World History Encyclopedia",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he"
+  },
+  "eve-ceuta": {
+   "autor": "José Luís Ferreira",
+   "titulo": "The Conquest of Ceuta",
+   "obra": "Enciclopédia Virtual da Expansão Portuguesa, Universidade Nova de Lisboa",
+   "ano": "2009",
+   "idioma": "en",
+   "url": "https://eve.fcsh.unl.pt/index.php/en/themes-and-facts/conquest-ceuta"
+  },
+  "wp-ceuta": {
+   "autor": "Vários autores",
+   "titulo": "Portuguese conquest of Ceuta",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Ceuta"
+  },
+  "yale-machu-picchu": {
+   "autor": "Mike Cummings",
+   "titulo": "Machu Picchu older than expected, study reveals",
+   "obra": "Yale News",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals"
+  },
+  "whe-queda-1453": {
+   "autor": "Mark Cartwright",
+   "titulo": "1453: The Fall of Constantinople",
+   "obra": "World History Encyclopedia",
+   "ano": "2018",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/"
+  },
+  "hdm-idade-moderna": {
+   "autor": "Daniel Neves Silva",
+   "titulo": "Idade Moderna",
+   "obra": "História do Mundo",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.historiadomundo.com.br/idade-moderna/"
+  },
+  "wp-idade-moderna": {
+   "autor": "Vários autores",
+   "titulo": "Early modern period",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Modern_Ages"
+  },
+  "whe-crono-navegacoes": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Age of Exploration Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Age_of_Exploration/"
+  },
+  "loc-gutenberg": {
+   "autor": "Library of Congress",
+   "titulo": "The Gutenberg Bible",
+   "obra": "Library of Congress",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html"
+  },
+  "princeton-gutenberg": {
+   "autor": "Princeton University Library",
+   "titulo": "The Gutenberg Bible",
+   "obra": "Digital PUL",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://dpul.princeton.edu/gutenberg/feature/the-gutenberg-bible"
+  },
+  "wp-bartolomeu-dias": {
+   "autor": "Vários autores",
+   "titulo": "Bartolomeu Dias",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+  },
+  "hc-granada": {
+   "autor": "Redação HISTORY.com",
+   "titulo": "Reconquest of Spain",
+   "obra": "HISTORY",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.history.com/this-day-in-history/january-2/reconquest-of-spain"
+  },
+  "whe-colombo": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Christopher Columbus",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Christopher_Columbus/.md"
+  },
+  "wp-tordesilhas": {
+   "autor": "Vários autores",
+   "titulo": "Treaty of Tordesillas",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"
+  },
+  "whe-vasco": {
+   "autor": "Mark Cartwright",
+   "titulo": "Vasco da Gama",
+   "obra": "World History Encyclopedia",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Vasco_da_Gama/.md"
+  },
+  "oup-vasco": {
+   "autor": "Oxford University Press",
+   "titulo": "Vasco da Gama reaches Calicut, India",
+   "obra": "OUPblog",
+   "ano": "2012",
+   "idioma": "en",
+   "url": "https://blog.oup.com/2012/05/vasco-da-gama-reaches-calicut-india/"
+  },
+  "natgeo-cabral": {
+   "autor": "Redação National Geographic Brasil",
+   "titulo": "O que aconteceu em 22 de abril? Veja 7 fatos sobre a chegada dos portugueses ao Brasil em 1500",
+   "obra": "National Geographic Brasil",
+   "ano": "2024",
+   "idioma": "pt",
+   "url": "https://www.nationalgeographicbrasil.com/historia/2024/04/o-que-aconteceu-em-22-de-abril-veja-7-fatos-sobre-sobre-a-chegada-dos-portugueses-ao-brasil-em-1500"
+  },
+  "wp-brasil-colonia": {
+   "autor": "Vários autores",
+   "titulo": "Colonial Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Colonial_Brazil"
+  },
+  "louvre-mona-lisa": {
+   "autor": "Musée du Louvre",
+   "titulo": "Mona Lisa",
+   "obra": "Focus Louvre",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://focus.louvre.fr/en/node/53"
+  },
+  "vaticano-sistina": {
+   "autor": "Musei Vaticani",
+   "titulo": "Sistine Chapel: Ceiling",
+   "obra": "Musei Vaticani",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"
+  },
+  "whe-reforma": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Protestant Reformation",
+   "obra": "World History Encyclopedia",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Protestant_Reformation"
+  },
+  "whe-brasil-portugues": {
+   "autor": "Mark Cartwright",
+   "titulo": "Portuguese Brazil",
+   "obra": "World History Encyclopedia",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Portuguese_Brazil"
+  },
+  "whe-95-teses": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Martin Luther's 95 Theses",
+   "obra": "World History Encyclopedia",
+   "ano": "2021",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/1891/martin-luthers-95-theses/.md"
+  },
+  "hc-teses": {
+   "autor": "Becky Little",
+   "titulo": "Martin Luther Might Not Have Nailed His 95 Theses to the Church Door",
+   "obra": "HISTORY",
+   "ano": "2017",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/martin-luther-might-not-have-nailed-his-95-theses-to-the-church-door"
+  },
+  "whe-queda-tenochtitlan": {
+   "autor": "Mark Cartwright",
+   "titulo": "The Fall of Tenochtitlan",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/2028/the-fall-of-tenochtitlan/.md"
+  },
+  "wp-magalhaes": {
+   "autor": "Vários autores",
+   "titulo": "Timeline of the Magellan expedition",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Magellan_expedition"
+  },
+  "whe-atahualpa": {
+   "autor": "Mark Cartwright (tradução de Marco A. Kunzler)",
+   "titulo": "Atahualpa",
+   "obra": "World History Encyclopedia",
+   "ano": "2025",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/1-12512/atahualpa/"
+  },
+  "hc-atahualpa": {
+   "autor": "Redação HISTORY.com",
+   "titulo": "Pizarro traps Incan emperor Atahualpa",
+   "obra": "HISTORY",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa"
+  },
+  "sep-copernico": {
+   "autor": "Sheila Rabin",
+   "titulo": "Nicolaus Copernicus",
+   "obra": "Stanford Encyclopedia of Philosophy",
+   "ano": "edição de 2014",
+   "idioma": "en",
+   "url": "https://plato.stanford.edu/archives/win2014/entries/copernicus/"
+  },
+  "whe-trento": {
+   "autor": "Joshua J. Mark (tradução de Filipa Oliveira)",
+   "titulo": "Concílio de Trento",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "pt",
+   "url": "https://www.worldhistory.org/trans/pt/1-20842/concilio-de-trento/"
+  },
+  "correio-salvador": {
+   "autor": "Mariana Rios",
+   "titulo": "Por que Salvador faz aniversário em 29 de março? Entenda como a data foi escolhida",
+   "obra": "Correio",
+   "ano": "2026",
+   "idioma": "pt",
+   "url": "https://www.correio24horas.com.br/salvador-477-anos/por-que-salvador-faz-aniversario-em-29-de-marco-entenda-como-a-data-foi-escolhida-0326"
+  },
+  "tm-tome-de-sousa": {
+   "autor": "Redação Toda Matéria",
+   "titulo": "Tomé de Sousa",
+   "obra": "Toda Matéria",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.todamateria.com.br/tome-de-sousa/"
+  },
+  "scielo-eltis": {
+   "autor": "David Eltis",
+   "titulo": "Iberian Dominance and the Intrusion of the Northern Europeans into the Atlantic World",
+   "obra": "Almanack, n. 22",
+   "ano": "2019",
+   "idioma": "en",
+   "url": "https://scielo.br/j/alm/a/5n6Mb5fLqzBLQMKxj5DwLCG/?lang=en"
+  },
+  "fapesp-trafico": {
+   "autor": "José Tadeu Arantes",
+   "titulo": "Estudo destaca o papel da diplomacia de Daomé no tráfico de escravos para o Brasil",
+   "obra": "Agência FAPESP",
+   "ano": "2021",
+   "idioma": "pt",
+   "url": "https://agencia.fapesp.br/index.php/36015"
+  },
+  "wp-trafico-brasil": {
+   "autor": "Vários autores",
+   "titulo": "Atlantic slave trade to Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Brazilian_slave_trade"
+  },
+  "slavevoyages-estimativas": {
+   "autor": "SlaveVoyages",
+   "titulo": "Trans-Atlantic Slave Trade: Estimates",
+   "obra": "SlaveVoyages",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://legacy.slavevoyages.org/assessment/estimates"
+  },
+  "wp-patio-do-colegio": {
+   "autor": "Vários autores",
+   "titulo": "Pátio do Colégio",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/P%C3%A1tio_do_Col%C3%A9gio"
+  },
+  "scielo-estacio": {
+   "autor": "Elysio Belchior",
+   "titulo": "Estácio de Sá e a fundação do Rio de Janeiro",
+   "obra": "História (São Paulo), v. 27, n. 1",
+   "ano": "2008",
+   "idioma": "pt",
+   "url": "https://www.scielo.br/j/his/a/kD4qBYhtSL5DzwXbM3m7VhQ/?lang=pt"
+  },
+  "ebsco-lepanto": {
+   "autor": "Paul A. Whelan e Douglas Clark Baxter",
+   "titulo": "Battle of Lepanto",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.ebsco.com/research-starters/history/battle-lepanto"
+  },
+  "wp-uniao-iberica": {
+   "autor": "Vários autores",
+   "titulo": "Iberian Union",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Iberian_Union"
+  },
+  "whe-armada": {
+   "autor": "Mark Cartwright",
+   "titulo": "Spanish Armada",
+   "obra": "World History Encyclopedia",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Spanish_Armada"
+  },
+  "rsc-hamlet": {
+   "autor": "Royal Shakespeare Company",
+   "titulo": "Hamlet: Dates and Sources",
+   "obra": "Royal Shakespeare Company",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.rsc.org.uk/hamlet/about-the-play/dates-and-sources"
+  },
+  "whe-edo": {
+   "autor": "Graham Squires",
+   "titulo": "Edo Period",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Edo_Period"
+  },
+  "unam-quixote": {
+   "autor": "Roberto Gutiérrez Alcalá",
+   "titulo": "Se cumplen 415 años de la primera parte del Quijote",
+   "obra": "Gaceta UNAM",
+   "ano": "2020",
+   "idioma": "es",
+   "url": "https://www.gaceta.unam.mx/se-cumplen-415-anos-de-la-primera-parte-del-quijote/"
+  },
+  "wk-palmares": {
+   "autor": "Vários autores",
+   "titulo": "Quilombo dos Palmares",
+   "obra": "Wikipédia em inglês, lida pela Wikiwand",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.wikiwand.com/en/articles/Quilombo_dos_Palmares"
+  },
+  "ebsco-palmares": {
+   "autor": "Joan E. Meznar",
+   "titulo": "Slaves Resist Europeans at Palmares",
+   "obra": "EBSCO Research Starters",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://ebsco.com/research-starters/history/slaves-resist-europeans-palmares"
+  },
+  "nasa-galileu": {
+   "autor": "John J. Uri",
+   "titulo": "415 Years Ago: Astronomer Galileo Discovers Jupiter's Moons",
+   "obra": "NASA",
+   "ano": "2025",
+   "idioma": "en",
+   "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons"
+  },
+  "whe-galileu": {
+   "autor": "Mark Cartwright",
+   "titulo": "Galileo Galilei",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://worldhistory.org/Galileo_Galilei"
+  },
+  "whe-trinta-anos": {
+   "autor": "Joshua J. Mark",
+   "titulo": "Thirty Years' War",
+   "obra": "World History Encyclopedia",
+   "ano": "2022",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Thirty_Years%27_War/"
+  },
+  "whe-westfalia": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Peace of Westphalia Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Peace_of_Westphalia/"
+  },
+  "wp-raposo-tavares": {
+   "autor": "Vários autores",
+   "titulo": "António Raposo Tavares",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Raposo_Tavares"
+  },
+  "enc-raposo-tavares": {
+   "autor": "Encyclopedia.com",
+   "titulo": "Tavares, Antônio Rapôso (1598–1658)",
+   "obra": "Encyclopedia.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tavares-antonio-raposo-1598-1658"
+  },
+  "wp-brasil-holandes": {
+   "autor": "Vários autores",
+   "titulo": "Dutch Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Dutch_Brazil"
+  },
+  "unesco-taj": {
+   "autor": "UNESCO",
+   "titulo": "Taj Mahal",
+   "obra": "World Heritage List",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://whc.unesco.org/en/list/252/"
+  },
+  "wp-galileu-caso": {
+   "autor": "Vários autores",
+   "titulo": "Galileo affair",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+  },
+  "ht-ming": {
+   "autor": "History Today",
+   "titulo": "A Dynasty is Founded",
+   "obra": "History Today",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.historytoday.com/archive/months-past/dynasty-founded"
+  },
+  "wp-jiashen": {
+   "autor": "Vários autores",
+   "titulo": "Jiashen Incident",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Jiashen_Incident"
+  },
+  "whe-iluminismo": {
+   "autor": "Mark Cartwright",
+   "titulo": "The Enlightenment",
+   "obra": "World History Encyclopedia",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://worldhistory.org/The_Enlightenment"
+  },
+  "hrp-carlos-i": {
+   "autor": "Historic Royal Palaces",
+   "titulo": "The Execution of Charles I",
+   "obra": "Historic Royal Palaces",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/"
+  },
+  "versailles-1682": {
+   "autor": "Château de Versailles",
+   "titulo": "Versailles, capital of the kingdom, 1682",
+   "obra": "Château de Versailles",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682"
+  },
+  "astronomy-principia": {
+   "autor": "Redação Astronomy",
+   "titulo": "July 5, 1687: Newton's Principia is published",
+   "obra": "Astronomy",
+   "ano": "2025",
+   "idioma": "en",
+   "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/july-5-1687-newtons-principia-is-published/"
+  },
+  "whe-crono-ciencia": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Scientific Revolution Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Scientific_Revolution"
+  },
+  "whe-crono-gloriosa": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Glorious Revolution Timeline",
+   "obra": "World History Encyclopedia",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://worldhistory.org/timeline/Glorious_Revolution"
+  },
+  "hc-gloriosa": {
+   "autor": "Redação HISTORY.com",
+   "titulo": "Glorious Revolution",
+   "obra": "HISTORY",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/glorious-revolution"
+  },
+  "infoescola-ouro": {
+   "autor": "Fernando Roque Fernandes",
+   "titulo": "Corrida do ouro",
+   "obra": "InfoEscola",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.infoescola.com/brasil-colonia/corrida-do-ouro/"
+  },
+  "hdm-ouro": {
+   "autor": "Daniel Neves Silva",
+   "titulo": "Ciclo do ouro",
+   "obra": "História do Mundo",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.historiadomundo.com.br/ciclos-economicos-do-brasil/ciclo-do-ouro.htm"
+  },
+  "ufpr-ouro": {
+   "autor": "Sem autor indicado na cópia",
+   "titulo": "O Brasil colonial: o ciclo do ouro, c. 1690-1750",
+   "obra": "Textos de curso, UFPR",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://docs.ufpr.br/~lgeraldo/textosbrasila/russelwood.pdf"
+  },
+  "wp-zumbi": {
+   "autor": "Vários autores",
+   "titulo": "Zumbi",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Zumbi"
+  },
+  "wp-tratado-madri": {
+   "autor": "Vários autores",
+   "titulo": "Treaty of Madrid (13 January 1750)",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(13_January_1750)"
+  },
+  "artfl-enciclopedia": {
+   "autor": "The ARTFL Project",
+   "titulo": "The ARTFL Encyclopédie",
+   "obra": "University of Chicago",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://encyclopedie.uchicago.edu/"
+  },
+  "wp-terremoto-lisboa": {
+   "autor": "Vários autores",
+   "titulo": "1755 Lisbon earthquake",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+  },
+  "whe-sete-anos": {
+   "autor": "Harrison W. Mark",
+   "titulo": "Seven Years' War",
+   "obra": "World History Encyclopedia",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Seven_Years'_War/.md"
+  },
+  "fapesp-jesuitas": {
+   "autor": "Alex Sander Alcântara",
+   "titulo": "Expulsão estratégica",
+   "obra": "Agência FAPESP",
+   "ano": "2008",
+   "idioma": "pt",
+   "url": "https://agencia.fapesp.br/expulsao-estrategica/9439"
+  },
+  "infopedia-jesuitas": {
+   "autor": "Porto Editora",
+   "titulo": "Expulsão dos Jesuítas",
+   "obra": "Infopédia",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.infopedia.pt/$expulsao-dos-jesuitas"
+  },
+  "atarde-capital": {
+   "autor": "Cássio Moreira",
+   "titulo": "Por que Salvador perdeu título de capital do Brasil para o Rio de Janeiro",
+   "obra": "A Tarde",
+   "ano": "2026",
+   "idioma": "pt",
+   "url": "https://atarde.com.br/aniversario-de-salvador/por-que-salvador-perdeu-titulo-de-capital-do-brasil-para-o-rio-de-janeiro-1383976"
+  },
+  "wp-capitania-rio": {
+   "autor": "Vários autores",
+   "titulo": "Captaincy of Rio de Janeiro",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Captaincy_of_Rio_de_Janeiro"
+  },
+  "whe-watt": {
+   "autor": "Mark Cartwright",
+   "titulo": "Watt Steam Engine",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/Watt_Steam_Engine"
+  },
+  "nps-declaracao": {
+   "autor": "National Park Service",
+   "titulo": "Declaration of Independence Timeline",
+   "obra": "National Park Service",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://www.nps.gov/inde/learn/historyculture/resources-declarationofindependence.htm"
+  },
+  "hdm-inconfidencia": {
+   "autor": "Mariana de Oliveira Lopes Barbosa",
+   "titulo": "Inconfidência Mineira",
+   "obra": "História do Mundo",
+   "ano": "s.d.",
+   "idioma": "pt",
+   "url": "https://www.historiadomundo.com.br/idade-moderna/inconfidencia-mineira.htm"
+  },
+  "enc-inconfidencia": {
+   "autor": "Encyclopedia of Western Colonialism since 1450",
+   "titulo": "Minas Gerais, Conspiracy of",
+   "obra": "Encyclopedia.com",
+   "ano": "s.d.",
+   "idioma": "en",
+   "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/minas-gerais-conspiracy"
+  },
+  "wp-idade-contemporanea": {
+   "autor": "Vários autores",
+   "titulo": "Idade Contemporânea",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Idade_Contempor%C3%A2nea"
+  },
+  "wp-crono-contemporanea": {
+   "autor": "Vários autores",
+   "titulo": "Cronologia da Idade Contemporânea",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Cronologia_da_Idade_Contempor%C3%A2nea"
+  },
+  "wp-crono-seculo-19": {
+   "autor": "Vários autores",
+   "titulo": "Timeline of the 19th century",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_19th_century"
+  },
+  "wp-crono-guerra-fria": {
+   "autor": "Vários autores",
+   "titulo": "Timeline of the Cold War",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Cold_War"
+  },
+  "wp-rev-francesa": {
+   "autor": "Vários autores",
+   "titulo": "Revolução Francesa",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa"
+  },
+  "wp-rev-haitiana": {
+   "autor": "Vários autores",
+   "titulo": "Haitian Revolution",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Big_whites"
+  },
+  "tm-haiti": {
+   "autor": "Toda Matéria",
+   "titulo": "Independência do Haiti",
+   "obra": "Toda Matéria",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://www.todamateria.com.br/independenia-do-haiti/"
+  },
+  "wp-tiradentes": {
+   "autor": "Vários autores",
+   "titulo": "Tiradentes",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Tiradentes"
+  },
+  "who-vacinacao": {
+   "autor": "Organização Mundial da Saúde",
+   "titulo": "A Brief History of Vaccination",
+   "obra": "Site da OMS",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination"
+  },
+  "whe-coroacao-napoleao": {
+   "autor": "Harrison W. Mark",
+   "titulo": "Coronation of Napoleon I",
+   "obra": "World History Encyclopedia",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/article/2251/coronation-of-napoleon-i/"
+  },
+  "whe-crono-napoleao": {
+   "autor": "World History Encyclopedia",
+   "titulo": "Timeline: Napoleonic Wars",
+   "obra": "World History Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.worldhistory.org/timeline/Napoleonic_Wars/"
+  },
+  "tm-corte": {
+   "autor": "Juliana Bezerra",
+   "titulo": "A Vinda da Família Real para o Brasil",
+   "obra": "Toda Matéria",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://www.todamateria.com.br/a-vinda-da-familia-real-para-o-brasil/"
+  },
+  "wp-independencia-brasil": {
+   "autor": "Vários autores",
+   "titulo": "Independence of Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Independence_of_Brazil"
+  },
+  "wp-ayacucho": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Ayacucho",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ayacucho"
+  },
+  "wp-liverpool-manchester": {
+   "autor": "Vários autores",
+   "titulo": "Liverpool and Manchester Railway",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway"
+  },
+  "wp-1848": {
+   "autor": "Vários autores",
+   "titulo": "Revoluções de 1848",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%B5es_de_1848"
+  },
+  "wp-origem-especies": {
+   "autor": "Vários autores",
+   "titulo": "On the Origin of Species",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+  },
+  "wp-guerra-civil-eua": {
+   "autor": "Vários autores",
+   "titulo": "American Civil War",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+  },
+  "wp-guerra-paraguai": {
+   "autor": "Vários autores",
+   "titulo": "Guerra do Paraguai",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Guerra_do_Paraguai"
+  },
+  "wp-unificacao-alema": {
+   "autor": "Vários autores",
+   "titulo": "Unification of Germany",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+  },
+  "senado-ventre-livre": {
+   "autor": "Ricardo Westin",
+   "titulo": "Fazendeiros tentaram impedir aprovação da Lei do Ventre Livre",
+   "obra": "Agência Senado, Arquivo S",
+   "ano": "2021",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/fazendeiros-tentaram-impedir-aprovacao-da-lei-do-ventre-livre"
+  },
+  "wp-conferencia-berlim": {
+   "autor": "Vários autores",
+   "titulo": "Berlin Conference",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  },
+  "wp-abolicionismo-brasil": {
+   "autor": "Vários autores",
+   "titulo": "Abolitionism in Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Abolitionism_in_Brazil"
+  },
+  "wp-escravidao-brasil": {
+   "autor": "Vários autores",
+   "titulo": "Slavery in Brazil",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_Brazil"
+  },
+  "wp-proclamacao-republica": {
+   "autor": "Vários autores",
+   "titulo": "Proclamation of the Republic (Brazil)",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Proclamation_of_the_Republic_(Brazil)"
+  },
+  "wp-canudos": {
+   "autor": "Vários autores",
+   "titulo": "Guerra de Canudos",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Guerra_de_Canudos"
+  },
+  "history-primeiro-voo": {
+   "autor": "Christopher Klein",
+   "titulo": "History Faceoff: Who Was First in Flight?",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/history-faceoff-who-was-first-in-flight"
+  },
+  "wp-annus-mirabilis": {
+   "autor": "Vários autores",
+   "titulo": "Annus mirabilis papers",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers"
+  },
+  "tda-14bis": {
+   "autor": "This Day in Aviation",
+   "titulo": "23 October 1906",
+   "obra": "This Day in Aviation",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.thisdayinaviation.com/23-october-1906/"
+  },
+  "wp-primeira-guerra": {
+   "autor": "Vários autores",
+   "titulo": "Primeira Guerra Mundial",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Primeira_Guerra_Mundial"
+  },
+  "wp-rev-russa": {
+   "autor": "Vários autores",
+   "titulo": "Russian Revolution",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Russian_Revolution"
+  },
+  "owid-gripe": {
+   "autor": "Max Roser",
+   "titulo": "The Spanish flu: The global impact of the largest influenza pandemic in history",
+   "obra": "Our World in Data",
+   "ano": "2020",
+   "idioma": "en",
+   "url": "https://ourworldindata.org/spanish-flu-largest-influenza-pandemic-in-history"
+  },
+  "tm-semana22": {
+   "autor": "Laura Aidar",
+   "titulo": "Semana de Arte Moderna (1922)",
+   "obra": "Toda Matéria",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://www.todamateria.com.br/semana-de-arte-moderna/"
+  },
+  "history-crash": {
+   "autor": "History.com Editors",
+   "titulo": "1929 Stock Market Crash",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/1929-stock-market-crash"
+  },
+  "wp-rev-1930": {
+   "autor": "Vários autores",
+   "titulo": "Revolution of 1930",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Revolution_of_1930"
+  },
+  "senado-voto-arquivo": {
+   "autor": "Ricardo Westin",
+   "titulo": "Para críticos do voto feminino, mulher não tinha intelecto e deveria ficar restrita ao lar",
+   "obra": "Agência Senado, Arquivo S",
+   "ano": "2022",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/para-criticos-do-voto-feminino-mulher-nao-tinha-intelecto-e-deveria-ficar-restrita-ao-lar"
+  },
+  "senado-voto-92": {
+   "autor": "Agência Senado",
+   "titulo": "Direito ao voto feminino no Brasil completa 92 anos",
+   "obra": "Senado Notícias",
+   "ano": "2024",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/materias/2024/02/26/direito-ao-voto-feminino-no-brasil-completa-92-anos"
+  },
+  "ushmm-hitler": {
+   "autor": "United States Holocaust Memorial Museum",
+   "titulo": "Hitler Appointed Chancellor",
+   "obra": "Holocaust Encyclopedia",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/hitler-appointed-chancellor"
+  },
+  "history-segunda-guerra": {
+   "autor": "History.com Editors",
+   "titulo": "World War II",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/articles/world-war-ii-history"
+  },
+  "ushmm-holocausto": {
+   "autor": "United States Holocaust Memorial Museum",
+   "titulo": "Introdução ao Holocausto",
+   "obra": "Enciclopédia do Holocausto",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://encyclopedia.ushmm.org/content/pt-br/article/introduction-to-the-holocaust"
+  },
+  "wp-stalingrado": {
+   "autor": "Vários autores",
+   "titulo": "Battle of Stalingrad",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+  },
+  "wp-normandia": {
+   "autor": "Vários autores",
+   "titulo": "Normandy landings",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Normandy_landings"
+  },
+  "wp-monte-castelo": {
+   "autor": "Vários autores",
+   "titulo": "Batalha de Monte Castello",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/Batalha_de_Monte_Castello"
+  },
+  "wp-feb": {
+   "autor": "Vários autores",
+   "titulo": "Força Expedicionária Brasileira",
+   "obra": "Wikipédia em português",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira"
+  },
+  "wp-hiroshima": {
+   "autor": "Vários autores",
+   "titulo": "Atomic bombings of Hiroshima and Nagasaki",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Attacks_on_Hiroshima_and_Nagasaki"
+  },
+  "un-historia": {
+   "autor": "Nações Unidas",
+   "titulo": "History of the United Nations",
+   "obra": "Site da ONU",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.un.org/en/node/44721"
+  },
+  "wp-particao-india": {
+   "autor": "Vários autores",
+   "titulo": "Partition of India",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+  },
+  "state-1948": {
+   "autor": "Office of the Historian",
+   "titulo": "The Arab-Israeli War of 1948",
+   "obra": "Departamento de Estado dos EUA",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://history.state.gov/milestones/1945-1952/arab-israeli-war"
+  },
+  "wp-1948": {
+   "autor": "Vários autores",
+   "titulo": "1948 Palestine war",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/1948_War"
+  },
+  "un-dudh": {
+   "autor": "Nações Unidas",
+   "titulo": "History of the Declaration",
+   "obra": "Site da ONU",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.un.org/en/about-us/udhr/history-of-the-declaration"
+  },
+  "wp-rev-chinesa": {
+   "autor": "Vários autores",
+   "titulo": "Chinese Communist Revolution",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Chinese_Communist_Revolution"
+  },
+  "nlm-dna": {
+   "autor": "National Library of Medicine",
+   "titulo": "The Discovery of the Double Helix, 1951-1953",
+   "obra": "Profiles in Science",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix"
+  },
+  "nasa-sputnik": {
+   "autor": "NASA",
+   "titulo": "The Dawn of the Space Age",
+   "obra": "NASA History",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.nasa.gov/history/sputnik/index.html"
+  },
+  "cnn-brasilia": {
+   "autor": "João Scavacin, Gabriela Boechat e Ester Cauany",
+   "titulo": "Inaugurada por JK, Brasília celebra 65 anos como símbolo nacional",
+   "obra": "CNN Brasil",
+   "ano": "2025",
+   "idioma": "pt-BR",
+   "url": "https://www.cnnbrasil.com.br/politica/inaugurada-por-jk-brasilia-celebra-65-anos-como-simbolo-nacional/"
+  },
+  "senado-brasilia": {
+   "autor": "Nelson Oliveira",
+   "titulo": "Brasília 60 anos: a festa de inauguração",
+   "obra": "Senado Notícias",
+   "ano": "2020",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/infomaterias/2020/05/brasilia-60-anos-2014-a-festa-de-inauguracao"
+  },
+  "wp-muro-berlim": {
+   "autor": "Vários autores",
+   "titulo": "Berlin Wall",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Berlin_Wall"
+  },
+  "state-misseis": {
+   "autor": "Office of the Historian",
+   "titulo": "The Cuban Missile Crisis, October 1962",
+   "obra": "Departamento de Estado dos EUA",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+  },
+  "wp-golpe-1964": {
+   "autor": "Vários autores",
+   "titulo": "1964 Brazilian coup d'état",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/1964_Brazilian_coup_d'etat"
+  },
+  "correio-ditadura": {
+   "autor": "Correio Braziliense",
+   "titulo": "Golpe militar empurrou o país para 21 anos de prisões e mortes",
+   "obra": "Correio Braziliense",
+   "ano": "2024",
+   "idioma": "pt-BR",
+   "url": "https://www.correiobraziliense.com.br/politica/2024/03/6828542-golpe-militar-empurrou-o-pais-para-21-anos-de-prisoes-e-mortes.html"
+  },
+  "aosfatos-ditadura": {
+   "autor": "Luiz Fernando Menezes",
+   "titulo": "Cinco fatos sobre a ditadura militar",
+   "obra": "Aos Fatos",
+   "ano": "2019",
+   "idioma": "pt-BR",
+   "url": "https://www.aosfatos.org/noticias/cinco-fatos-sobre-ditadura-militar/"
+  },
+  "nasa-apollo-11": {
+   "autor": "NASA",
+   "titulo": "Apollo 11 Mission Overview",
+   "obra": "NASA",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"
+  },
+  "senado-redemocratizacao": {
+   "autor": "Elisa Chagas",
+   "titulo": "A redemocratização em dez atos",
+   "obra": "Agência Senado",
+   "ano": "2025",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/infomaterias/2025/03/a-redemocratizacao-em-dez-atos"
+  },
+  "iaea-chernobyl": {
+   "autor": "Agência Internacional de Energia Atômica",
+   "titulo": "Frequently Asked Chernobyl Questions",
+   "obra": "Site da AIEA",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.iaea.org/newscenter/focus/chernobyl/faqs"
+  },
+  "camara-constituinte": {
+   "autor": "Câmara dos Deputados",
+   "titulo": "Panorama da Constituinte",
+   "obra": "Site da Câmara dos Deputados",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/25-anos-da-constituicao-de-1988/constituinte-1987-1988/panorama-da-constituinte"
+  },
+  "wp-fim-urss": {
+   "autor": "Vários autores",
+   "titulo": "Dissolution of the Soviet Union",
+   "obra": "Wikipédia em inglês",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Soviet_Union"
+  },
+  "cern-web": {
+   "autor": "CERN",
+   "titulo": "A short history of the Web",
+   "obra": "Site do CERN",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+  },
+  "sahistory-mandela": {
+   "autor": "South African History Online",
+   "titulo": "Nelson Mandela is inaugurated as South Africa's first democratic president",
+   "obra": "South African History Online",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.sahistory.org.za/dated-event/nelson-mandela-inaugurated-south-africas-first-democratic-president"
+  },
+  "history-mandela": {
+   "autor": "History.com Editors",
+   "titulo": "Nelson Mandela inaugurated",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/this-day-in-history/may-10/nelson-mandela-inaugurated"
+  },
+  "senado-plano-real": {
+   "autor": "Ricardo Westin",
+   "titulo": "Antes do Plano Real, inflação no Brasil chegou a 2.500% ao ano",
+   "obra": "Agência Senado, Arquivo S",
+   "ano": "2024",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/antes-do-plano-real-inflacao-no-brasil-chegou-a-2-500-ao-ano"
+  },
+  "911-memorial": {
+   "autor": "9/11 Memorial & Museum",
+   "titulo": "Module 1: Events of the Day",
+   "obra": "9/11 Primer",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.911memorial.org/learn/resources/911-primer/module-1-events-day"
+  },
+  "history-terror": {
+   "autor": "History.com Editors",
+   "titulo": "War on Terror: Timeline",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/.amp/topics/21st-century/war-on-terror-timeline"
+  },
+  "apple-iphone": {
+   "autor": "Apple",
+   "titulo": "Apple Reinvents the Phone with iPhone",
+   "obra": "Apple Newsroom",
+   "ano": "2007",
+   "idioma": "en",
+   "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+  },
+  "history-lehman": {
+   "autor": "History.com Editors",
+   "titulo": "Lehman Brothers collapses",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/this-day-in-history/september-15/lehman-brothers-collapses"
+  },
+  "unfccc-paris": {
+   "autor": "UNFCCC",
+   "titulo": "Key aspects of the Paris Agreement",
+   "obra": "Site da UNFCCC (ONU)",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.unfccc.int/most-requested/key-aspects-of-the-paris-agreement"
+  },
+  "who-covid": {
+   "autor": "Tedros Adhanom Ghebreyesus",
+   "titulo": "WHO Director-General's opening remarks at the media briefing, 5 May 2023",
+   "obra": "Site da OMS",
+   "ano": "2023",
+   "idioma": "en",
+   "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023"
+  },
+  "gma-covid": {
+   "autor": "Mary Kekatos",
+   "titulo": "COVID-19 timeline: How the deadly virus and the world's response have evolved over 4 years",
+   "obra": "Good Morning America, ABC News",
+   "ano": "2024",
+   "idioma": "en",
+   "url": "https://www.goodmorningamerica.com/wellness/story/covid-19-timeline-deadly-virus-worlds-response-evolved-107880313"
+  },
+  "band-covid": {
+   "autor": "Luiza Lemos",
+   "titulo": "Primeiro caso de Covid-19 no Brasil completa 5 anos; veja linha do tempo da doença no país",
+   "obra": "Band",
+   "ano": "2025",
+   "idioma": "pt-BR",
+   "url": "https://www.band.com.br/saude/primeiro-caso-de-covid-19-no-brasil-completa-5-anos-veja-linha-do-tempo-da-doenca-no-pais"
+  },
+  "cfr-ucrania": {
+   "autor": "Council on Foreign Relations",
+   "titulo": "War in Ukraine",
+   "obra": "Global Conflict Tracker",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+  },
+  "npr-gaza": {
+   "autor": "NPR",
+   "titulo": "As the ceasefire begins, a look at the Gaza war by the numbers",
+   "obra": "NPR",
+   "ano": "2025",
+   "idioma": "en",
+   "url": "https://www.npr.org/2025/10/13/g-s1-92205/ceasefire-gaza-war-key-figures"
+  },
+  "ap-gaza": {
+   "autor": "Associated Press",
+   "titulo": "A US-brokered ceasefire was supposed to end the war in Gaza. A year later, progress has stalled",
+   "obra": "Anchorage Daily News",
+   "ano": "2026",
+   "idioma": "en",
+   "url": "https://www.adn.com/nation-world/2026/10/10/a-us-brokered-ceasefire-was-supposed-to-end-the-war-in-gaza-a-year-later-progress-has-stalled/"
+  },
+  "history-chatgpt": {
+   "autor": "History.com Editors",
+   "titulo": "ChatGPT released by OpenAI",
+   "obra": "History.com",
+   "ano": "consulta em dez. 2026",
+   "idioma": "en",
+   "url": "https://www.history.com/this-day-in-history/november-30/chatgpt-released-openai"
+  },
+  "tm-collor": {
+   "autor": "Juliana Bezerra",
+   "titulo": "Impeachment de Collor",
+   "obra": "Toda Matéria",
+   "ano": "consulta em dez. 2026",
+   "idioma": "pt-BR",
+   "url": "https://www.todamateria.com.br/impeachment-de-collor/"
+  },
+  "jb-collor": {
+   "autor": "Jornal do Brasil",
+   "titulo": "Há 20 anos, Collor foi o primeiro presidente do país a sofrer impeachment",
+   "obra": "Jornal do Brasil",
+   "ano": "2012",
+   "idioma": "pt-BR",
+   "url": "https://www.jb.com.br/pais/noticias/2012/09/29/ha-20-anos-collor-foi-o-primeiro-presidente-do-pais-a-sofrer-impeachment.html"
+  },
+  "ebc-dilma": {
+   "autor": "Carolina Gonçalves e Karine Melo",
+   "titulo": "Senado aprova impeachment e Dilma é afastada definitivamente da Presidência",
+   "obra": "Agência Brasil",
+   "ano": "2016",
+   "idioma": "pt-BR",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-08/senado-aprova-impeachment-e-dilma-e-afastada-definitivamente-da-presidencia"
+  },
+  "senado-dilma": {
+   "autor": "Agência Senado",
+   "titulo": "Impeachment de Dilma Rousseff marca ano de 2016 no Congresso e no Brasil",
+   "obra": "Senado Notícias",
+   "ano": "2016",
+   "idioma": "pt-BR",
+   "url": "https://www12.senado.leg.br/noticias/materias/2016/12/28/impeachment-de-dilma-rousseff-marca-ano-de-2016-no-congresso-e-no-brasil"
+  }
  }
 }

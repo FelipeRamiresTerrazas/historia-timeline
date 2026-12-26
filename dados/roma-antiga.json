@@ -53,8 +53,8 @@
     {
      "id": "fundacao-de-roma",
      "titulo": "Fundação de Roma",
-     "curto": "Fundação",
-     "peso": 1,
+     "curto": "Fundação de Roma",
+     "peso": 1, "marco": 4,
      "data": {
       "inicio": { "ano": -753, "mes": 4, "dia": 21 },
       "texto": "21 de abril de 753 a.C.",
@@ -264,7 +264,7 @@
     {
      "id": "queda-da-monarquia",
      "titulo": "Queda de Tarquínio, o Soberbo",
-     "curto": "Nasce a República",
+     "curto": "República Romana",
      "peso": 1,
      "data": {
       "inicio": { "ano": -509 },
@@ -2084,7 +2084,7 @@
        "id": "otaviano-vira-augusto",
        "titulo": "Otaviano vira Augusto",
        "curto": "Augusto",
-       "peso": 1,
+       "peso": 1, "marco": 1,
        "data": {
         "inicio": { "ano": -27, "mes": 1, "dia": 16 },
         "texto": "16 de janeiro de 27 a.C.",
@@ -3384,7 +3384,7 @@
      "id": "fim-do-ocidente",
      "titulo": "Fim do Império no Ocidente",
      "curto": "Fim do Ocidente",
-     "peso": 1,
+     "peso": 1, "marco": 2,
      "data": {
       "inicio": { "ano": 476, "mes": 9, "dia": 4 },
       "texto": "4 de setembro de 476 d.C.",

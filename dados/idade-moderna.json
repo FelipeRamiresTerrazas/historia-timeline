@@ -1,0 +1,1408 @@
+{
+ "id": "idade-moderna",
+ "titulo": "Idade Moderna",
+ "natureza": "historia",
+ "data": {
+  "inicio": {
+   "ano": 1453
+  },
+  "fim": {
+   "ano": 1789,
+   "mes": 7,
+   "dia": 14
+  },
+  "texto": "1453 a 1789",
+  "tipo": "tradicional",
+  "nota": "As duas pontas são convenções. A periodização clássica vai da queda de Constantinopla à queda da Bastilha. Outros historiadores começam em 1492, 1500 ou 1517."
+ },
+ "resumo": "Os oceanos ligam os continentes, a fé se divide e a ciência muda a imagem do mundo.",
+ "texto": [
+  "Entre a queda de Constantinopla e a Revolução Francesa, reis europeus concentraram poder e impérios se espalharam pela América, pela África e pela Ásia. O Brasil colonial nasce e cresce inteiro dentro desta era.",
+  "O nome e as datas vêm da história da Europa. Fora dela, a divisão nem sempre faz sentido."
+ ],
+ "livros": [
+  "schwarcz-starling-brasil",
+  "mann-1493",
+  "crowley-conquistadores"
+ ],
+ "referencias": [
+  "hdm-idade-moderna",
+  "wp-idade-moderna"
+ ],
+ "filhos": [
+  {
+   "id": "navegacoes-e-renascimento",
+   "titulo": "Navegações e Renascimento",
+   "curto": "Navegações",
+   "data": {
+    "inicio": {
+     "ano": 1453
+    },
+    "fim": {
+     "ano": 1517
+    },
+    "texto": "1453 a 1517",
+    "tipo": "documentada"
+   },
+   "resumo": "Livros impressos, rotas pelo oceano e a chegada dos europeus à América.",
+   "texto": [
+    "Em poucas décadas, portugueses e espanhóis abriram rotas marítimas para a África, a Ásia e a América. Os oceanos passaram a ligar povos que não tinham contato entre si.",
+    "Na Europa, a impressão com tipos móveis multiplicou os livros, e artistas como Leonardo e Michelangelo fizeram suas obras mais conhecidas."
+   ],
+   "livros": [
+    "crowley-conquistadores",
+    "mann-1493"
+   ],
+   "referencias": [
+    "wp-idade-moderna",
+    "whe-crono-navegacoes"
+   ],
+   "filhos": [
+    {
+     "id": "biblia-de-gutenberg",
+     "titulo": "Bíblia de Gutenberg",
+     "curto": "Gutenberg",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1455
+      },
+      "texto": "por volta de 1455",
+      "tipo": "aproximada"
+     },
+     "resumo": "O primeiro grande livro impresso com tipos móveis de metal na Europa ocidental.",
+     "texto": [
+      "Em Mainz, na atual Alemanha, Johann Gutenberg imprimiu em latim uma Bíblia de cerca de 180 exemplares, parte em papel e parte em pergaminho.",
+      "Não foi o primeiro uso de tipos móveis: a Coreia já imprimia assim cerca de um século antes. Na Europa, a técnica tornou os textos muito mais acessíveis e ajudou a espalhar o Renascimento, a Reforma e a ciência moderna."
+     ],
+     "referencias": [
+      "loc-gutenberg",
+      "princeton-gutenberg"
+     ]
+    },
+    {
+     "id": "bartolomeu-dias-no-cabo",
+     "titulo": "Bartolomeu Dias contorna o sul da África",
+     "curto": "Bartolomeu Dias",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1488,
+       "mes": 2
+      },
+      "texto": "fevereiro de 1488",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugueses passam do Atlântico para o Índico.",
+     "texto": [
+      "Dias saiu de Lisboa por volta de julho de 1487. Depois de cerca de 30 dias em mar aberto, chegou à costa a leste do cabo, e a tripulação o pressionou a voltar.",
+      "Foi a primeira passagem conhecida de navios europeus pelo Cabo da Boa Esperança. Ela mostrou que havia caminho por mar até a Índia."
+     ],
+     "livros": [
+      "crowley-conquistadores"
+     ],
+     "referencias": [
+      "wp-bartolomeu-dias",
+      "whe-crono-navegacoes"
+     ]
+    },
+    {
+     "id": "queda-de-granada",
+     "titulo": "Queda de Granada",
+     "curto": "Granada",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1492,
+       "mes": 1,
+       "dia": 2
+      },
+      "texto": "2 de janeiro de 1492",
+      "tipo": "documentada"
+     },
+     "resumo": "Cai o último reino muçulmano da península Ibérica.",
+     "texto": [
+      "O rei Boabdil entregou Granada a Fernando e Isabel. Terminava o processo que os cristãos chamaram de Reconquista.",
+      "Em 1502 a Coroa espanhola obrigou os muçulmanos a se converter ao cristianismo. Com a guerra encerrada, os reis também deram a Colombo os navios e o dinheiro da viagem."
+     ],
+     "referencias": [
+      "hc-granada",
+      "whe-colombo"
+     ]
+    },
+    {
+     "id": "colombo-na-america",
+     "titulo": "Colombo chega à América",
+     "curto": "Colombo",
+     "peso": 1,
+     "marco": 1,
+     "data": {
+      "inicio": {
+       "ano": 1492,
+       "mes": 10,
+       "dia": 12
+      },
+      "texto": "12 de outubro de 1492",
+      "tipo": "documentada"
+     },
+     "resumo": "Três navios espanhóis chegam a uma ilha das Bahamas.",
+     "texto": [
+      "Cristóvão Colombo saiu da Espanha em 3 de agosto com três navios e chegou a uma ilha que os moradores chamavam de Guanahani. Ele fez quatro viagens até 1504.",
+      "O contato ligou de forma permanente a América à Europa e à África. Para os povos do Caribe, trouxe trabalho forçado, escravização e doenças que derrubaram a população."
+     ],
+     "livros": [
+      "mann-1493"
+     ],
+     "referencias": [
+      "whe-colombo"
+     ]
+    },
+    {
+     "id": "tratado-de-tordesilhas",
+     "titulo": "Tratado de Tordesilhas",
+     "curto": "Tordesilhas",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1494,
+       "mes": 6,
+       "dia": 7
+      },
+      "texto": "7 de junho de 1494",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal e Castela dividem entre si as terras fora da Europa.",
+     "texto": [
+      "O acordo traçou uma linha no Atlântico, a oeste de Cabo Verde. As terras descobertas a leste ficariam com Portugal, e as do oeste com Castela.",
+      "A linha deixou para Portugal a parte mais oriental do atual Brasil, seis anos antes da chegada de Cabral."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-tordesilhas"
+     ]
+    },
+    {
+     "id": "vasco-da-gama-na-india",
+     "titulo": "Vasco da Gama chega à Índia",
+     "curto": "Vasco da Gama",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1498,
+       "mes": 5
+      },
+      "texto": "maio de 1498",
+      "tipo": "disputada",
+      "nota": "As fontes divergem no dia: umas dão 18 de maio, outras 20 de maio."
+     },
+     "resumo": "Uma rota por mar liga a Europa à Ásia.",
+     "texto": [
+      "A frota saiu de Lisboa em 8 de julho de 1497, com quatro navios e cerca de 170 homens, e chegou a Calicute, no sudoeste da Índia. Os presentes que levava pareceram pobres ao governante local.",
+      "Cerca de dois terços da tripulação morreram na viagem. A rota evitava os caminhos terrestres das especiarias e foi a base do império português na Ásia."
+     ],
+     "livros": [
+      "crowley-conquistadores"
+     ],
+     "referencias": [
+      "whe-vasco",
+      "oup-vasco"
+     ]
+    },
+    {
+     "id": "cabral-no-brasil",
+     "titulo": "Cabral chega ao Brasil",
+     "curto": "Cabral no Brasil",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1500,
+       "mes": 4,
+       "dia": 22
+      },
+      "texto": "22 de abril de 1500",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugueses a caminho da Índia chegam ao litoral da Bahia.",
+     "texto": [
+      "Pedro Álvares Cabral comandava 13 navios e mais de mil homens. A frota chegou perto da atual Porto Seguro e depois seguiu para a Índia.",
+      "A terra já era habitada: as estimativas vão de 2 a 4 milhões de indígenas, de mais de mil povos. Por isso muitos especialistas questionam a palavra \"descobrimento\"."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil",
+      "crowley-conquistadores"
+     ],
+     "referencias": [
+      "natgeo-cabral",
+      "wp-brasil-colonia"
+     ]
+    },
+    {
+     "id": "mona-lisa",
+     "titulo": "Mona Lisa",
+     "curto": "Mona Lisa",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1503
+      },
+      "texto": "por volta de 1503",
+      "tipo": "aproximada",
+      "nota": "O Louvre data o quadro de cerca de 1503 a 1519. A marca na linha é o começo do trabalho."
+     },
+     "resumo": "Leonardo da Vinci começa o retrato de Lisa Gherardini.",
+     "texto": [
+      "O quadro retrata Lisa Gherardini, mulher de Francesco del Giocondo. Daí o outro nome, A Gioconda.",
+      "O rei francês Francisco I comprou a obra em 1518, segundo o Louvre, onde ela está hoje."
+     ],
+     "referencias": [
+      "louvre-mona-lisa"
+     ]
+    },
+    {
+     "id": "teto-da-capela-sistina",
+     "titulo": "Teto da Capela Sistina",
+     "curto": "Capela Sistina",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1508,
+       "mes": 5,
+       "dia": 8
+      },
+      "fim": {
+       "ano": 1512,
+       "mes": 10,
+       "dia": 31
+      },
+      "texto": "8 de maio de 1508 a 31 de outubro de 1512",
+      "tipo": "documentada",
+      "nota": "O começo é a data do contrato. O fim é o prazo em que o teto já estava pronto."
+     },
+     "resumo": "Michelangelo pinta cenas do Gênesis no Vaticano.",
+     "texto": [
+      "O papa Júlio II contratou Michelangelo para pintar o teto da capela. O plano inicial pedia doze apóstolos, mas o artista acabou criando um programa muito maior.",
+      "São nove cenas do livro do Gênesis, cercadas de profetas e sibilas. O papa celebrou missa na capela em 1º de novembro de 1512."
+     ],
+     "referencias": [
+      "vaticano-sistina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reformas-e-imperios",
+   "titulo": "Reformas e impérios",
+   "curto": "Reformas e impérios",
+   "data": {
+    "inicio": {
+     "ano": 1517
+    },
+    "fim": {
+     "ano": 1648
+    },
+    "texto": "1517 a 1648",
+    "tipo": "documentada"
+   },
+   "resumo": "A cristandade ocidental se divide e os impérios europeus se instalam na América.",
+   "texto": [
+    "O protesto de Lutero dividiu a Igreja no Ocidente e abriu mais de um século de conflitos, até a Paz de Westfália, em 1648.",
+    "No mesmo período, a Espanha tomou os impérios asteca e inca, e Portugal montou no Brasil uma colônia de açúcar movida por trabalho escravo."
+   ],
+   "livros": [
+    "schwarcz-starling-brasil",
+    "mann-1493"
+   ],
+   "referencias": [
+    "whe-reforma",
+    "whe-brasil-portugues"
+   ],
+   "filhos": [
+    {
+     "id": "teses-de-lutero",
+     "titulo": "As 95 teses de Lutero",
+     "curto": "95 teses",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": 1517,
+       "mes": 10,
+       "dia": 31
+      },
+      "texto": "31 de outubro de 1517",
+      "tipo": "documentada",
+      "nota": "A data é a das teses. Que Lutero as tenha pregado na porta da igreja de Wittenberg é tradição que muitos historiadores contestam."
+     },
+     "resumo": "Um frade critica a venda de indulgências, e a Igreja se divide.",
+     "texto": [
+      "Martinho Lutero escreveu 95 frases para debate contra a venda de indulgências, documentos da Igreja que prometiam encurtar o tempo no purgatório. Era um convite à discussão entre clérigos.",
+      "Traduzidas para o alemão e impressas, as teses se espalharam. Muitos as leram como desafio à autoridade da Igreja, e elas são o ponto de partida usual da Reforma protestante."
+     ],
+     "referencias": [
+      "whe-95-teses",
+      "hc-teses"
+     ]
+    },
+    {
+     "id": "conquista-do-mexico",
+     "titulo": "Conquista do México",
+     "curto": "México",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1519,
+       "mes": 3
+      },
+      "fim": {
+       "ano": 1521,
+       "mes": 8,
+       "dia": 13
+      },
+      "texto": "março de 1519 a 13 de agosto de 1521",
+      "tipo": "documentada"
+     },
+     "resumo": "Espanhóis e aliados indígenas derrubam o Império Asteca.",
+     "texto": [
+      "Hernán Cortés desembarcou com cerca de 500 homens. Tomou a capital, Tenochtitlán, depois de 93 dias de resistência, com o apoio de pelo menos 100 mil tlaxcaltecas, inimigos dos astecas.",
+      "Uma epidemia de varíola já tinha atingido a cidade em 1520. Sobre as ruínas os espanhóis ergueram a capital da Nova Espanha, hoje Cidade do México."
+     ],
+     "livros": [
+      "mann-1493"
+     ],
+     "referencias": [
+      "whe-queda-tenochtitlan"
+     ]
+    },
+    {
+     "id": "volta-ao-mundo",
+     "titulo": "Primeira volta ao mundo",
+     "curto": "Volta ao mundo",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1519,
+       "mes": 9,
+       "dia": 20
+      },
+      "fim": {
+       "ano": 1522,
+       "mes": 9,
+       "dia": 6
+      },
+      "texto": "20 de setembro de 1519 a 6 de setembro de 1522",
+      "tipo": "documentada"
+     },
+     "resumo": "Magalhães começa a viagem e Elcano termina.",
+     "texto": [
+      "A expedição espanhola de Fernão de Magalhães parou na baía do Rio de Janeiro em dezembro de 1519 e passou ao Pacífico pelo estreito que hoje tem o nome dele. Magalhães morreu em combate nas Filipinas, em abril de 1521.",
+      "O navio Victoria voltou à Espanha sob o comando de Juan Sebastián Elcano. Dos cerca de 270 homens da partida, só 18 fizeram o percurso inteiro."
+     ],
+     "referencias": [
+      "wp-magalhaes"
+     ]
+    },
+    {
+     "id": "captura-de-atahualpa",
+     "titulo": "Captura de Atahualpa",
+     "curto": "Atahualpa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1532,
+       "mes": 11,
+       "dia": 16
+      },
+      "texto": "16 de novembro de 1532",
+      "tipo": "documentada"
+     },
+     "resumo": "Pizarro prende o governante inca em Cajamarca.",
+     "texto": [
+      "Atahualpa tinha acabado de vencer o meio-irmão Huáscar numa guerra civil. Francisco Pizarro, com menos de 200 homens, atacou de surpresa a comitiva dele e o prendeu.",
+      "Os incas encheram uma sala de ouro como resgate, mas os espanhóis executaram Atahualpa em 1533. Foi o começo do fim do Império Inca."
+     ],
+     "referencias": [
+      "whe-atahualpa",
+      "hc-atahualpa"
+     ]
+    },
+    {
+     "id": "capitanias-hereditarias",
+     "titulo": "Capitanias hereditárias",
+     "curto": "Capitanias",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1534
+      },
+      "fim": {
+       "ano": 1536
+      },
+      "texto": "1534 a 1536",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal divide o Brasil em 15 lotes entregues a particulares.",
+     "texto": [
+      "Dom João III repartiu a colônia em 15 capitanias. Cada donatário deveria povoar e explorar a sua por conta própria.",
+      "Só Pernambuco e São Vicente prosperaram. O resultado fraco levou a Coroa a criar um governo central no Brasil."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-brasil-colonia",
+      "natgeo-cabral"
+     ]
+    },
+    {
+     "id": "copernico",
+     "titulo": "Copérnico põe a Terra em movimento",
+     "curto": "Copérnico",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1543
+      },
+      "texto": "1543",
+      "tipo": "documentada"
+     },
+     "resumo": "Um livro defende que a Terra gira em torno do Sol.",
+     "texto": [
+      "Em Sobre as Revoluções, Nicolau Copérnico pôs o Sol parado perto do centro do universo e a Terra girando ao redor dele. O livro saiu no ano de sua morte.",
+      "Um prefácio anônimo, que não era dele, apresentava a ideia só como hipótese. Muitos astrônomos usaram os cálculos sem aceitar que a Terra se movesse."
+     ],
+     "livros": [
+      "wootton-ciencia"
+     ],
+     "referencias": [
+      "sep-copernico"
+     ]
+    },
+    {
+     "id": "concilio-de-trento",
+     "titulo": "Concílio de Trento",
+     "curto": "Trento",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1545
+      },
+      "fim": {
+       "ano": 1563
+      },
+      "texto": "1545 a 1563",
+      "tipo": "documentada"
+     },
+     "resumo": "A Igreja Católica responde à Reforma.",
+     "texto": [
+      "Convocado pelo papa Paulo III, o concílio se reuniu em três fases, com longas pausas. Reafirmou doutrinas contestadas pelos protestantes e mandou criar seminários para formar padres.",
+      "As decisões orientaram a prática católica até a década de 1960."
+     ],
+     "referencias": [
+      "whe-trento"
+     ]
+    },
+    {
+     "id": "fundacao-de-salvador",
+     "titulo": "Fundação de Salvador",
+     "curto": "Salvador",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1549,
+       "mes": 3,
+       "dia": 29
+      },
+      "texto": "29 de março de 1549",
+      "tipo": "tradicional",
+      "nota": "É o dia do desembarque de Tomé de Sousa. Não há registro preciso da fundação, e a data foi escolhida como aniversário só no século 20."
+     },
+     "resumo": "Tomé de Sousa chega para erguer a primeira capital do Brasil.",
+     "texto": [
+      "O primeiro governador-geral desembarcou na Bahia com cerca de mil pessoas, entre soldados, profissionais de vários ofícios e funcionários. Com ele vieram os primeiros jesuítas, chefiados por Manuel da Nóbrega.",
+      "A cidade nasceu para ser a sede do governo da colônia. Continuou capital até 1763."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "correio-salvador",
+      "tm-tome-de-sousa"
+     ]
+    },
+    {
+     "id": "trafico-de-africanos-para-o-brasil",
+     "titulo": "Tráfico de africanos escravizados para o Brasil",
+     "curto": "Tráfico de africanos",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1550
+      },
+      "texto": "a partir de meados do século 16",
+      "tipo": "aproximada",
+      "nota": "Não há uma data única de início. O registro mais antigo citado é um pedido de 1533 para trazer 17 pessoas. O tráfico só foi reprimido de fato depois da lei de 1850."
+     },
+     "resumo": "O Brasil foi o maior destino do tráfico atlântico.",
+     "texto": [
+      "Por mais de três séculos, navios trouxeram à força pessoas da África para os engenhos, as minas e as cidades. As estimativas falam em 4,8 a 4,9 milhões de africanos levados ao Brasil. Outros 670 mil teriam morrido no caminho.",
+      "Para comparar, cerca de 390 mil foram para a América do Norte. O Brasil foi também o último país do Ocidente a abolir a escravidão, e essa história marca a sociedade até hoje."
+     ],
+     "livros": [
+      "gomes-escravidao",
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "scielo-eltis",
+      "fapesp-trafico",
+      "wp-trafico-brasil"
+     ]
+    },
+    {
+     "id": "fundacao-de-sao-paulo",
+     "titulo": "Fundação de São Paulo",
+     "curto": "São Paulo",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1554,
+       "mes": 1,
+       "dia": 25
+      },
+      "texto": "25 de janeiro de 1554",
+      "tipo": "documentada"
+     },
+     "resumo": "Jesuítas abrem um colégio no planalto.",
+     "texto": [
+      "Padres jesuítas, entre eles Manuel da Nóbrega e José de Anchieta, celebraram a missa inaugural de uma escola para catequizar indígenas. Era uma cabana simples, coberta de palha.",
+      "Em volta dela cresceu São Paulo dos Campos de Piratininga. Dali sairiam muitas das expedições dos bandeirantes."
+     ],
+     "referencias": [
+      "wp-patio-do-colegio",
+      "wp-raposo-tavares"
+     ]
+    },
+    {
+     "id": "fundacao-do-rio-de-janeiro",
+     "titulo": "Fundação do Rio de Janeiro",
+     "curto": "Rio de Janeiro",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1565,
+       "mes": 3,
+       "dia": 1
+      },
+      "texto": "1º de março de 1565",
+      "tipo": "documentada"
+     },
+     "resumo": "Estácio de Sá funda uma cidade para expulsar os franceses.",
+     "texto": [
+      "Os franceses tinham se instalado na baía de Guanabara em 1555, com apoio dos tamoios. Estácio de Sá fundou a cidade entre o Pão de Açúcar e o Morro Cara de Cão, já em clima de guerra.",
+      "Os franceses foram expulsos em 1567. Estácio morreu nesse ano, de um ferimento no rosto."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "scielo-estacio"
+     ]
+    },
+    {
+     "id": "batalha-de-lepanto",
+     "titulo": "Batalha de Lepanto",
+     "curto": "Lepanto",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1571,
+       "mes": 10,
+       "dia": 7
+      },
+      "texto": "7 de outubro de 1571",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma frota cristã derrota a marinha otomana.",
+     "texto": [
+      "Espanhóis, venezianos, genoveses e forças do papa venceram perto da costa da Grécia uma frota otomana de quase 300 galés.",
+      "A vitória derrubou a fama de invencíveis dos otomanos. O efeito prático foi menor: eles refizeram a frota em pouco tempo e ficaram com Chipre."
+     ],
+     "referencias": [
+      "ebsco-lepanto"
+     ]
+    },
+    {
+     "id": "uniao-iberica",
+     "titulo": "União Ibérica",
+     "curto": "União Ibérica",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1580
+      },
+      "fim": {
+       "ano": 1640,
+       "mes": 12,
+       "dia": 1
+      },
+      "texto": "1580 a 1º de dezembro de 1640",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal e Espanha têm o mesmo rei por 60 anos.",
+     "texto": [
+      "O rei Sebastião morreu em batalha no Marrocos, em 1578, e a sucessão ficou aberta. Filipe II da Espanha venceu a disputa e foi reconhecido como rei de Portugal em 1581.",
+      "Os inimigos da Espanha passaram a ser inimigos de Portugal. Por isso os holandeses atacaram o Brasil. Uma revolta da nobreza portuguesa encerrou a união e pôs dom João IV no trono."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-uniao-iberica"
+     ]
+    },
+    {
+     "id": "invencivel-armada",
+     "titulo": "A Invencível Armada",
+     "curto": "Invencível Armada",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1588,
+       "mes": 5
+      },
+      "fim": {
+       "ano": 1588,
+       "mes": 10
+      },
+      "texto": "maio a outubro de 1588",
+      "tipo": "documentada"
+     },
+     "resumo": "Fracassa a invasão espanhola da Inglaterra.",
+     "texto": [
+      "Filipe II mandou 132 navios para levar um exército à Inglaterra protestante. Navios ingleses mais ágeis e barcos em chamas desfizeram a formação espanhola no canal da Mancha.",
+      "Na volta, tempestades destruíram muitos navios na Escócia e na Irlanda. Só metade da frota regressou. O episódio virou símbolo do poder naval inglês."
+     ],
+     "referencias": [
+      "whe-armada"
+     ]
+    },
+    {
+     "id": "hamlet",
+     "titulo": "Shakespeare escreve Hamlet",
+     "curto": "Hamlet",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1601
+      },
+      "texto": "por volta de 1601",
+      "tipo": "aproximada",
+      "nota": "A peça foi registrada em 1602 como já encenada. O ano de escrita é deduzido de referências no texto."
+     },
+     "resumo": "Uma das peças mais conhecidas de William Shakespeare.",
+     "texto": [
+      "A companhia teatral de Shakespeare encenou a história do príncipe que hesita em vingar a morte do pai.",
+      "Um trecho sobre atores mirins da moda em Londres ajuda a datar o texto. O registro de 1602 mostra que ela já tinha ido ao palco."
+     ],
+     "referencias": [
+      "rsc-hamlet"
+     ]
+    },
+    {
+     "id": "xogunato-tokugawa",
+     "titulo": "Começa o xogunato Tokugawa",
+     "curto": "Tokugawa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1603
+      },
+      "texto": "1603",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma família governa o Japão por mais de 250 anos.",
+     "texto": [
+      "Depois de vencer a batalha de Sekigahara, em 1600, Tokugawa Ieyasu fez o imperador nomeá-lo xogum, o chefe militar que governava de fato.",
+      "O regime trouxe paz após muitos anos de guerra civil e restringiu o contato com estrangeiros. Durou até 1868. A sede, Edo, é a atual Tóquio."
+     ],
+     "referencias": [
+      "whe-edo"
+     ]
+    },
+    {
+     "id": "dom-quixote",
+     "titulo": "Dom Quixote",
+     "curto": "Dom Quixote",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1605
+      },
+      "texto": "1605",
+      "tipo": "documentada",
+      "nota": "Umas fontes dão janeiro, outras maio, como mês em que o livro saiu."
+     },
+     "resumo": "Miguel de Cervantes publica a primeira parte.",
+     "texto": [
+      "O livro foi impresso em Madri, na oficina de Juan de la Cuesta. O sucesso foi imediato: saíram mais cinco edições no mesmo ano, duas delas em Lisboa.",
+      "A segunda parte veio cerca de dez anos depois."
+     ],
+     "referencias": [
+      "unam-quixote"
+     ]
+    },
+    {
+     "id": "quilombo-dos-palmares",
+     "titulo": "Formação do Quilombo dos Palmares",
+     "curto": "Palmares",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1605
+      },
+      "texto": "por volta de 1605",
+      "tipo": "disputada",
+      "nota": "Não há documento da fundação. Colonos já reclamavam de fugitivos em 1602, muitos textos dão 1605, e há quem comece a contar em 1630."
+     },
+     "resumo": "Escravizados que fugiram dos engenhos criam comunidades livres.",
+     "texto": [
+      "Nas matas da capitania de Pernambuco, hoje Alagoas, fugitivos dos engenhos formaram várias aldeias. A população é estimada entre 11 mil e 30 mil pessoas.",
+      "Palmares resistiu por quase um século a ataques holandeses e portugueses. Foi a maior comunidade de fugitivos que existiu no Brasil."
+     ],
+     "livros": [
+      "gomes-escravidao",
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wk-palmares",
+      "ebsco-palmares"
+     ]
+    },
+    {
+     "id": "telescopio-de-galileu",
+     "titulo": "Galileu aponta o telescópio para o céu",
+     "curto": "Galileu",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1610,
+       "mes": 1,
+       "dia": 7
+      },
+      "texto": "7 de janeiro de 1610",
+      "tipo": "documentada"
+     },
+     "resumo": "Quatro luas em volta de Júpiter mudam a astronomia.",
+     "texto": [
+      "O telescópio tinha surgido nos Países Baixos por volta de 1608. Galileu Galilei construiu um bem mais potente e, nessa noite, viu pontos de luz ao lado de Júpiter. Dias depois concluiu que eram luas.",
+      "Ele publicou a descoberta em março de 1610. Havia corpos no céu que não giravam em torno da Terra."
+     ],
+     "livros": [
+      "wootton-ciencia"
+     ],
+     "referencias": [
+      "nasa-galileu",
+      "whe-galileu"
+     ]
+    },
+    {
+     "id": "guerra-dos-trinta-anos",
+     "titulo": "Guerra dos Trinta Anos",
+     "curto": "Guerra dos 30 Anos",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1618,
+       "mes": 5
+      },
+      "fim": {
+       "ano": 1648,
+       "mes": 10,
+       "dia": 24
+      },
+      "texto": "maio de 1618 a 24 de outubro de 1648",
+      "tipo": "documentada"
+     },
+     "resumo": "Um conflito religioso vira guerra pelo poder na Europa.",
+     "texto": [
+      "Começou em Praga, quando nobres protestantes jogaram representantes do imperador católico por uma janela. Depois entraram outras potências, movidas por religião, território e comércio.",
+      "Morreram cerca de 8 milhões de pessoas. A Paz de Westfália encerrou a guerra, reconheceu o calvinismo e reforçou a ideia de que cada Estado é soberano em seu território."
+     ],
+     "referencias": [
+      "whe-trinta-anos",
+      "whe-westfalia"
+     ]
+    },
+    {
+     "id": "raposo-tavares-no-guaira",
+     "titulo": "Raposo Tavares ataca as missões do Guairá",
+     "curto": "Bandeira no Guairá",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1628
+      },
+      "texto": "1628",
+      "tipo": "documentada",
+      "nota": "O número de cativos varia muito entre as fontes, de 2.500 a 30 mil."
+     },
+     "resumo": "Bandeirantes de São Paulo capturam guaranis em massa.",
+     "texto": [
+      "Antônio Raposo Tavares saiu de São Paulo com colonos e cerca de 2 mil indígenas aliados. A expedição atacou aldeias guaranis dirigidas por jesuítas espanhóis no alto vale do rio Paraná.",
+      "Os cativos foram levados à força para as fazendas paulistas. Os bandeirantes ajudaram a empurrar a fronteira da colônia, à custa da escravização de indígenas."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-raposo-tavares",
+      "enc-raposo-tavares"
+     ]
+    },
+    {
+     "id": "holandeses-em-pernambuco",
+     "titulo": "Holandeses tomam Pernambuco",
+     "curto": "Holandeses",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1630,
+       "mes": 2,
+       "dia": 16
+      },
+      "texto": "16 de fevereiro de 1630",
+      "tipo": "documentada",
+      "nota": "É a data em que Olinda já estava sob controle holandês. O Recife caiu até 3 de março. A ocupação durou até 1654."
+     },
+     "resumo": "A região do açúcar passa 24 anos sob domínio holandês.",
+     "texto": [
+      "A Companhia das Índias Ocidentais ocupou Olinda e o Recife para controlar o açúcar. O conde Maurício de Nassau governou a partir de 1637 e trouxe pintores como Frans Post e Albert Eckhout.",
+      "Ele também ampliou a tolerância a judeus e montou um observatório astronômico. Foi chamado de volta à Europa em 1644."
+     ],
+     "livros": [
+      "mello-brasil-holandes"
+     ],
+     "referencias": [
+      "wp-brasil-holandes"
+     ]
+    },
+    {
+     "id": "taj-mahal",
+     "titulo": "Construção do Taj Mahal",
+     "curto": "Taj Mahal",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1632
+      },
+      "fim": {
+       "ano": 1648
+      },
+      "texto": "1632 a 1648",
+      "tipo": "documentada",
+      "nota": "As datas são as do mausoléu. O pátio externo só ficou pronto em 1653."
+     },
+     "resumo": "Um imperador mogol ergue um túmulo para a esposa.",
+     "texto": [
+      "Em Agra, na Índia, Shah Jahan mandou construir o mausoléu de mármore em memória de Mumtaz Mahal. O arquiteto principal foi Ustad Ahmad Lahori.",
+      "O conjunto ocupa um jardim de quase 17 hectares à beira do rio Yamuna."
+     ],
+     "referencias": [
+      "unesco-taj"
+     ]
+    },
+    {
+     "id": "julgamento-de-galileu",
+     "titulo": "Condenação de Galileu",
+     "curto": "Galileu condenado",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1633,
+       "mes": 6,
+       "dia": 22
+      },
+      "texto": "22 de junho de 1633",
+      "tipo": "documentada"
+     },
+     "resumo": "A Inquisição obriga o astrônomo a negar que a Terra se move.",
+     "texto": [
+      "Galileu tinha publicado um diálogo a favor de Copérnico, embora a Igreja tivesse proibido defender essa ideia em 1616. Foi considerado suspeito de heresia, teve de abjurar e viveu em prisão domiciliar até morrer.",
+      "A frase \"e no entanto ela se move\" não tem prova: o primeiro relato é de cerca de um século depois da morte dele."
+     ],
+     "livros": [
+      "wootton-ciencia"
+     ],
+     "referencias": [
+      "wp-galileu-caso",
+      "whe-galileu"
+     ]
+    },
+    {
+     "id": "queda-dos-ming",
+     "titulo": "Queda da dinastia Ming",
+     "curto": "Queda dos Ming",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1644,
+       "mes": 4
+      },
+      "texto": "abril de 1644",
+      "tipo": "documentada"
+     },
+     "resumo": "Rebeldes tomam Pequim, e a China muda de dinastia.",
+     "texto": [
+      "O exército rebelde de Li Zicheng entrou em Pequim e o último imperador Ming, Chongzhen, se matou perto do palácio. O país vinha de fomes, revoltas e ataques dos manchus.",
+      "Li ficou no poder cerca de seis semanas. Os manchus o derrotaram e fundaram a dinastia Qing, que governou a China até 1912."
+     ],
+     "referencias": [
+      "ht-ming",
+      "wp-jiashen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razao-e-revolucoes",
+   "titulo": "Razão e revoluções",
+   "curto": "Razão e revoluções",
+   "data": {
+    "inicio": {
+     "ano": 1648
+    },
+    "fim": {
+     "ano": 1789,
+     "mes": 7,
+     "dia": 14
+    },
+    "texto": "1648 a 1789",
+    "tipo": "documentada"
+   },
+   "resumo": "Ciência, Iluminismo e ouro num mundo que começa a contestar seus reis.",
+   "texto": [
+    "Pensadores europeus passaram a defender a razão como caminho para o conhecimento e a liberdade. Reis buscavam o poder absoluto, mas ingleses e americanos mostraram que ele podia ser limitado ou derrubado.",
+    "No Brasil, o ouro de Minas Gerais deslocou o centro da colônia para o sul. O tráfico de escravizados continuou crescendo."
+   ],
+   "livros": [
+    "schwarcz-starling-brasil",
+    "wootton-ciencia"
+   ],
+   "referencias": [
+    "whe-iluminismo",
+    "slavevoyages-estimativas"
+   ],
+   "filhos": [
+    {
+     "id": "execucao-de-carlos-i",
+     "titulo": "Execução de Carlos I da Inglaterra",
+     "curto": "Carlos I",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1649,
+       "mes": 1,
+       "dia": 30
+      },
+      "texto": "30 de janeiro de 1649",
+      "tipo": "documentada",
+      "nota": "Data do calendário inglês da época."
+     },
+     "resumo": "Um rei é julgado por traição e decapitado em público.",
+     "texto": [
+      "Derrotado na guerra civil contra o Parlamento, Carlos I foi condenado como tirano e traidor. A execução aconteceu na rua, diante da Banqueting House, em Londres.",
+      "A Inglaterra viveu então um período sem rei, com Oliver Cromwell à frente. A monarquia voltou em 1660, com Carlos II."
+     ],
+     "referencias": [
+      "hrp-carlos-i"
+     ]
+    },
+    {
+     "id": "holandeses-deixam-o-brasil",
+     "titulo": "Holandeses deixam o Brasil",
+     "curto": "Fim do Brasil holandês",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1654,
+       "mes": 1,
+       "dia": 26
+      },
+      "texto": "26 de janeiro de 1654",
+      "tipo": "documentada"
+     },
+     "resumo": "A rendição no Recife encerra 24 anos de ocupação.",
+     "texto": [
+      "As forças luso-brasileiras venceram as duas batalhas dos Guararapes, em abril de 1648 e fevereiro de 1649. Depois de um cerco de dois anos ao Recife, os holandeses assinaram a capitulação.",
+      "A paz entre Portugal e os Países Baixos só veio em 1663, e os holandeses receberam 4 milhões de cruzados para desistir do Brasil."
+     ],
+     "livros": [
+      "mello-brasil-holandes"
+     ],
+     "referencias": [
+      "wp-brasil-holandes",
+      "whe-brasil-portugues"
+     ]
+    },
+    {
+     "id": "corte-em-versalhes",
+     "titulo": "A corte francesa se muda para Versalhes",
+     "curto": "Versalhes",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1682,
+       "mes": 5,
+       "dia": 6
+      },
+      "texto": "6 de maio de 1682",
+      "tipo": "documentada"
+     },
+     "resumo": "Luís XIV tira o governo de Paris.",
+     "texto": [
+      "O rei não gostava de Paris, onde tinha passado medo durante a revolta da Fronda, e instalou o governo no palácio que vinha ampliando. Em 1685, mais de 36 mil pessoas trabalhavam nas obras.",
+      "Paris continuou a capital oficial. Na prática, o centro do reino ficou em Versalhes até 1789."
+     ],
+     "referencias": [
+      "versailles-1682"
+     ]
+    },
+    {
+     "id": "principia-de-newton",
+     "titulo": "Principia, de Isaac Newton",
+     "curto": "Newton",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1687,
+       "mes": 7,
+       "dia": 5
+      },
+      "texto": "5 de julho de 1687",
+      "tipo": "documentada"
+     },
+     "resumo": "As mesmas leis explicam a queda dos corpos e o movimento dos planetas.",
+     "texto": [
+      "Uma pergunta do astrônomo Edmond Halley sobre as órbitas dos planetas, em 1684, levou Newton a organizar ideias que tinha desde 1666. Halley pagou a impressão do livro, escrito em latim.",
+      "Ele traz as três leis do movimento e a lei da gravitação universal. Virou a base da física."
+     ],
+     "livros": [
+      "wootton-ciencia"
+     ],
+     "referencias": [
+      "astronomy-principia",
+      "whe-crono-ciencia"
+     ]
+    },
+    {
+     "id": "revolucao-gloriosa",
+     "titulo": "Revolução Gloriosa",
+     "curto": "Revolução Gloriosa",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1688,
+       "mes": 11,
+       "dia": 5
+      },
+      "fim": {
+       "ano": 1689,
+       "mes": 2,
+       "dia": 13
+      },
+      "texto": "5 de novembro de 1688 a 13 de fevereiro de 1689",
+      "tipo": "documentada",
+      "nota": "Datas do calendário inglês da época."
+     },
+     "resumo": "O Parlamento inglês troca de rei e limita o poder real.",
+     "texto": [
+      "Chamado por líderes protestantes, o holandês Guilherme de Orange desembarcou com um exército. O rei católico Jaime II fugiu para a França, e o Parlamento entregou a coroa a Guilherme e Maria.",
+      "A Declaração de Direitos, de dezembro de 1689, pôs limites claros ao poder do rei. Também proibiu católicos no trono."
+     ],
+     "referencias": [
+      "whe-crono-gloriosa",
+      "hc-gloriosa"
+     ]
+    },
+    {
+     "id": "ouro-em-minas-gerais",
+     "titulo": "Descoberta de ouro em Minas Gerais",
+     "curto": "Ouro em Minas",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1695
+      },
+      "texto": "por volta de 1695",
+      "tipo": "aproximada",
+      "nota": "Os achados se espalham pela década de 1690, e pode ter havido outros antes. A notícia chegou a Salvador em 1697."
+     },
+     "resumo": "Bandeirantes acham ouro, e a colônia se volta para o interior.",
+     "texto": [
+      "Os bandeirantes encontraram ouro na região do rio das Velhas. Milhares de colonos correram para lá, e em 1711 surgiram vilas como Vila Rica, hoje Ouro Preto. A Coroa cobrava o quinto, 20% de todo o ouro.",
+      "No auge, cerca de 600 mil pessoas vieram de Portugal e das ilhas do Atlântico. Em menos de vinte anos já havia cerca de 30 mil africanos escravizados na região."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "infoescola-ouro",
+      "hdm-ouro",
+      "ufpr-ouro"
+     ]
+    },
+    {
+     "id": "morte-de-zumbi",
+     "titulo": "Morte de Zumbi dos Palmares",
+     "curto": "Zumbi",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1695,
+       "mes": 11,
+       "dia": 20
+      },
+      "texto": "20 de novembro de 1695",
+      "tipo": "documentada"
+     },
+     "resumo": "O último grande líder de Palmares é morto.",
+     "texto": [
+      "As tropas de Domingos Jorge Velho tinham destruído em 1694 o Macaco, principal povoado de Palmares. Zumbi escapou, mas um companheiro torturado revelou onde ele estava. Foi morto e decapitado.",
+      "A data é hoje o Dia Nacional de Zumbi e da Consciência Negra."
+     ],
+     "livros": [
+      "gomes-escravidao"
+     ],
+     "referencias": [
+      "wp-zumbi",
+      "ebsco-palmares"
+     ]
+    },
+    {
+     "id": "tratado-de-madri",
+     "titulo": "Tratado de Madri",
+     "curto": "Tratado de Madri",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1750,
+       "mes": 1,
+       "dia": 13
+      },
+      "texto": "13 de janeiro de 1750",
+      "tipo": "documentada"
+     },
+     "resumo": "Portugal e Espanha redesenham o mapa da América do Sul.",
+     "texto": [
+      "O acordo usou a regra de que cada lado fica com o que já ocupa. Portugal cederia a Colônia do Sacramento e receberia os Sete Povos das Missões, onde os guaranis se recusaram a sair e houve guerra.",
+      "O tratado foi anulado em 1761, mas definiu em boa parte as fronteiras atuais do Brasil."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "wp-tratado-madri"
+     ]
+    },
+    {
+     "id": "enciclopedia",
+     "titulo": "A Enciclopédia de Diderot e d'Alembert",
+     "curto": "Enciclopédia",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1751
+      },
+      "fim": {
+       "ano": 1772
+      },
+      "texto": "1751 a 1772",
+      "tipo": "documentada"
+     },
+     "resumo": "Iluministas tentam reunir todo o conhecimento da época.",
+     "texto": [
+      "A obra saiu em 17 volumes de texto e 11 de gravuras, com cerca de 74 mil artigos de mais de 130 autores.",
+      "Ela reuniu ideias novas sobre política, filosofia e religião, e por isso já foi chamada de \"Bíblia\" do Iluminismo."
+     ],
+     "referencias": [
+      "artfl-enciclopedia",
+      "whe-iluminismo"
+     ]
+    },
+    {
+     "id": "terremoto-de-lisboa",
+     "titulo": "Terremoto de Lisboa",
+     "curto": "Terremoto de Lisboa",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1755,
+       "mes": 11,
+       "dia": 1
+      },
+      "texto": "1º de novembro de 1755",
+      "tipo": "documentada"
+     },
+     "resumo": "Tremor, ondas e fogo destroem a capital portuguesa.",
+     "texto": [
+      "O tremor veio de manhã, no Dia de Todos os Santos. Depois chegaram três ondas gigantes, e o fogo durou horas. Estima-se que de 30 mil a 40 mil pessoas morreram na cidade.",
+      "O futuro marquês de Pombal comandou a reconstrução, com prédios pensados para resistir a tremores. O desastre abalou os filósofos e ajudou a fundar o estudo científico dos terremotos."
+     ],
+     "referencias": [
+      "wp-terremoto-lisboa"
+     ]
+    },
+    {
+     "id": "guerra-dos-sete-anos",
+     "titulo": "Guerra dos Sete Anos",
+     "curto": "Guerra dos 7 Anos",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1756
+      },
+      "fim": {
+       "ano": 1763,
+       "mes": 2,
+       "dia": 15
+      },
+      "texto": "1756 a 15 de fevereiro de 1763",
+      "tipo": "documentada"
+     },
+     "resumo": "Potências europeias lutam em vários continentes.",
+     "texto": [
+      "De um lado estavam Grã-Bretanha e Prússia. Do outro, França, Áustria e aliados. Houve combates na Europa, na América do Norte, no Caribe e na Índia, e mais de um milhão de mortos.",
+      "A França perdeu suas terras no continente norte-americano para os britânicos. As dívidas da guerra ajudaram a causar as revoluções americana e francesa."
+     ],
+     "referencias": [
+      "whe-sete-anos"
+     ]
+    },
+    {
+     "id": "expulsao-dos-jesuitas",
+     "titulo": "Expulsão dos jesuítas",
+     "curto": "Jesuítas expulsos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1759,
+       "mes": 9,
+       "dia": 3
+      },
+      "texto": "3 de setembro de 1759",
+      "tipo": "documentada"
+     },
+     "resumo": "A Coroa portuguesa expulsa a ordem de todos os seus domínios.",
+     "texto": [
+      "O ministro de dom José I, futuro marquês de Pombal, via o poder e a influência da Companhia de Jesus como obstáculo ao governo. A lei declarou os jesuítas proscritos em Portugal e nas colônias, e os bens foram confiscados.",
+      "No Brasil fecharam os colégios da ordem. Só na Bahia, ela tinha cinco engenhos e 184 casas de aluguel em Salvador."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "fapesp-jesuitas",
+      "infopedia-jesuitas"
+     ]
+    },
+    {
+     "id": "capital-no-rio-de-janeiro",
+     "titulo": "A capital vai para o Rio de Janeiro",
+     "curto": "Capital no Rio",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": 1763
+      },
+      "texto": "1763",
+      "tipo": "documentada"
+     },
+     "resumo": "Salvador perde o posto depois de mais de 200 anos.",
+     "texto": [
+      "O ouro de Minas Gerais saía pelo porto do Rio, e a Coroa queria controlar de perto essa riqueza. A sede do governo da colônia mudou de Salvador para lá.",
+      "A elite de Salvador não gostou da perda, mas a cidade manteve sua importância econômica."
+     ],
+     "referencias": [
+      "atarde-capital",
+      "wp-capitania-rio"
+     ]
+    },
+    {
+     "id": "maquina-a-vapor-de-watt",
+     "titulo": "Máquina a vapor de James Watt",
+     "curto": "Watt",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": 1769
+      },
+      "texto": "1769",
+      "tipo": "documentada",
+      "nota": "É o ano da patente."
+     },
+     "resumo": "Um motor que gasta muito menos carvão.",
+     "texto": [
+      "Já existiam máquinas a vapor, como a de Newcomen. Watt separou a parte quente da parte fria do mecanismo, e a máquina passou a gastar cerca de um quarto do combustível.",
+      "Com o sócio Matthew Boulton, ele fez cerca de 500 máquinas até 1800. O vapor moveria fábricas, minas e ferrovias."
+     ],
+     "referencias": [
+      "whe-watt"
+     ]
+    },
+    {
+     "id": "independencia-dos-eua",
+     "titulo": "Independência dos Estados Unidos",
+     "curto": "Independência EUA",
+     "peso": 1,
+     "marco": 3,
+     "data": {
+      "inicio": {
+       "ano": 1776,
+       "mes": 7,
+       "dia": 4
+      },
+      "texto": "4 de julho de 1776",
+      "tipo": "documentada",
+      "nota": "O Congresso votou a separação em 2 de julho e aprovou o texto no dia 4. A maioria só assinou em 2 de agosto."
+     },
+     "resumo": "Treze colônias britânicas se declaram um país.",
+     "texto": [
+      "Reunido na Filadélfia, o Congresso das colônias aprovou a Declaração de Independência e mandou imprimi-la. Cerca de 200 cópias saíram da gráfica de John Dunlap.",
+      "No Brasil, o exemplo ajudou a inspirar a Inconfidência Mineira."
+     ],
+     "referencias": [
+      "nps-declaracao",
+      "wp-brasil-colonia"
+     ]
+    },
+    {
+     "id": "inconfidencia-mineira",
+     "titulo": "Inconfidência Mineira",
+     "curto": "Inconfidência",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": 1789
+      },
+      "texto": "1789",
+      "tipo": "documentada",
+      "nota": "A conspiração vinha de 1788. As fontes variam sobre o dia da denúncia, entre o começo do ano e abril."
+     },
+     "resumo": "Uma conspiração contra Portugal é denunciada antes de começar.",
+     "texto": [
+      "Membros da elite de Minas planejavam se rebelar no dia da derrama, a cobrança obrigatória do que faltava pagar à Coroa em ouro. Joaquim Silvério dos Reis, que devia à Coroa, entregou o plano, e o governo suspendeu a cobrança e prendeu o grupo.",
+      "Só Joaquim José da Silva Xavier, o Tiradentes, foi executado: enforcado no Rio de Janeiro em 21 de abril de 1792. A República o transformou em herói."
+     ],
+     "livros": [
+      "schwarcz-starling-brasil"
+     ],
+     "referencias": [
+      "hdm-inconfidencia",
+      "enc-inconfidencia"
+     ]
+    }
+   ]
+  }
+ ]
+}

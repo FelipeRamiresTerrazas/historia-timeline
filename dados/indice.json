@@ -1,15 +1,90 @@
 {
-  "versao_esquema": 1,
+  "versao_esquema": 2,
   "titulo": "Linha do tempo da história",
-  "era_inicial": "roma-antiga",
   "inicios": [],
   "eras": [
-    { "id": "pre-historia", "titulo": "Pré-história", "estado": "em-breve" },
-    { "id": "antigo-oriente", "titulo": "Antigo Oriente", "estado": "em-breve" },
-    { "id": "grecia-antiga", "titulo": "Grécia Antiga", "estado": "em-breve" },
-    { "id": "roma-antiga", "titulo": "Roma Antiga", "estado": "pronto", "arquivo": "dados/roma-antiga.json" },
-    { "id": "idade-media", "titulo": "Idade Média", "estado": "em-breve" },
-    { "id": "idade-moderna", "titulo": "Idade Moderna", "estado": "em-breve" },
-    { "id": "idade-contemporanea", "titulo": "Idade Contemporânea", "estado": "em-breve" }
+    {
+      "id": "pre-historia",
+      "titulo": "Pré-história",
+      "estado": "em-breve"
+    },
+    {
+      "id": "antigo-oriente",
+      "titulo": "Antigo Oriente",
+      "estado": "pronto",
+      "arquivo": "dados/antigo-oriente.json",
+      "cor": "#8a560c",
+      "destaque": "#ffcf66",
+      "arco": "degrau",
+      "frente": [
+        -3300,
+        -800
+      ]
+    },
+    {
+      "id": "grecia-antiga",
+      "titulo": "Grécia Antiga",
+      "estado": "pronto",
+      "arquivo": "dados/grecia-antiga.json",
+      "cor": "#0f5788",
+      "destaque": "#8fd6ff",
+      "arco": "lintel",
+      "frente": [
+        -800,
+        -264
+      ]
+    },
+    {
+      "id": "roma-antiga",
+      "titulo": "Roma Antiga",
+      "estado": "pronto",
+      "arquivo": "dados/roma-antiga.json",
+      "cor": "#9a2619",
+      "destaque": "#45cdbb",
+      "arco": "redondo",
+      "frente": [
+        -264,
+        476
+      ]
+    },
+    {
+      "id": "idade-media",
+      "titulo": "Idade Média",
+      "estado": "pronto",
+      "arquivo": "dados/idade-media.json",
+      "cor": "#57306f",
+      "destaque": "#dfb6ff",
+      "arco": "ogiva",
+      "frente": [
+        476,
+        1453
+      ]
+    },
+    {
+      "id": "idade-moderna",
+      "titulo": "Idade Moderna",
+      "estado": "pronto",
+      "arquivo": "dados/idade-moderna.json",
+      "cor": "#0b6060",
+      "destaque": "#ffb38f",
+      "arco": "abatido",
+      "frente": [
+        1453,
+        1789
+      ]
+    },
+    {
+      "id": "idade-contemporanea",
+      "titulo": "Idade Contemporânea",
+      "estado": "pronto",
+      "arquivo": "dados/idade-contemporanea.json",
+      "cor": "#3a424d",
+      "destaque": "#f4ea6b",
+      "arco": "parabola",
+      "frente": [
+        1789,
+        2026
+      ]
+    }
   ]
 }

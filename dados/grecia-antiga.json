@@ -1,0 +1,1460 @@
+{
+ "id": "grecia-antiga",
+ "titulo": "Grécia Antiga",
+ "natureza": "historia",
+ "data": {
+  "inicio": {
+   "ano": -800
+  },
+  "fim": {
+   "ano": -30
+  },
+  "texto": "cerca de 800 a 30 a.C.",
+  "tipo": "aproximada",
+  "nota": "As duas pontas são convenções. O começo é uma data redonda, usada pelos historiadores. O fim é a queda do Egito dos Ptolomeus."
+ },
+ "resumo": "De cidades rivais em volta do mar Egeu a reinos de língua grega até a Ásia.",
+ "texto": [
+  "A Grécia antiga não era um país. Eram muitas cidades com governo próprio, que dividiam a língua, os deuses e os Jogos.",
+  "Os historiadores costumam separar três partes: a Arcaica, a Clássica e a Helenística, que começa com a morte de Alexandre."
+ ],
+ "livros": [
+  "funari-grecia-roma",
+  "finley-gregos"
+ ],
+ "referencias": [
+  "whe-grecia",
+  "wp-grecia-arcaica",
+  "wp-helenistico"
+ ],
+ "filhos": [
+  {
+   "id": "grecia-arcaica",
+   "titulo": "Grécia Arcaica",
+   "curto": "Arcaica",
+   "data": {
+    "inicio": {
+     "ano": -800
+    },
+    "fim": {
+     "ano": -480
+    },
+    "texto": "cerca de 800 a 480 a.C.",
+    "tipo": "aproximada"
+   },
+   "resumo": "Cidades independentes, escrita nova e gregos espalhados pelo Mediterrâneo.",
+   "texto": [
+    "Nesse período os gregos passam a escrever com alfabeto e fundam colônias pelo Mediterrâneo. As primeiras leis de Atenas são postas por escrito.",
+    "O nome e os limites são dos historiadores. O fim costuma ser posto na segunda invasão persa, em 480 a.C."
+   ],
+   "livros": [
+    "finley-gregos",
+    "vernant-origens"
+   ],
+   "referencias": [
+    "wp-grecia-arcaica",
+    "whe-arcaico"
+   ],
+   "filhos": [
+    {
+     "id": "jogos-olimpicos-antigos",
+     "titulo": "Primeiros Jogos Olímpicos",
+     "curto": "Jogos Olímpicos",
+     "peso": 1,
+     "marco": 4,
+     "data": {
+      "inicio": {
+       "ano": -776
+      },
+      "texto": "776 a.C.",
+      "tipo": "tradicional",
+      "nota": "O ano vem da datação do grego Hípias, posterior aos fatos. Autores antigos já diziam que os Jogos eram mais velhos e que 776 a.C. marca só o primeiro vencedor registrado."
+     },
+     "resumo": "Uma corrida a pé em Olímpia, em honra de Zeus.",
+     "texto": [
+      "A primeira edição teve uma só prova, a corrida do estádio, vencida por Corebo de Élis. A partir daí os vencedores foram registrados.",
+      "Os Jogos aconteciam a cada quatro anos, com uma trégua sagrada para a viagem. Duraram até 393 d.C., quando o imperador Teodósio acabou com os cultos pagãos."
+     ],
+     "livros": [
+      "funari-grecia-roma"
+     ],
+     "referencias": [
+      "whe-olimpiadas",
+      "wp-corebo"
+     ]
+    },
+    {
+     "id": "alfabeto-grego",
+     "titulo": "O alfabeto grego",
+     "curto": "Alfabeto grego",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -770
+      },
+      "texto": "por volta de 770 a.C.",
+      "tipo": "aproximada",
+      "nota": "As inscrições gregas mais antigas conhecidas são de cerca de 770 a 750 a.C. A adoção pode ter começado um pouco antes."
+     },
+     "resumo": "Os gregos adaptam a escrita dos fenícios e passam a marcar as vogais.",
+     "texto": [
+      "Letras fenícias para sons que o grego não tinha viraram vogais, como o alfa. Isso permitiu escrever a fala com mais precisão.",
+      "Uma versão desse alfabeto passou aos etruscos e deu origem ao alfabeto latino, o que usamos hoje."
+     ],
+     "livros": [
+      "vernant-origens"
+     ],
+     "referencias": [
+      "wp-alfabeto-grego",
+      "wp-grecia-arcaica"
+     ]
+    },
+    {
+     "id": "iliada-e-odisseia",
+     "titulo": "A Ilíada e a Odisseia",
+     "curto": "Homero",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -750
+      },
+      "texto": "século 8 a.C.",
+      "tipo": "aproximada",
+      "nota": "Não há registro da época. A data é uma estimativa, e discute-se até se Homero existiu e se os dois poemas têm o mesmo autor."
+     },
+     "resumo": "Dois poemas longos, cantados antes de serem escritos.",
+     "texto": [
+      "A Ilíada conta a ira de Aquiles no último ano da guerra de Troia. A Odisseia acompanha a volta de Odisseu para casa.",
+      "Os poemas circularam de boca em boca antes de ganhar forma escrita. Quem foi Homero, ou se foi uma pessoa só, continua em debate."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "whe-homero"
+     ]
+    },
+    {
+     "id": "fundacao-de-cumas",
+     "titulo": "Cumas e as colônias gregas",
+     "curto": "Cumas",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -750
+      },
+      "texto": "século 8 a.C.",
+      "tipo": "aproximada",
+      "nota": "O ponto na linha é aproximado. Eusébio punha a fundação em 1050 a.C., mas as escavações não encontraram túmulos de colonos tão antigos."
+     },
+     "resumo": "Gregos da ilha de Eubeia se instalam na Itália.",
+     "texto": [
+      "Cumas foi a primeira colônia grega na parte continental da Itália. Nos séculos 8 e 7 a.C. os gregos se espalharam pelo Mediterrâneo.",
+      "O alfabeto trazido por esses colonos foi adaptado pelos etruscos e depois pelos romanos."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "wp-cumas",
+      "wp-grecia-arcaica"
+     ]
+    },
+    {
+     "id": "fundacao-de-siracusa",
+     "titulo": "Fundação de Siracusa",
+     "curto": "Siracusa",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -734
+      },
+      "texto": "734 ou 733 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Corinto funda uma colônia na Sicília.",
+     "texto": [
+      "Siracusa nasceu como colônia de Corinto. Três séculos depois era forte o bastante para resistir a um grande ataque de Atenas."
+     ],
+     "livros": [
+      "tucidides-peloponeso"
+     ],
+     "referencias": [
+      "whe-siracusa"
+     ]
+    },
+    {
+     "id": "leis-de-dracon",
+     "titulo": "As leis de Drácon",
+     "curto": "Drácon",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -621
+      },
+      "texto": "621 ou 620 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Atenas ganha suas primeiras leis escritas, e elas são duras.",
+     "texto": [
+      "Até então as leis de Atenas não estavam escritas. O código de Drácon ficou famoso pela severidade e por favorecer os grandes proprietários.",
+      "Sólon revogou quase tudo depois e guardou só as leis sobre homicídio."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "whe-dracon",
+      "wp-grecia-arcaica"
+     ]
+    },
+    {
+     "id": "reformas-de-solon",
+     "titulo": "As reformas de Sólon",
+     "curto": "Sólon",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -594
+      },
+      "texto": "594 a.C.",
+      "tipo": "tradicional",
+      "nota": "É o ano aceito pela tradição para o cargo de Sólon. Alguns estudiosos põem as reformas entre 580 e 570 a.C."
+     },
+     "resumo": "Atenas alivia as dívidas e liberta cidadãos escravizados por elas.",
+     "texto": [
+      "Sólon foi escolhido como mediador de uma crise em que cidadãos endividados podiam virar escravos. Autores antigos dizem que ele cancelou todas as dívidas; a reforma real talvez tenha sido mais modesta.",
+      "Ele também dividiu os cidadãos em quatro classes, conforme a produção de suas terras."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "whe-solon",
+      "wp-grecia-arcaica"
+     ]
+    },
+    {
+     "id": "eclipse-de-tales",
+     "titulo": "Tales e o eclipse",
+     "curto": "Eclipse de Tales",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -585,
+       "mes": 5,
+       "dia": 28
+      },
+      "texto": "28 de maio de 585 a.C.",
+      "tipo": "disputada",
+      "nota": "A data vem do cálculo moderno do eclipse. Há quem proponha 582 ou 581 a.C., e muitos estudiosos duvidam da previsão."
+     },
+     "resumo": "Um eclipse interrompe uma batalha, e dizem que alguém o previu.",
+     "texto": [
+      "Heródoto conta que o dia virou noite durante uma batalha entre lídios e medos, que pararam de lutar e fizeram as pazes. Segundo ele, Tales de Mileto tinha previsto o fenômeno.",
+      "Os estudiosos de hoje desconfiam. Na época ainda não se sabia que a Lua causa os eclipses, e um acerto teria sido sorte."
+     ],
+     "livros": [
+      "herodoto-historia",
+      "vernant-origens"
+     ],
+     "referencias": [
+      "wp-eclipse-tales"
+     ]
+    },
+    {
+     "id": "pisistrato-tirano",
+     "titulo": "Pisístrato, tirano de Atenas",
+     "curto": "Pisístrato",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -560
+      },
+      "fim": {
+       "ano": -527
+      },
+      "texto": "por volta de 560 a 527 a.C.",
+      "tipo": "aproximada",
+      "nota": "Foram três períodos no poder, separados por exílios. O terceiro, a partir de 546 a.C., durou até a morte."
+     },
+     "resumo": "Ele toma a Acrópole com uma guarda armada de porretes.",
+     "texto": [
+      "Heródoto conta que Pisístrato feriu a si mesmo para pedir proteção. Com a guarda que recebeu, tomou a Acrópole. Foi expulso duas vezes e voltou.",
+      "Tomou terras de aristocratas para distribuir e ajudou camponeses com dinheiro. O filho Hípias ficou com o poder."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "wp-pisistrato",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "tespis-e-a-tragedia",
+     "titulo": "Téspis e a tragédia",
+     "curto": "Téspis",
+     "peso": 4,
+     "data": {
+      "inicio": {
+       "ano": -534
+      },
+      "texto": "por volta de 534 a.C.",
+      "tipo": "tradicional",
+      "nota": "As notícias sobre Téspis vêm de autores bem posteriores, e as fontes variam entre 535 e 534 a.C."
+     },
+     "resumo": "Um ator se separa do coro no festival de Dioniso.",
+     "texto": [
+      "Por volta desse ano Atenas criou um concurso de tragédias, e Téspis teria sido o primeiro vencedor. A tradição também o chama de primeiro ator."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-tespis",
+      "whe-arcaico"
+     ]
+    },
+    {
+     "id": "pitagoras-em-crotona",
+     "titulo": "Pitágoras em Crotona",
+     "curto": "Pitágoras",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -530
+      },
+      "texto": "por volta de 530 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "O pensador deixa Samos e se instala no sul da Itália.",
+     "texto": [
+      "Em seu tempo, Pitágoras era conhecido pelo que dizia sobre o destino da alma depois da morte, não pela matemática. Ele não deixou nada escrito.",
+      "Os testemunhos mais antigos não falam do teorema que leva seu nome."
+     ],
+     "livros": [
+      "vernant-origens"
+     ],
+     "referencias": [
+      "sep-pitagoras"
+     ]
+    },
+    {
+     "id": "democracia-de-clistenes",
+     "titulo": "Clístenes e a democracia ateniense",
+     "curto": "Democracia",
+     "peso": 1,
+     "marco": 2,
+     "data": {
+      "inicio": {
+       "ano": -508
+      },
+      "texto": "por volta de 508 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Atenas reorganiza os cidadãos e abre a política a mais gente.",
+     "texto": [
+      "Clístenes dividiu os cidadãos em dez tribos que misturavam regiões diferentes e criou um conselho de 500 membros. Por isso é lembrado como fundador da democracia.",
+      "Só homens registrados como cidadãos participavam. Mulheres e quem não tinha cidadania ficavam de fora."
+     ],
+     "livros": [
+      "vernant-origens",
+      "finley-gregos"
+     ],
+     "referencias": [
+      "whe-clistenes",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "revolta-jonica",
+     "titulo": "A revolta jônica",
+     "curto": "Revolta jônica",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -499
+      },
+      "fim": {
+       "ano": -493
+      },
+      "texto": "499 a 493 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Cidades gregas da Ásia se levantam contra a Pérsia.",
+     "texto": [
+      "Mileto e outras cidades gregas sob domínio persa se rebelaram. Com alguma ajuda de Atenas e Erétria, os rebeldes marcharam sobre Sardes, sede do governo persa na região.",
+      "Os persas venceram a batalha naval de Lade em 494 a.C. e destruíram Mileto. O apoio de Atenas virou motivo para a guerra que veio depois."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "ebsco-revolta-jonica",
+      "whe-grecia"
+     ]
+    },
+    {
+     "id": "batalha-de-maratona",
+     "titulo": "Batalha de Maratona",
+     "curto": "Maratona",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -490,
+       "mes": 9
+      },
+      "texto": "setembro de 490 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os atenienses derrotam um desembarque persa.",
+     "texto": [
+      "O exército enviado pelo rei Dario foi vencido na planície de Maratona, perto de Atenas. A tradição fala em 6.400 persas e 192 gregos mortos.",
+      "A vitória adiou a invasão. Dez anos depois, Xerxes, sucessor de Dario, voltou com forças maiores."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "whe-guerras-persas",
+      "whe-crono-atenas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grecia-classica",
+   "titulo": "Grécia Clássica",
+   "curto": "Clássica",
+   "data": {
+    "inicio": {
+     "ano": -480
+    },
+    "fim": {
+     "ano": -323
+    },
+    "texto": "480 a 323 a.C.",
+    "tipo": "documentada"
+   },
+   "resumo": "Atenas e Esparta vencem a Pérsia, brigam entre si e perdem para a Macedônia.",
+   "texto": [
+    "É o tempo do Partenon, do teatro de Sófocles e de Sócrates, Platão e Aristóteles. É também um tempo de guerras quase seguidas.",
+    "Os historiadores costumam fechar o período com a morte de Alexandre, em 323 a.C."
+   ],
+   "livros": [
+    "finley-gregos",
+    "funari-grecia-roma"
+   ],
+   "referencias": [
+    "whe-grecia",
+    "whe-crono-atenas"
+   ],
+   "filhos": [
+    {
+     "id": "batalha-das-termopilas",
+     "titulo": "Batalha das Termópilas",
+     "curto": "Termópilas",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -480,
+       "mes": 8
+      },
+      "texto": "agosto de 480 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma força pequena segura o exército persa por três dias.",
+     "texto": [
+      "O rei espartano Leônidas defendeu uma passagem estreita contra o exército de Xerxes. Os que ficaram até o fim foram mortos.",
+      "Os persas seguiram para o sul e saquearam Atenas."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "whe-guerras-persas",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "batalha-de-salamina",
+     "titulo": "Batalha de Salamina",
+     "curto": "Salamina",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -480,
+       "mes": 9
+      },
+      "texto": "setembro de 480 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A frota grega vence a persa num canal apertado.",
+     "texto": [
+      "O ateniense Temístocles liderou os gregos contra uma frota maior. A estimativa mais provável é de 300 navios gregos contra 500 persas.",
+      "Boa parte da frota de Atenas tinha sido construída poucos anos antes, por insistência dele."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "whe-guerras-persas",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "batalha-de-plateia",
+     "titulo": "Batalha de Plateia",
+     "curto": "Plateia",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -479,
+       "mes": 8
+      },
+      "texto": "agosto de 479 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Em terra, os gregos encerram a invasão.",
+     "texto": [
+      "Cerca de 30 cidades juntaram o maior exército de hoplitas visto até então e venceram os persas que tinham ficado na Grécia. Foi o fim das tentativas persas de conquistar a Grécia."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "whe-guerras-persas",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "liga-de-delos",
+     "titulo": "A Liga de Delos",
+     "curto": "Liga de Delos",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -478
+      },
+      "fim": {
+       "ano": -404
+      },
+      "texto": "478 a 404 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma aliança contra a Pérsia vira o império de Atenas.",
+     "texto": [
+      "As cidades aliadas pagavam tributo para a defesa comum. Por volta de 454 a.C. Atenas levou o tesouro da ilha de Delos para casa, e parte do dinheiro ajudou a pagar as obras de Péricles.",
+      "A liga acabou com a derrota de Atenas em 404 a.C."
+     ],
+     "livros": [
+      "tucidides-peloponeso"
+     ],
+     "referencias": [
+      "whe-liga-de-delos"
+     ]
+    },
+    {
+     "id": "partenon",
+     "titulo": "O Partenon",
+     "curto": "Partenon",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -447
+      },
+      "fim": {
+       "ano": -432
+      },
+      "texto": "447 a 432 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um templo para Atena no alto da Acrópole.",
+     "texto": [
+      "O templo foi projetado por Ictino e Calícrates no tempo de Péricles, com direção do escultor Fídias. Dentro ficava uma estátua de Atena de ouro e marfim, com mais de 12 metros.",
+      "Depois foi igreja e mesquita. Em 1687 uma bomba veneziana explodiu a pólvora guardada ali e destruiu boa parte do prédio."
+     ],
+     "livros": [
+      "funari-grecia-roma"
+     ],
+     "referencias": [
+      "whe-partenon",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "antigona-de-sofocles",
+     "titulo": "Antígona, de Sófocles",
+     "curto": "Antígona",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -441
+      },
+      "texto": "por volta de 441 a.C.",
+      "tipo": "aproximada",
+      "nota": "As fontes dão 442 ou 441 a.C."
+     },
+     "resumo": "Uma mulher desobedece ao rei para enterrar o irmão.",
+     "texto": [
+      "Na peça, o rei Creonte proíbe o enterro, e Antígona desafia a ordem. O conflito custa a vida dela e a família dele.",
+      "A obra ganhou o primeiro prêmio no festival de Dioniso, em Atenas."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-antigona"
+     ]
+    },
+    {
+     "id": "guerra-do-peloponeso",
+     "titulo": "Guerra do Peloponeso",
+     "curto": "Guerra do Peloponeso",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -431
+      },
+      "fim": {
+       "ano": -404
+      },
+      "texto": "431 a 404 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Atenas e Esparta lutam por 27 anos, e Atenas perde.",
+     "texto": [
+      "De um lado, Atenas e as cidades da Liga de Delos. Do outro, Esparta e seus aliados. Houve uma paz em 421 a.C., mas os combates voltaram.",
+      "Atenas saiu sem muralhas, sem frota e sem império. O historiador Tucídides viveu a guerra e escreveu sobre ela."
+     ],
+     "livros": [
+      "tucidides-peloponeso"
+     ],
+     "referencias": [
+      "wp-guerra-peloponeso",
+      "whe-crono-atenas"
+     ],
+     "filhos": [
+      {
+       "id": "peste-de-atenas",
+       "titulo": "A peste de Atenas",
+       "curto": "Peste de Atenas",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -430
+        },
+        "fim": {
+         "ano": -426
+        },
+        "texto": "430 a 426 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Uma doença desconhecida mata cerca de um quarto da população.",
+       "texto": [
+        "A epidemia chegou no segundo ano da guerra e voltou em 429 e em 427/426 a.C. Uma estimativa fala em 75 mil a 100 mil mortos.",
+        "Tucídides adoeceu, sobreviveu e descreveu os sintomas. Mesmo assim ainda não se sabe qual era a doença."
+       ],
+       "livros": [
+        "tucidides-peloponeso"
+       ],
+       "referencias": [
+        "wp-peste-atenas"
+       ]
+      },
+      {
+       "id": "expedicao-a-sicilia",
+       "titulo": "A expedição à Sicília",
+       "curto": "Sicília",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -415
+        },
+        "fim": {
+         "ano": -413
+        },
+        "texto": "415 a 413 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Atenas ataca Siracusa e perde tudo.",
+       "texto": [
+        "O motivo oficial era ajudar aliados, mas a intenção era conquistar a ilha. A força ateniense foi destruída por completo.",
+        "Os prisioneiros foram postos a trabalhar nas pedreiras de Siracusa até morrer. Atenas ainda resistiu nove anos."
+       ],
+       "livros": [
+        "tucidides-peloponeso"
+       ],
+       "referencias": [
+        "livius-sicilia",
+        "whe-siracusa"
+       ]
+      },
+      {
+       "id": "batalha-de-egospotamos",
+       "titulo": "Batalha de Egospótamos",
+       "curto": "Egospótamos",
+       "peso": 4,
+       "data": {
+        "inicio": {
+         "ano": -405
+        },
+        "texto": "405 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Lisandro toma a frota ateniense ainda na praia.",
+       "texto": [
+        "Segundo Xenofonte, os marinheiros atenienses tinham saído para buscar comida quando o espartano Lisandro atacou. Quase nenhum navio escapou.",
+        "Sem controle do mar, Atenas não conseguia mais importar trigo."
+       ],
+       "livros": [],
+       "referencias": [
+        "wp-egospotamos",
+        "wp-guerra-peloponeso"
+       ]
+      },
+      {
+       "id": "rendicao-de-atenas",
+       "titulo": "Atenas se rende",
+       "curto": "Atenas se rende",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -404,
+         "mes": 4
+        },
+        "texto": "março ou abril de 404 a.C.",
+        "tipo": "aproximada",
+        "nota": "As fontes consultadas divergem entre março e 25 de abril."
+       },
+       "resumo": "Cercada e com fome, a cidade aceita os termos de Esparta.",
+       "texto": [
+        "Atenas perdeu as muralhas, a frota e as possessões no exterior. Esparta apoiou um governo de trinta homens, os Trinta Tiranos, no lugar da democracia."
+       ],
+       "livros": [
+        "finley-gregos"
+       ],
+       "referencias": [
+        "wp-guerra-peloponeso",
+        "wp-egospotamos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "historias-de-herodoto",
+     "titulo": "As Histórias de Heródoto",
+     "curto": "Heródoto",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -430
+      },
+      "texto": "por volta de 430 a.C.",
+      "tipo": "aproximada",
+      "nota": "A publicação é situada entre cerca de 430 e 415 a.C."
+     },
+     "resumo": "Um viajante investiga as causas das guerras com a Pérsia.",
+     "texto": [
+      "Heródoto dividiu sua obra em nove livros, com histórias de muitos povos em volta das guerras entre gregos e persas. O romano Cícero o chamou de pai da História. Já entre os atenienses havia quem reclamasse do que ele contava."
+     ],
+     "livros": [
+      "herodoto-historia"
+     ],
+     "referencias": [
+      "whe-herodoto",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "volta-da-democracia-em-atenas",
+     "titulo": "A democracia volta a Atenas",
+     "curto": "Volta à democracia",
+     "peso": 4,
+     "data": {
+      "inicio": {
+       "ano": -403
+      },
+      "texto": "403 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os Trinta Tiranos caem depois de poucos meses.",
+     "texto": [
+      "Trasíbulo derrubou o governo imposto por Esparta, e Crítias, um dos Trinta, morreu. A democracia foi restaurada."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-guerra-peloponeso",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "morte-de-socrates",
+     "titulo": "Morte de Sócrates",
+     "curto": "Sócrates",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -399
+      },
+      "texto": "399 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um tribunal de Atenas condena o filósofo a beber veneno.",
+     "texto": [
+      "Ele foi acusado de não reconhecer os deuses da cidade, introduzir divindades novas e corromper os jovens. O júri, provavelmente de 501 homens, o condenou por margem pequena.",
+      "O que sabemos da defesa dele vem de Platão, que foi seu aluno, e de Xenofonte."
+     ],
+     "livros": [
+      "platao-apologia"
+     ],
+     "referencias": [
+      "wp-julgamento-socrates",
+      "whe-grecia"
+     ]
+    },
+    {
+     "id": "academia-de-platao",
+     "titulo": "A Academia de Platão",
+     "curto": "Academia",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -387
+      },
+      "texto": "entre 387 e 383 a.C.",
+      "tipo": "aproximada",
+      "nota": "A data depende de quando Platão voltou de Siracusa. Há cronologias que dão 380 a.C."
+     },
+     "resumo": "Platão reúne discípulos num bosque fora das muralhas.",
+     "texto": [
+      "O nome vem do lugar, a Akademeia, que tinha um bosque sagrado e um ginásio. Aristóteles chegou jovem e ficou cerca de vinte anos.",
+      "O local foi destruído pelo general romano Sula em 86 a.C."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "iep-academia",
+      "whe-crono-atenas"
+     ]
+    },
+    {
+     "id": "batalha-de-leuctra",
+     "titulo": "Batalha de Leuctra",
+     "curto": "Leuctra",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -371,
+       "mes": 7,
+       "dia": 6
+      },
+      "texto": "6 de julho de 371 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Tebas derruba a fama de invencível de Esparta.",
+     "texto": [
+      "O tebano Epaminondas venceu o exército do rei Cleômbroto, que morreu dos ferimentos. Caíram cerca de 400 cidadãos espartanos.",
+      "Aliados abandonaram Esparta, e os hilotas da Messênia, que trabalhavam para ela à força, foram libertados."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-leuctra"
+     ]
+    },
+    {
+     "id": "batalha-de-queroneia",
+     "titulo": "Batalha de Queroneia",
+     "curto": "Queroneia",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -338,
+       "mes": 8
+      },
+      "texto": "agosto de 338 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Filipe da Macedônia vence Atenas e Tebas.",
+     "texto": [
+      "Alexandre, filho de Filipe, tinha 18 anos e comandou a cavalaria que destruiu o Batalhão Sagrado de Tebas.",
+      "Atenas foi forçada a uma aliança. As cidades gregas perderam a liderança militar, e Filipe passou a mirar a Pérsia."
+     ],
+     "livros": [
+      "plutarco-cesar"
+     ],
+     "referencias": [
+      "whe-queroneia"
+     ]
+    },
+    {
+     "id": "liceu-de-aristoteles",
+     "titulo": "O Liceu de Aristóteles",
+     "curto": "Liceu",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -335
+      },
+      "texto": "335 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Aristóteles volta a Atenas e abre sua escola.",
+     "texto": [
+      "Ele alugou prédios no Liceu, um ginásio perto da cidade, e juntou livros de forma sistemática. A escola ficou conhecida como peripatética, talvez por causa dos caminhos do lugar, os peripatoi."
+     ],
+     "livros": [
+      "finley-gregos"
+     ],
+     "referencias": [
+      "iep-liceu"
+     ]
+    },
+    {
+     "id": "campanhas-de-alexandre",
+     "titulo": "As campanhas de Alexandre",
+     "curto": "Alexandre",
+     "peso": 1,
+     "marco": 1,
+     "data": {
+      "inicio": {
+       "ano": -334,
+       "mes": 5
+      },
+      "fim": {
+       "ano": -323,
+       "mes": 6
+      },
+      "texto": "334 a 323 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Em onze anos, um rei da Macedônia conquista o Império Persa.",
+     "texto": [
+      "Alexandre entrou na Ásia em 334 a.C., venceu os persas e seguiu até o atual Paquistão. Só parou quando os soldados se recusaram a continuar.",
+      "Depois da morte dele, seus generais disputaram o império. A cultura grega se espalhou e se misturou com as locais."
+     ],
+     "livros": [
+      "alexandre-bio",
+      "plutarco-cesar"
+     ],
+     "referencias": [
+      "livius-crono-alexandre",
+      "livius-alexandre"
+     ],
+     "filhos": [
+      {
+       "id": "batalha-do-granico",
+       "titulo": "Batalha do Grânico",
+       "curto": "Grânico",
+       "peso": 4,
+       "data": {
+        "inicio": {
+         "ano": -334,
+         "mes": 5
+        },
+        "texto": "maio ou junho de 334 a.C.",
+        "tipo": "aproximada",
+        "nota": "As cronologias consultadas divergem entre maio e o começo de junho."
+       },
+       "resumo": "A primeira vitória na Ásia.",
+       "texto": [
+        "Pouco depois de desembarcar, Alexandre venceu o exército persa da região junto ao rio Grânico, na atual Turquia."
+       ],
+       "livros": [
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "livius-crono-alexandre",
+        "wp-crono-alexandre"
+       ]
+      },
+      {
+       "id": "batalha-de-isso",
+       "titulo": "Batalha de Isso",
+       "curto": "Isso",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -333,
+         "mes": 11
+        },
+        "texto": "novembro de 333 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O rei persa foge e deixa a família para trás.",
+       "texto": [
+        "Alexandre enfrentou o próprio rei persa, Dario III. Quando a derrota ficou clara, Dario fugiu, e sua mulher e sua mãe ficaram com o vencedor."
+       ],
+       "livros": [
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "history-alexandre",
+        "livius-crono-alexandre"
+       ]
+      },
+      {
+       "id": "fundacao-de-alexandria",
+       "titulo": "Fundação de Alexandria",
+       "curto": "Alexandria",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": -331
+        },
+        "texto": "331 a.C.",
+        "tipo": "disputada",
+        "nota": "O ano é aceito, mas as cronologias divergem no mês: janeiro ou 7 de abril."
+       },
+       "resumo": "Uma cidade nova no Egito, com o nome do conquistador.",
+       "texto": [
+        "O Egito caiu sem resistência, e Alexandre fundou ali um porto na costa do Mediterrâneo.",
+        "Sob os reis seguintes, a cidade ganhou o Farol e a Biblioteca e virou um centro de ciência."
+       ],
+       "livros": [
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "whe-crono-alexandre",
+        "livius-crono-alexandre"
+       ]
+      },
+      {
+       "id": "batalha-de-gaugamela",
+       "titulo": "Batalha de Gaugamela",
+       "curto": "Gaugamela",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -331,
+         "mes": 10,
+         "dia": 1
+        },
+        "texto": "1º de outubro de 331 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "A derrota decisiva de Dario III.",
+       "texto": [
+        "No atual Iraque, Alexandre venceu de novo o rei persa. Dario fugiu e depois foi morto por seus próprios homens."
+       ],
+       "livros": [
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "livius-crono-alexandre",
+        "history-alexandre"
+       ]
+      },
+      {
+       "id": "batalha-do-hidaspes",
+       "titulo": "Batalha do Hidaspes",
+       "curto": "Hidaspes",
+       "peso": 3,
+       "data": {
+        "inicio": {
+         "ano": -326
+        },
+        "texto": "326 a.C.",
+        "tipo": "disputada",
+        "nota": "O ano é aceito, mas as cronologias divergem no mês: maio ou julho."
+       },
+       "resumo": "Alexandre enfrenta os elefantes do rei Poro.",
+       "texto": [
+        "A batalha foi no atual Paquistão, contra um exército com elefantes de guerra. Alexandre venceu depois de atravessar o rio durante uma tempestade.",
+        "Meses depois, os soldados cansados se recusaram a avançar mais, e ele deu meia-volta."
+       ],
+       "livros": [
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "whe-hidaspes",
+        "wp-crono-alexandre"
+       ]
+      },
+      {
+       "id": "morte-de-alexandre",
+       "titulo": "Morte de Alexandre",
+       "curto": "Morre Alexandre",
+       "peso": 2,
+       "data": {
+        "inicio": {
+         "ano": -323,
+         "mes": 6,
+         "dia": 11
+        },
+        "texto": "10 ou 11 de junho de 323 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Ele adoece na Babilônia e morre em menos de um mês.",
+       "texto": [
+        "Alexandre ficou doente no fim de maio e morreu em junho. Uns historiadores pensam em malária ou outra causa natural; outros, em veneno.",
+        "O irmão dele foi feito rei, mas os generais logo entraram em guerra pelo império."
+       ],
+       "livros": [
+        "plutarco-cesar",
+        "alexandre-bio"
+       ],
+       "referencias": [
+        "livius-alexandre",
+        "history-alexandre"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mundo-helenistico",
+   "titulo": "Mundo helenístico",
+   "curto": "Helenístico",
+   "data": {
+    "inicio": {
+     "ano": -323
+    },
+    "fim": {
+     "ano": -30
+    },
+    "texto": "323 a 30 a.C.",
+    "tipo": "documentada"
+   },
+   "resumo": "Os generais de Alexandre dividem o império, e o grego vira língua comum.",
+   "texto": [
+    "O nome cobre o tempo entre a morte de Alexandre e a de Cleópatra. Reinos de origem macedônia governam o Egito, a Síria e a própria Macedônia.",
+    "Alexandria se torna um centro de ciência. Aos poucos, Roma ocupa tudo: esses passos estão na era de Roma Antiga."
+   ],
+   "livros": [
+    "finley-gregos"
+   ],
+   "referencias": [
+    "wp-helenistico",
+    "whe-crono-helenismo"
+   ],
+   "filhos": [
+    {
+     "id": "seleuco-toma-a-babilonia",
+     "titulo": "Seleuco toma a Babilônia",
+     "curto": "Selêucidas",
+     "peso": 4,
+     "data": {
+      "inicio": {
+       "ano": -312
+      },
+      "texto": "312 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um general de Alexandre funda sua dinastia.",
+     "texto": [
+      "Seleuco conquistou a Babilônia no meio da guerra entre os sucessores. A dinastia dele, a dos selêucidas, durou até por volta de 63 a.C."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-crono-helenismo"
+     ]
+    },
+    {
+     "id": "jardim-de-epicuro",
+     "titulo": "O Jardim de Epicuro",
+     "curto": "Epicuro",
+     "peso": 4,
+     "data": {
+      "inicio": {
+       "ano": -306
+      },
+      "texto": "307 ou 306 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Uma escola de filosofia numa casa com jardim.",
+     "texto": [
+      "Epicuro comprou uma casa com jardim nos arredores de Atenas e ensinou ali uma filosofia materialista, voltada ao prazer. O jardim virou símbolo da escola e ficou com os seguidores depois da morte dele."
+     ],
+     "livros": [],
+     "referencias": [
+      "iep-jardim",
+      "whe-crono-helenismo"
+     ]
+    },
+    {
+     "id": "batalha-de-ipso",
+     "titulo": "Batalha de Ipso",
+     "curto": "Ipso",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -301
+      },
+      "texto": "301 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Acaba a tentativa de Antígono de reunir o império.",
+     "texto": [
+      "Antígono, um dos generais de Alexandre, queria o império inteiro. Lisímaco e Seleuco, que trouxe 400 elefantes de guerra, o derrotaram, e ele morreu na batalha.",
+      "Dali em diante ficou claro que haveria vários reinos, não um só."
+     ],
+     "livros": [],
+     "referencias": [
+      "livius-ipso",
+      "whe-crono-helenismo"
+     ]
+    },
+    {
+     "id": "elementos-de-euclides",
+     "titulo": "Os Elementos, de Euclides",
+     "curto": "Euclides",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -300
+      },
+      "texto": "por volta de 300 a.C.",
+      "tipo": "aproximada",
+      "nota": "É a época em que Euclides viveu. Não se sabe o ano da obra, nem os da vida dele."
+     },
+     "resumo": "Treze livros que organizam a geometria a partir de poucas regras.",
+     "texto": [
+      "A obra começa com definições e postulados e deduz o resto passo a passo. Trata de geometria plana, números e sólidos.",
+      "Até o fim do século 19 foi o modelo de raciocínio correto. Já teve mais de mil edições."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-euclides"
+     ]
+    },
+    {
+     "id": "farol-de-alexandria",
+     "titulo": "O Farol de Alexandria",
+     "curto": "Farol",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -300
+      },
+      "fim": {
+       "ano": -280
+      },
+      "texto": "cerca de 300 a 280 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Uma torre de mais de cem metros guia os navios.",
+     "texto": [
+      "A torre foi erguida na ilha de Faros, começada por Ptolomeu I e terminada pelo filho. Entrou nas listas das sete maravilhas.",
+      "Terremotos a danificaram ao longo dos séculos. O que restava deve ter caído por volta de 1330."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-farol"
+     ]
+    },
+    {
+     "id": "biblioteca-de-alexandria",
+     "titulo": "A Biblioteca de Alexandria",
+     "curto": "Biblioteca de Alexandria",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -280
+      },
+      "texto": "por volta de 280 a.C.",
+      "tipo": "aproximada",
+      "nota": "Não há data exata. A ideia parece ser de Ptolomeu I, que reinou até 282 a.C., e a construção é atribuída a Ptolomeu II, de 282 a 246 a.C."
+     },
+     "resumo": "Os reis do Egito tentam juntar os livros do mundo.",
+     "texto": [
+      "Fala-se em 500 mil rolos, número que pode ser exagero. Estudiosos como Eratóstenes trabalharam ali.",
+      "A versão mais popular diz que César a queimou em 48 a.C. A explicação mais provável é menos dramática: faltou dinheiro e apoio, e ela decaiu aos poucos."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-biblioteca"
+     ]
+    },
+    {
+     "id": "colosso-de-rodes",
+     "titulo": "O Colosso de Rodes",
+     "curto": "Colosso de Rodes",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -280
+      },
+      "texto": "por volta de 280 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Um deus Sol de bronze com 33 metros.",
+     "texto": [
+      "Rodes resistiu a um cerco de um ano e ergueu a estátua de Hélio. O escultor foi Cares de Lindos.",
+      "Um terremoto a derrubou em 228 ou 226 a.C. A imagem do gigante com um pé de cada lado do porto é lenda medieval."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-colosso"
+     ]
+    },
+    {
+     "id": "aristarco-e-o-sol",
+     "titulo": "Aristarco põe o Sol no centro",
+     "curto": "Aristarco",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -270
+      },
+      "texto": "por volta de 270 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Muito antes de Copérnico, alguém propõe que a Terra gira em torno do Sol.",
+     "texto": [
+      "O livro em que Aristarco de Samos dizia isso se perdeu. Sabemos da ideia porque Arquimedes a citou.",
+      "Os gregos não a aceitaram, e a Terra continuou no centro por muito tempo."
+     ],
+     "livros": [],
+     "referencias": [
+      "mactutor-aristarco",
+      "whe-crono-helenismo"
+     ]
+    },
+    {
+     "id": "eratostenes-mede-a-terra",
+     "titulo": "Eratóstenes mede a Terra",
+     "curto": "Eratóstenes",
+     "peso": 2,
+     "data": {
+      "inicio": {
+       "ano": -240
+      },
+      "texto": "por volta de 240 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Com uma sombra e uma distância, ele calcula o tamanho do planeta.",
+     "texto": [
+      "No solstício de verão o Sol ficava a pino em Siena, no sul do Egito, mas em Alexandria fazia uma sombra de cerca de 7 graus. Isso é um cinquenta avos de um círculo.",
+      "Ele multiplicou por 50 a distância entre as cidades e chegou a 250 mil estádios. Pela conversão mais citada, o resultado fica perto do valor real."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-eratostenes",
+      "ebsco-eratostenes"
+     ]
+    },
+    {
+     "id": "pedra-de-roseta",
+     "titulo": "A Pedra de Roseta",
+     "curto": "Pedra de Roseta",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -196
+      },
+      "texto": "196 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um decreto em três escritas que abriu os hieróglifos.",
+     "texto": [
+      "Sacerdotes egípcios mandaram gravar um texto em honra do rei Ptolomeu V em hieróglifos, em demótico e em grego.",
+      "A pedra foi achada em 1799 por um oficial de Napoleão. Com ela, Champollion decifrou os hieróglifos nos anos 1820. Hoje está no Museu Britânico."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-roseta"
+     ]
+    },
+    {
+     "id": "revolta-dos-macabeus",
+     "titulo": "A revolta dos Macabeus",
+     "curto": "Macabeus",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -167
+      },
+      "fim": {
+       "ano": -160
+      },
+      "texto": "167 a 160 a.C.",
+      "tipo": "documentada",
+      "nota": "A reconsagração do Templo aparece como 165 ou 164 a.C., conforme a fonte."
+     },
+     "resumo": "Judeus se levantam contra o rei selêucida.",
+     "texto": [
+      "Antíoco IV proibiu práticas como a circuncisão e o sábado e pôs um ídolo no Templo de Jerusalém. A família de Matatias, com Judas à frente, iniciou a revolta.",
+      "O Templo foi purificado e reconsagrado, o que a festa judaica de Hanucá lembra até hoje. Da revolta saiu uma dinastia judaica própria, a dos asmoneus."
+     ],
+     "livros": [],
+     "referencias": [
+      "whe-macabeus",
+      "wp-macabeus"
+     ]
+    },
+    {
+     "id": "venus-de-milo",
+     "titulo": "A Vênus de Milo",
+     "curto": "Vênus de Milo",
+     "peso": 4,
+     "data": {
+      "inicio": {
+       "ano": -140
+      },
+      "texto": "entre 160 e 110 a.C.",
+      "tipo": "aproximada",
+      "nota": "Não há data gravada que resolva a questão. O consenso atual fala no século 2 a.C."
+     },
+     "resumo": "Uma deusa de mármore que chegou até nós sem os braços.",
+     "texto": [
+      "Ela foi feita em mármore, em tamanho maior que o natural. A autoria é discutida; costuma ser atribuída a Alexandros de Antioquia.",
+      "Um agricultor grego a encontrou na ilha de Milos em 1820. Está no Louvre, em Paris, desde 1821."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-venus-de-milo"
+     ]
+    },
+    {
+     "id": "mecanismo-de-anticitera",
+     "titulo": "O mecanismo de Anticítera",
+     "curto": "Anticítera",
+     "peso": 3,
+     "data": {
+      "inicio": {
+       "ano": -100
+      },
+      "texto": "entre os séculos 3 e 1 a.C.",
+      "tipo": "aproximada",
+      "nota": "As propostas vão de 205 a.C. a cerca de 60 a.C., época provável do naufrágio. Muitos preferem entre 150 e 100 a.C."
+     },
+     "resumo": "Uma caixa de engrenagens que previa eclipses.",
+     "texto": [
+      "O aparelho de bronze, com pelo menos 30 engrenagens, calculava posições de astros e eclipses. É o computador analógico mais antigo que se conhece.",
+      "Os fragmentos foram retirados em 1901 de um navio naufragado perto da ilha grega de Anticítera."
+     ],
+     "livros": [],
+     "referencias": [
+      "wp-anticitera",
+      "isaw-anticitera"
+     ]
+    },
+    {
+     "id": "egito-vira-provincia-romana",
+     "titulo": "O Egito vira província romana",
+     "curto": "Egito romano",
+     "peso": 1,
+     "data": {
+      "inicio": {
+       "ano": -30
+      },
+      "texto": "30 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Acaba o último grande reino nascido do império de Alexandre.",
+     "texto": [
+      "A família de Ptolomeu, general de Alexandre, governou o Egito até a conquista romana. Otaviano tomou o país e o entregou a um governador, o prefeito.",
+      "O trigo egípcio passou a alimentar Roma. A maioria dos estudiosos encerra aqui o período helenístico."
+     ],
+     "livros": [
+      "goldsworthy-antonio"
+     ],
+     "referencias": [
+      "whe-egito-romano",
+      "wp-helenistico"
+     ]
+    }
+   ]
+  }
+ ]
+}
