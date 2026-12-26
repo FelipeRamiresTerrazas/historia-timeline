@@ -1,0 +1,3411 @@
+{
+ "id": "roma-antiga",
+ "titulo": "Roma Antiga",
+ "natureza": "historia",
+ "data": {
+  "inicio": { "ano": -753 },
+  "fim": { "ano": 476 },
+  "texto": "753 a.C. a 476 d.C.",
+  "tipo": "tradicional",
+  "nota": "As duas pontas são convenções. 753 a.C. é a data tradicional da fundação, calculada pelos antigos. 476 marca o fim do Império só no Ocidente: no Oriente ele seguiu até 1453."
+ },
+ "resumo": "De um punhado de aldeias em colinas a um império em volta do Mediterrâneo, e de volta a pedaços.",
+ "texto": [
+  "Os historiadores costumam dividir essa história pela forma de governo: primeiro reis, depois uma república comandada por magistrados e pelo Senado, depois imperadores.",
+  "O ramo mais fundo desta primeira versão é o fim da República. Entre nele e siga até o dia em que mataram Júlio César."
+ ],
+ "livros": [
+  "beard-spqr",
+  "funari-grecia-roma",
+  "guarinello-antiga"
+ ],
+ "referencias": [
+  "whe-roma",
+  "whe-imperio"
+ ],
+ "filhos": [
+  {
+   "id": "monarquia",
+   "titulo": "Origens e Monarquia",
+   "curto": "Monarquia",
+   "data": {
+    "inicio": { "ano": -753 },
+    "fim": { "ano": -509 },
+    "texto": "753 a 509 a.C.",
+    "tipo": "tradicional",
+    "nota": "Quem escreveu sobre os reis viveu séculos depois deles. As datas são da tradição romana, não de registros da época."
+   },
+   "resumo": "O tempo dos sete reis, entre a lenda e a arqueologia.",
+   "texto": [
+    "A tradição fala em sete reis, de Rômulo a Tarquínio, o Soberbo. Sete reinados em quase 250 anos é pouco demais para ser plausível: ou a lista está incompleta, ou os reinados foram esticados.",
+    "O que a arqueologia mostra é um crescimento lento, com aldeias nas colinas que se juntam numa só comunidade por volta de 600 a.C."
+   ],
+   "livros": [
+    "cornell-beginnings",
+    "beard-spqr"
+   ],
+   "referencias": [
+    "lumen-reis",
+    "wp-servio",
+    "wp-fundacao"
+   ],
+   "filhos": [
+    {
+     "id": "fundacao-de-roma",
+     "titulo": "Fundação de Roma",
+     "curto": "Fundação",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": -753, "mes": 4, "dia": 21 },
+      "texto": "21 de abril de 753 a.C.",
+      "tipo": "tradicional",
+      "nota": "A data foi fixada por Varrão no século 1 a.C. Outros antigos discordavam: Timeu dizia 814 a.C., Fábio Pictor 748 ou 747, Cíncio Alimento 729 ou 728."
+     },
+     "resumo": "Rômulo e Remo, uma loba e uma data calculada séculos depois.",
+     "texto": [
+      "Na lenda, os gêmeos Rômulo e Remo brigam pelo lugar da nova cidade, Rômulo mata o irmão e dá o próprio nome a Roma.",
+      "A maioria dos historiadores de hoje não aceita que um fundador tenha criado a cidade num dia certo. Há sinais de ocupação na área desde cerca de 1600 a.C., e cabanas no Palatino dos séculos 9 ou 8 a.C. A ideia de que o mito guarda um fato real existe, mas é minoritária."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-romulo",
+      "wp-fundacao"
+     ]
+    },
+    {
+     "id": "romulo-desaparece",
+     "titulo": "Rômulo desaparece",
+     "curto": "Rômulo desaparece",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -717 },
+      "texto": "717 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "O fundador some e vira deus.",
+     "texto": [
+      "Plutarco conta que Rômulo desapareceu em 717 a.C., aos 53 anos. Uma versão diz que foi levado ao céu; outra, que os senadores o mataram."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-romulo",
+      "imperium-reis"
+     ]
+    },
+    {
+     "id": "numa-pompilio",
+     "titulo": "Numa Pompílio, o rei religioso",
+     "curto": "Numa Pompílio",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -716 },
+      "fim": { "ano": -673 },
+      "texto": "716 a 673 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "O segundo rei organiza a religião.",
+     "texto": [
+      "A tradição atribui a Numa os colégios de sacerdotes e as corporações de ofícios. É o oposto do sucessor, lembrado como guerreiro."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "imperium-reis",
+      "lumen-reis"
+     ]
+    },
+    {
+     "id": "tulo-hostilio",
+     "titulo": "Túlio Hostílio e Alba Longa",
+     "curto": "Alba Longa",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -673 },
+      "fim": { "ano": -642 },
+      "texto": "673 a 642 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Três irmãos contra três irmãos decidem uma guerra.",
+     "texto": [
+      "Na lenda, Roma e a vizinha Alba Longa resolvem a guerra num duelo entre os três Horácios e os três Curiácios. Um único romano sobrevive e vence.",
+      "Depois Túlio destrói Alba e leva a população para Roma. A absorção da cidade é o trecho que os historiadores acham mais próximo de um fato."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "wp-tulo",
+      "imperium-reis"
+     ]
+    },
+    {
+     "id": "anco-marcio",
+     "titulo": "Anco Márcio, a ponte e o porto",
+     "curto": "Anco Márcio",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -642 },
+      "fim": { "ano": -617 },
+      "texto": "642 a 617 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Roma chega ao outro lado do rio e ao mar.",
+     "texto": [
+      "A tradição dá a ele a primeira ponte sobre o Tibre e a fundação de Óstia, o porto de Roma, posta por volta de 620 a.C."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "imperium-reis",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "tarquinio-prisco",
+     "titulo": "Tarquínio Prisco, o primeiro rei etrusco",
+     "curto": "Tarquínio Prisco",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -616 },
+      "fim": { "ano": -579 },
+      "texto": "616 a 579 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Esgoto, circo e obras grandes.",
+     "texto": [
+      "São atribuídos a ele o começo do Circo Máximo e da Cloaca Máxima, o canal que drenava a parte baixa da cidade."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "imperium-reis",
+      "lumen-reis"
+     ]
+    },
+    {
+     "id": "aldeias-viram-cidade",
+     "titulo": "As aldeias viram uma cidade",
+     "curto": "Vira cidade",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -600 },
+      "texto": "por volta de 600 a.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "O vale entre as colinas se torna o Fórum.",
+     "texto": [
+      "A arqueologia mostra comunidades separadas nas colinas que, por volta de 600 a.C., já formam uma só cidade. É também a data dada ao primeiro Fórum."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "wp-fundacao",
+      "unrv-inicio"
+     ]
+    },
+    {
+     "id": "servio-tulio",
+     "titulo": "Sérvio Túlio, o sexto rei",
+     "curto": "Sérvio Túlio",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -578 },
+      "fim": { "ano": -535 },
+      "texto": "578 a 535 a.C.",
+      "tipo": "tradicional",
+      "nota": "Datas da tradição seguida por Lívio, que lhe dá 44 anos de reinado."
+     },
+     "resumo": "O rei das reformas, que talvez fosse um etrusco de outro nome.",
+     "texto": [
+      "A tradição atribui a ele grandes reformas da cidade, mas os historiadores não as aceitam ao pé da letra.",
+      "O imperador Cláudio, estudioso dos etruscos, dizia que Sérvio era na verdade um etrusco chamado Mastarna. Pinturas de um túmulo etrusco apoiam em parte essa versão."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "wp-servio",
+      "lumen-reis"
+     ]
+    },
+    {
+     "id": "tarquinio-soberbo",
+     "titulo": "Tarquínio, o Soberbo",
+     "curto": "O último rei",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -534 },
+      "fim": { "ano": -510 },
+      "texto": "534 a 510 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "O rei que fez os romanos odiarem a palavra rei.",
+     "texto": [
+      "Sétimo e último rei da tradição. A expulsão dele, pouco depois, abre a República. Morreu no exílio, em Cumas, em 495 a.C."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "imperium-reis",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "queda-da-monarquia",
+     "titulo": "Queda de Tarquínio, o Soberbo",
+     "curto": "Nasce a República",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": -509 },
+      "texto": "cerca de 509 a.C.",
+      "tipo": "tradicional",
+      "nota": "As datas mais antigas da lista de cônsules podem estar uns quatro anos adiantadas. Há quem proponha 500 a.C. e até datas perto de 450."
+     },
+     "resumo": "Um crime, uma revolta e o fim dos reis.",
+     "texto": [
+      "No relato antigo, o filho do rei violenta Lucrécia, ela se mata depois de contar o que houve, e Lúcio Júnio Bruto lidera a revolta que expulsa Tarquínio. No lugar do rei entram dois cônsules.",
+      "Muitos estudiosos veem o enredo como ficção em grande parte. Alguns aceitam a linha geral, uma revolta por volta de 500 a.C.; outros imaginam uma passagem mais gradual."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "wp-queda-monarquia",
+      "whe-roma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "republica",
+   "titulo": "República",
+   "curto": "República",
+   "data": {
+    "inicio": { "ano": -509 },
+    "fim": { "ano": -27 },
+    "texto": "509 a 27 a.C.",
+    "tipo": "tradicional",
+    "nota": "O começo é a data tradicional. O fim costuma ser posto em 27 a.C., quando Otaviano recebe o título de Augusto, mas há quem prefira 49 ou 44 a.C."
+   },
+   "resumo": "Quase cinco séculos sem rei, da luta entre patrícios e plebeus à guerra entre generais.",
+   "texto": [
+    "Sem rei, o poder passa a magistrados eleitos, ao Senado e às assembleias. Os plebeus arrancam direitos aos poucos, e Roma vence Cartago e domina o Mediterrâneo ocidental.",
+    "As conquistas também desequilibram a cidade por dentro. É essa parte, a crise final, que está mais detalhada aqui."
+   ],
+   "livros": [
+    "beard-spqr",
+    "funari-grecia-roma"
+   ],
+   "referencias": [
+    "whe-roma",
+    "wp-crise-republica"
+   ],
+   "filhos": [
+    {
+     "id": "templo-de-jupiter",
+     "titulo": "Templo de Júpiter no Capitólio",
+     "curto": "Templo de Júpiter",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -509 },
+      "texto": "cerca de 509 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "O grande templo do Estado romano.",
+     "texto": [
+      "Lívio põe a dedicação no primeiro ano da República. Tácito e Dionísio de Halicarnasso falam no terceiro."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "wp-queda-monarquia",
+      "unrv-inicio"
+     ]
+    },
+    {
+     "id": "porsena",
+     "titulo": "Lars Porsena cerca Roma",
+     "curto": "Porsena",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -508 },
+      "texto": "cerca de 508 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Um rei etrusco, uma ponte e uma mão no fogo.",
+     "texto": [
+      "Horácio Cocles segura sozinho a ponte até ela ser derrubada. Múcio Cévola falha em matar Porsena e queima a própria mão para mostrar coragem.",
+      "Outra tradição conta o contrário: Porsena venceu e impôs um tratado duro."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-porsena",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "lago-regilo",
+     "titulo": "Batalha do Lago Regilo",
+     "curto": "Lago Regilo",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -499 },
+      "texto": "499 ou 496 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Roma contra os vizinhos latinos.",
+     "texto": [
+      "Os romanos vencem a Liga Latina. As fontes dividem-se entre 499 e 496 a.C."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "unrv-5"
+     ]
+    },
+    {
+     "id": "conflito-das-ordens",
+     "titulo": "Patrícios contra plebeus",
+     "curto": "Patrícios e plebeus",
+     "data": {
+      "inicio": { "ano": -494 },
+      "fim": { "ano": -287 },
+      "texto": "cerca de 494 a 287 a.C.",
+      "tipo": "tradicional",
+      "nota": "Os primeiros episódios dependem quase só de Lívio, que escreveu séculos depois."
+     },
+     "resumo": "A plebe cruza os braços e sai da cidade até ser ouvida.",
+     "texto": [
+      "Os plebeus eram a maioria dos cidadãos, mas ficavam fora do poder. A arma deles foi a secessão: abandonar a cidade em bloco."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-secessao"
+     ],
+     "filhos": [
+      {
+       "id": "tribunos-da-plebe",
+       "titulo": "Primeira secessão e os tribunos",
+       "curto": "Tribunos da plebe",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -494 },
+        "texto": "cerca de 494 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "A plebe se retira e ganha representantes próprios.",
+       "texto": [
+        "O acordo que encerra a primeira secessão cria os tribunos da plebe, encarregados de proteger os plebeus. O cargo era inviolável: quem agredisse um tribuno podia ser morto."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "whe-secessao"
+       ]
+      },
+      {
+       "id": "doze-tabuas",
+       "titulo": "Lei das Doze Tábuas",
+       "curto": "Doze Tábuas",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -451 },
+        "fim": { "ano": -450 },
+        "texto": "451 a 450 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "As leis saem da memória e vão para o bronze.",
+       "texto": [
+        "Dez homens recebem poder para escrever as leis. O resultado trata de família, herança, propriedade, crimes e de como levar alguém ao juiz.",
+        "As tábuas originais se perderam. Conhecemos o conteúdo por citações de autores posteriores."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "whe-doze-tabuas"
+       ]
+      },
+      {
+       "id": "segunda-secessao",
+       "titulo": "Segunda secessão da plebe",
+       "curto": "Segunda secessão",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -449 },
+        "texto": "449 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "Cai o governo dos dez homens.",
+       "texto": [
+        "Os dez que escreveram as Doze Tábuas não queriam largar o poder. A plebe sai da cidade de novo, eles caem e os tribunos voltam."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "whe-secessao",
+        "unrv-5"
+       ]
+      },
+      {
+       "id": "lei-canuleia",
+       "titulo": "Lei Canuleia",
+       "curto": "Lei Canuleia",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -445 },
+        "texto": "445 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "Patrícios e plebeus já podem casar entre si.",
+       "texto": [
+        "A lei derruba a proibição de casamento entre os dois grupos."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "unrv-5"
+       ]
+      },
+      {
+       "id": "censores",
+       "titulo": "Surgem os censores",
+       "curto": "Censores",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -443 },
+        "texto": "443 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "Quem conta os cidadãos também os julga.",
+       "texto": [
+        "O novo cargo cuida do recenseamento. Com o tempo, passa a vigiar a conduta dos senadores."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "unrv-5"
+       ]
+      },
+      {
+       "id": "leis-licinias",
+       "titulo": "Um cônsul pode ser plebeu",
+       "curto": "Cônsul plebeu",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -367 },
+        "texto": "367 a.C.",
+        "tipo": "tradicional"
+       },
+       "resumo": "O cargo mais alto se abre à plebe.",
+       "texto": [
+        "As leis Licínias-Séxtias abrem o consulado aos plebeus e limitam a posse de terras públicas. No ano seguinte, Lúcio Séxtio é o primeiro cônsul plebeu."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "unrv-4"
+       ]
+      },
+      {
+       "id": "lei-hortensia",
+       "titulo": "Lei Hortênsia",
+       "curto": "Lei Hortênsia",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -287 },
+        "texto": "287 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O que a plebe decide passa a valer para todos.",
+       "texto": [
+        "Depois de mais uma secessão, o ditador Quinto Hortênsio faz aprovar a lei que dá às decisões da assembleia da plebe força sobre todos os cidadãos, patrícios incluídos."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "whe-secessao"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pacto-cassiano",
+     "titulo": "Pacto Cassiano",
+     "curto": "Pacto Cassiano",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -493 },
+      "texto": "493 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Roma e os latinos viram aliados.",
+     "texto": [
+      "O tratado encerra a guerra e une Roma à Liga Latina."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "unrv-5"
+     ]
+    },
+    {
+     "id": "cincinato",
+     "titulo": "Cincinato larga o arado",
+     "curto": "Cincinato",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -458 },
+      "texto": "458 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "Quinze dias de poder total, e de volta à roça.",
+     "texto": [
+      "Com um exército romano cercado pelos équos, chamam Cincinato para ser ditador. Ele vence, renuncia e volta à fazenda em quinze dias.",
+      "Já Cícero desconfiava da história. Ela sobreviveu como modelo de quem não se agarra ao poder."
+     ],
+     "livros": [
+      "beard-spqr",
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-cincinato",
+      "unrv-5"
+     ]
+    },
+    {
+     "id": "queda-de-veios",
+     "titulo": "Queda de Veios",
+     "curto": "Veios",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -406 },
+      "fim": { "ano": -396 },
+      "texto": "406 a 396 a.C.",
+      "tipo": "tradicional"
+     },
+     "resumo": "A primeira grande conquista de Roma.",
+     "texto": [
+      "Veios, etrusca e vizinha, cai depois de um cerco de cerca de dez anos comandado no fim por Camilo. O túnel secreto de Lívio é pouco crível, mas a arqueologia confirma a conquista."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "livius-camilo",
+      "unrv-4"
+     ]
+    },
+    {
+     "id": "saque-gaules",
+     "titulo": "Os gauleses tomam Roma",
+     "curto": "Gauleses em Roma",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": -390 },
+      "texto": "390 a.C.",
+      "tipo": "disputada",
+      "nota": "390 a.C. é a data da cronologia romana. Muitos historiadores preferem 387 a.C."
+     },
+     "resumo": "“Ai dos vencidos.”",
+     "texto": [
+      "Brenno derrota os romanos no rio Ália e ocupa a cidade. No relato tradicional, os gansos de Juno salvam o Capitólio de um ataque noturno, e a retirada é comprada com ouro.",
+      "Quando os romanos reclamam do peso falso, Brenno responde: “Ai dos vencidos”."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-saque-gaules",
+      "natgeo-saque",
+      "unrv-4"
+     ]
+    },
+    {
+     "id": "muralha-serviana",
+     "titulo": "A muralha de pedra",
+     "curto": "Muralha Serviana",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -378 },
+      "texto": "378 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Roma se cerca para nunca mais ser tomada.",
+     "texto": [
+      "Depois do saque gaulês começa a muralha permanente em volta das colinas. Ela leva o nome do rei Sérvio Túlio, que viveu muito antes."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "unrv-4",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "guerras-samnitas",
+     "titulo": "Guerras Samnitas",
+     "curto": "Guerras Samnitas",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -343 },
+      "fim": { "ano": -290 },
+      "texto": "343 a 290 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Três guerras pela posse da Itália central.",
+     "texto": [
+      "Os samnitas viviam nas montanhas do sul e do centro da Itália. Foram três guerras: 343 a 341, 326 a 304 e 298 a 290 a.C.",
+      "Não se sabe ao certo quanto se lutou na primeira."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-crono-republica",
+      "wp-samnitas",
+      "unrv-3"
+     ],
+     "filhos": [
+      {
+       "id": "forcas-caudinas",
+       "titulo": "Forcas Caudinas",
+       "curto": "Forcas Caudinas",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -321 },
+        "texto": "321 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Um exército inteiro preso num desfiladeiro.",
+       "texto": [
+        "Os samnitas encurralam os romanos e os obrigam a se render. É uma das humilhações mais lembradas da história de Roma."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "wp-samnitas",
+        "unrv-4"
+       ]
+      },
+      {
+       "id": "sentino",
+       "titulo": "Batalha de Sentino",
+       "curto": "Sentino",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -295 },
+        "texto": "295 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "A batalha que decide quem manda na Itália.",
+       "texto": [
+        "Roma vence uma coligação de samnitas, gauleses e úmbrios."
+       ],
+       "livros": [
+        "cornell-beginnings"
+       ],
+       "referencias": [
+        "unrv-3",
+        "wp-samnitas",
+        "whe-crono-roma"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "guerra-latina",
+     "titulo": "Guerra Latina",
+     "curto": "Guerra Latina",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -340 },
+      "fim": { "ano": -338 },
+      "texto": "340 a 338 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os antigos aliados perdem a independência.",
+     "texto": [
+      "Roma derrota os latinos e dissolve a Liga. Em vez de só mandar neles, dá a parte deles uma cidadania limitada, um truque que vai repetir pela Itália."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "unrv-4",
+      "whe-crono-republica"
+     ]
+    },
+    {
+     "id": "via-apia",
+     "titulo": "Via Ápia e o primeiro aqueduto",
+     "curto": "Via Ápia",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -312 },
+      "texto": "312 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A estrada e a água que levam o nome de Ápio Cláudio.",
+     "texto": [
+      "O censor Ápio Cláudio manda abrir a estrada para o sul e o primeiro aqueduto de Roma, a Aqua Appia, com cerca de 16 km, quase todos debaixo da terra."
+     ],
+     "livros": [
+      "cornell-beginnings",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "wp-apio",
+      "ebsco-aqueduto",
+      "unrv-4"
+     ]
+    },
+    {
+     "id": "pirro",
+     "titulo": "Pirro e a vitória cara demais",
+     "curto": "Pirro",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": -280 },
+      "fim": { "ano": -275 },
+      "texto": "280 a 275 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "“Mais uma vitória dessas e estamos perdidos.”",
+     "texto": [
+      "O rei do Épiro cruza o mar para defender Tarento. Vence os romanos em Heracleia, em 280, e em Ásculo, em 279, mas perde gente demais. Daí a expressão “vitória de Pirro”.",
+      "Derrotado em 275 a.C., ele vai embora da Itália."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "whe-pirro",
+      "unrv-3"
+     ]
+    },
+    {
+     "id": "tarento",
+     "titulo": "Tarento se rende",
+     "curto": "Tarento",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -272 },
+      "texto": "272 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O sul grego da Itália passa a Roma.",
+     "texto": [
+      "Com a rendição da maior cidade grega do sul, Roma controla quase toda a península."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "unrv-3",
+      "whe-crono-republica"
+     ]
+    },
+    {
+     "id": "moeda-romana",
+     "titulo": "Roma cunha sua moeda",
+     "curto": "Moeda romana",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -269 },
+      "texto": "269 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O Estado passa a emitir dinheiro oficial.",
+     "texto": [
+      "É a data dada ao começo da cunhagem oficial. O denário, a moeda de prata que ficou famosa, vem em 212 a.C."
+     ],
+     "livros": [
+      "cornell-beginnings"
+     ],
+     "referencias": [
+      "unrv-3"
+     ]
+    },
+    {
+     "id": "guerras-punicas",
+     "titulo": "Guerras Púnicas",
+     "curto": "Guerras Púnicas",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": -264 },
+      "fim": { "ano": -146 },
+      "texto": "264 a 146 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Três guerras contra Cartago, e Roma sai dona do Mediterrâneo ocidental.",
+     "texto": [
+      "Cartago, no norte da África, era a grande potência naval do ocidente. A disputa começou pela Sicília e terminou com a cidade destruída."
+     ],
+     "livros": [
+      "goldsworthy-cartago",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-cartago"
+     ],
+     "filhos": [
+      {
+       "id": "primeira-guerra-punica",
+       "titulo": "Primeira Guerra Púnica",
+       "curto": "1ª Guerra Púnica",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -264 },
+        "fim": { "ano": -241 },
+        "texto": "264 a 241 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Roma aprende a lutar no mar.",
+       "texto": [
+        "Sem tradição naval, os romanos constroem uma grande frota e usam o corvo, uma ponte de abordagem que transforma a batalha no mar em luta corpo a corpo.",
+        "A vitória decisiva vem nas ilhas Égadas, em março de 241 a.C. Cartago entrega a Sicília e paga uma indenização pesada."
+       ],
+       "livros": [
+        "goldsworthy-cartago"
+       ],
+       "referencias": [
+        "whe-cartago"
+       ],
+       "filhos": [
+        {
+         "id": "milas",
+         "titulo": "Batalha de Milas",
+         "curto": "Milas",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -260 },
+          "texto": "260 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "A primeira grande vitória naval de Roma.",
+         "texto": [
+          "A frota nova dos romanos vence os cartagineses no mar deles."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "unrv-3",
+          "whe-cartago"
+         ]
+        },
+        {
+         "id": "regulo",
+         "titulo": "Régulo perde na África",
+         "curto": "Régulo",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -255 },
+          "texto": "255 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "A invasão da África acaba em desastre.",
+         "texto": [
+          "O exército de Régulo é destruído perto do rio Bágradas. Parte da frota ainda naufraga na volta."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "unrv-3"
+         ]
+        },
+        {
+         "id": "ilhas-egadas",
+         "titulo": "Batalha das Ilhas Égadas",
+         "curto": "Ilhas Égadas",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -241, "mes": 3, "dia": 10 },
+          "texto": "10 de março de 241 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Uma batalha no mar encerra a guerra.",
+         "texto": [
+          "Vencida, Cartago entrega a Sicília, que se torna a primeira província romana."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "whe-cartago",
+          "whe-crono-roma",
+          "unrv-3"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "segunda-guerra-punica",
+       "titulo": "Segunda Guerra Púnica",
+       "curto": "2ª Guerra Púnica",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -218 },
+        "fim": { "ano": -201 },
+        "texto": "218 a 201 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Aníbal cruza os Alpes e quase derruba Roma.",
+       "texto": [
+        "Aníbal leva a guerra para dentro da Itália e vence batalha atrás de batalha, mas não consegue reforços para liquidar Roma. Derrotada, Cartago perde a frota de guerra e fica devendo 10 mil talentos em cinquenta anos."
+       ],
+       "livros": [
+        "goldsworthy-cartago"
+       ],
+       "referencias": [
+        "whe-segunda-punica",
+        "whe-anibal"
+       ],
+       "filhos": [
+        {
+         "id": "travessia-dos-alpes",
+         "titulo": "Aníbal atravessa os Alpes",
+         "curto": "Alpes",
+         "peso": 3,
+         "data": {
+          "inicio": { "ano": -218 },
+          "texto": "218 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Um exército com elefantes passa pelas montanhas.",
+         "texto": [
+          "Em vez de enfrentar Roma no mar, Aníbal sai da Hispânia por terra. Os elefantes ficaram famosos, mas poucos sobreviveram ao caminho."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "whe-anibal"
+         ]
+        },
+        {
+         "id": "lago-trasimeno",
+         "titulo": "Lago Trasimeno",
+         "curto": "Trasimeno",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -217, "mes": 6 },
+          "texto": "junho de 217 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Outra vitória de Aníbal, e Roma entra em pânico.",
+         "texto": [
+          "Mais uma grande vitória de Aníbal na Itália. Assustada, Roma nomeia Fábio Máximo ditador."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "whe-segunda-punica",
+          "unrv-3"
+         ]
+        },
+        {
+         "id": "batalha-de-canas",
+         "titulo": "Batalha de Canas",
+         "curto": "Canas",
+         "peso": 2,
+         "data": {
+          "inicio": { "ano": -216, "mes": 8, "dia": 2 },
+          "texto": "2 de agosto de 216 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Uma das piores derrotas da história romana.",
+         "texto": [
+          "Aníbal cerca e destrói o exército romano comandado por Emílio Paulo e Varrão. Uma estimativa fala em cerca de 44 mil romanos mortos; os números variam conforme a fonte."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "whe-canas"
+         ]
+        },
+        {
+         "id": "cerco-de-siracusa",
+         "titulo": "Siracusa e a morte de Arquimedes",
+         "curto": "Arquimedes",
+         "peso": 3,
+         "data": {
+          "inicio": { "ano": -213 },
+          "fim": { "ano": -212 },
+          "texto": "213 a 212 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "As máquinas de um matemático seguram um exército.",
+         "texto": [
+          "Arquimedes planeja as defesas da cidade, e suas máquinas detêm os romanos de Marcelo por muito tempo. A cidade cai em 212 a.C., e um soldado mata Arquimedes durante o saque."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "nyu-siracusa",
+          "whe-crono-roma"
+         ]
+        },
+        {
+         "id": "metauro",
+         "titulo": "Batalha do Metauro",
+         "curto": "Metauro",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -207 },
+          "texto": "207 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "O reforço que Aníbal esperava não chega.",
+         "texto": [
+          "Os romanos vencem junto ao rio Metauro, no norte da Itália, e a guerra vira a favor deles."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "unrv-3"
+         ]
+        },
+        {
+         "id": "batalha-de-zama",
+         "titulo": "Batalha de Zama",
+         "curto": "Zama",
+         "peso": 3,
+         "data": {
+          "inicio": { "ano": -202, "mes": 10 },
+          "texto": "outubro de 202 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Cipião vence Aníbal na África.",
+         "texto": [
+          "Cipião leva a guerra ao norte da África e obriga Aníbal a voltar. Na batalha, os romanos abrem corredores para os elefantes passarem, e a carga se perde. Cartago pede paz."
+         ],
+         "livros": [
+          "goldsworthy-cartago"
+         ],
+         "referencias": [
+          "whe-anibal",
+          "whe-segunda-punica"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "terceira-guerra-punica",
+       "titulo": "Terceira Guerra Púnica",
+       "curto": "Fim de Cartago",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -149 },
+        "fim": { "ano": -146 },
+        "texto": "149 a 146 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "A destruição de Cartago.",
+       "texto": [
+        "Depois de um cerco de cerca de três anos, Cipião Emiliano toma a cidade. Cartago é arrasada e os sobreviventes são escravizados.",
+        "A história de que os romanos jogaram sal na terra é uma invenção posterior."
+       ],
+       "livros": [
+        "goldsworthy-cartago"
+       ],
+       "referencias": [
+        "whe-terceira-punica"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "primeiros-gladiadores",
+     "titulo": "Os primeiros gladiadores",
+     "curto": "Gladiadores",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -264 },
+      "texto": "264 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A luta começou como homenagem a um morto.",
+     "texto": [
+      "Os filhos de Bruto Pera põem homens para lutar no mercado de gado, em honra do pai. O costume funerário viraria espetáculo de massa."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "archaeology-arena",
+      "unrv-3"
+     ]
+    },
+    {
+     "id": "primeira-literatura",
+     "titulo": "Nasce a literatura latina",
+     "curto": "Literatura latina",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -240 },
+      "texto": "240 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A primeira obra literária em latim apresentada em Roma.",
+     "texto": [
+      "O autor, Lívio Andronico, abre uma literatura que nasce olhando para a Grécia."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "unrv-3"
+     ]
+    },
+    {
+     "id": "via-flaminia",
+     "titulo": "Via Flamínia",
+     "curto": "Via Flamínia",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -220 },
+      "texto": "220 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A estrada para o norte.",
+     "texto": [
+      "Construída por Caio Flamínio, liga Roma ao norte da Itália, recém-disputado com os gauleses."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "unrv-3"
+     ]
+    },
+    {
+     "id": "cinoscefalas",
+     "titulo": "Cinoscéfalos",
+     "curto": "Cinoscéfalos",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -197 },
+      "texto": "197 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A legião vence a falange.",
+     "texto": [
+      "Flaminino derrota Filipe V da Macedônia na Tessália. A batalha mostra a vantagem da legião, mais flexível, sobre a falange."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "ebsco-macedonia",
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "magnesia",
+     "titulo": "Batalha de Magnésia",
+     "curto": "Magnésia",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -190 },
+      "texto": "fim de 190 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Roma vence o rei mais poderoso do Oriente.",
+     "texto": [
+      "Antíoco III, do Império Selêucida, é derrotado e perde quase tudo o que hoje é a Turquia no tratado de 188 a.C. Alguns relatos põem a batalha em janeiro de 189."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "collector-magnesia",
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "catao-censor",
+     "titulo": "Catão, o censor",
+     "curto": "Catão",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -184 },
+      "texto": "184 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O guardião dos velhos costumes.",
+     "texto": [
+      "Catão, o Velho, é eleito censor. No mesmo ano o Fórum ganha sua primeira basílica, a Pórcia."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "unrv-2",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "pidna",
+     "titulo": "Batalha de Pidna",
+     "curto": "Pidna",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -168, "mes": 6, "dia": 22 },
+      "texto": "22 de junho de 168 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Fim do reino da Macedônia.",
+     "texto": [
+      "Emílio Paulo derrota o rei Perseu. O reino de Alexandre é partido em quatro repúblicas."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "ebsco-macedonia",
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "destruicao-de-corinto",
+     "titulo": "Destruição de Corinto",
+     "curto": "Corinto",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": -146 },
+      "texto": "verão de 146 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "No mesmo ano de Cartago, a Grécia perde a autonomia.",
+     "texto": [
+      "Lúcio Múmio saqueia e queima Corinto. A cidade fica quase abandonada por um século, até César a refundar."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "ebsco-corinto",
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "aqua-marcia",
+     "titulo": "Aqua Marcia",
+     "curto": "Aqua Marcia",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -144 },
+      "texto": "144 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Mais água para uma cidade que não para de crescer.",
+     "texto": [
+      "O novo aqueduto chega quando Roma já é a capital do Mediterrâneo."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "revolta-na-sicilia",
+     "titulo": "Revolta de escravos na Sicília",
+     "curto": "Revolta na Sicília",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": -135 },
+      "fim": { "ano": -132 },
+      "texto": "135 a 132 a.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A primeira de duas grandes revoltas na ilha.",
+     "texto": [
+      "As conquistas encheram a Itália e a Sicília de escravos. Uma segunda revolta siciliana vem em 104 a.C., e a de Espártaco em 73."
+     ],
+     "livros": [
+      "strauss-spartacus"
+     ],
+     "referencias": [
+      "unrv-2"
+     ]
+    },
+    {
+     "id": "crise-da-republica",
+     "titulo": "Crise e fim da República",
+     "curto": "Crise final",
+     "data": {
+      "inicio": { "ano": -133 },
+      "fim": { "ano": -27 },
+      "texto": "133 a 27 a.C.",
+      "tipo": "disputada",
+      "nota": "Não há acordo sobre quando a crise começa. 133 a.C. é uma escolha comum, mas há quem prefira 91, 73 ou 60 a.C. Harriet Flower defende que nem houve uma crise única."
+     },
+     "resumo": "Cem anos de reformas, golpes e generais fortes demais.",
+     "texto": [
+      "As conquistas trouxeram riqueza, escravos e exércitos leais a seus comandantes. A violência entra na política com a morte de Tibério Graco e não sai mais.",
+      "Siga até César: é o ramo mais fundo desta versão."
+     ],
+     "livros": [
+      "syme-revolution",
+      "beard-spqr"
+     ],
+     "referencias": [
+      "wp-crise-republica",
+      "whe-roma"
+     ],
+     "filhos": [
+      {
+       "id": "irmaos-graco",
+       "titulo": "Os irmãos Graco",
+       "curto": "Gracos",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -133 },
+        "fim": { "ano": -121 },
+        "texto": "133 a 121 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Reforma agrária, e sangue nas ruas de Roma.",
+       "texto": [
+        "Em 133 a.C., o tribuno Tibério Graco propõe limitar a posse de terras públicas e distribuir o excedente. É morto a pancadas com cerca de 200 seguidores.",
+        "Dez anos depois, seu irmão Caio vai mais longe, com trigo a preço subsidiado e tribunais fora do controle dos senadores. Morre em 121 a.C., e a repressão mata milhares."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-gracos"
+       ]
+      },
+      {
+       "id": "numancia",
+       "titulo": "Queda de Numância",
+       "curto": "Numância",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -133 },
+        "texto": "133 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Acaba a longa guerra na Hispânia.",
+       "texto": [
+        "Roma toma a cidade dos celtiberos depois de anos de derrotas embaraçosas. No mesmo ano, o rei de Pérgamo deixa seu reino para Roma em testamento."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-crono-republica",
+        "unrv-2"
+       ]
+      },
+      {
+       "id": "guerra-de-jugurta",
+       "titulo": "Guerra de Jugurta",
+       "curto": "Jugurta",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -112 },
+        "fim": { "ano": -106 },
+        "texto": "112 a 106 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Uma guerra na África expõe a corrupção em Roma.",
+       "texto": [
+        "O rei da Numídia resiste por anos. É entregue por traição a Sula, então auxiliar de Mário."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "unrv-2",
+        "whe-mario"
+       ]
+      },
+      {
+       "id": "mario-consul",
+       "titulo": "Mário abre o exército aos pobres",
+       "curto": "Mário",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -107 },
+        "texto": "107 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O soldado passa a depender do general.",
+       "texto": [
+        "No primeiro de seus sete consulados, Mário alista cidadãos sem posses. Eles esperam do comandante o pagamento e a terra, e a lealdade muda de dono."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-mario",
+        "unrv-2"
+       ]
+      },
+      {
+       "id": "arausio",
+       "titulo": "Desastre de Aráusio",
+       "curto": "Aráusio",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -105 },
+        "texto": "105 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Cimbros e teutões destroem os exércitos romanos.",
+       "texto": [
+        "A derrota na Gália assusta Roma, que passa a reeleger Mário ano após ano."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "unrv-2",
+        "whe-crono-republica"
+       ]
+      },
+      {
+       "id": "cimbros-e-teutoes",
+       "titulo": "Mário vence cimbros e teutões",
+       "curto": "Cimbros e teutões",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -102 },
+        "fim": { "ano": -101 },
+        "texto": "102 a 101 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O perigo do norte acaba em duas batalhas.",
+       "texto": [
+        "Mário derrota os teutões em Águas Sêxtias, em 102, e os cimbros são esmagados em Vercelas, em 101."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-mario",
+        "whe-crono-republica"
+       ]
+      },
+      {
+       "id": "nasce-cesar",
+       "titulo": "Nasce Júlio César",
+       "curto": "Nasce César",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -100, "mes": 7, "dia": 12 },
+        "texto": "12 de julho de 100 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Um menino de família nobre e pouco dinheiro.",
+       "texto": [
+        "Ele vai crescer no meio da guerra entre Mário, marido de sua tia, e Sula."
+       ],
+       "livros": [
+        "goldsworthy-cesar"
+       ],
+       "referencias": [
+        "whe-crono-roma",
+        "unrv-2"
+       ]
+      },
+      {
+       "id": "guerra-social",
+       "titulo": "Guerra Social",
+       "curto": "Guerra Social",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -91 },
+        "fim": { "ano": -87 },
+        "texto": "91 a 87 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Os aliados italianos lutam para virar romanos.",
+       "texto": [
+        "Eles davam soldados e impostos, mas não tinham cidadania. Roma vence nas armas e cede na política: quase toda a Itália se torna romana, e o número de cidadãos triplica."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-guerra-social"
+       ]
+      },
+      {
+       "id": "ditadura-de-sula",
+       "titulo": "Sula marcha sobre Roma",
+       "curto": "Sula",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -88 },
+        "fim": { "ano": -79 },
+        "texto": "88 a 79 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Um general usa o exército contra a própria cidade.",
+       "texto": [
+        "Em 88 a.C., Sula entra em Roma com suas legiões. Depois da guerra civil contra os aliados de Mário, vira ditador sem prazo e publica listas de inimigos que podiam ser mortos em troca de recompensa.",
+        "Ele reforça o Senado, enfraquece os tribunos e se retira da política em 79 a.C. O exemplo ficou."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-sula"
+       ]
+      },
+      {
+       "id": "revolta-de-espartaco",
+       "titulo": "Revolta de Espártaco",
+       "curto": "Espártaco",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -73 },
+        "fim": { "ano": -71 },
+        "texto": "73 a 71 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Gladiadores e escravos desafiam as legiões.",
+       "texto": [
+        "O grupo que segue Espártaco cresce até passar de 70 mil pessoas, segundo uma estimativa, e derrota tropas romanas mais de uma vez.",
+        "Crasso esmaga a revolta em 71 a.C. Mais de 6 mil prisioneiros são crucificados ao longo da Via Ápia, entre Cápua e Roma."
+       ],
+       "livros": [
+        "strauss-spartacus"
+       ],
+       "referencias": [
+        "whe-espartaco"
+       ]
+      },
+      {
+       "id": "pompeu-e-os-piratas",
+       "titulo": "Pompeu contra os piratas",
+       "curto": "Pompeu e os piratas",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -67 },
+        "texto": "67 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Três meses para limpar o Mediterrâneo.",
+       "texto": [
+        "Uma lei dá a Pompeu poder sobre o mar inteiro por três anos. Ele resolve em cerca de três meses, e depois vai conquistar o Oriente."
+       ],
+       "livros": [
+        "syme-revolution"
+       ],
+       "referencias": [
+        "whe-pompeu",
+        "whe-crono-republica"
+       ]
+      },
+      {
+       "id": "conspiracao-de-catilina",
+       "titulo": "Conspiração de Catilina",
+       "curto": "Catilina",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -63, "mes": 10 },
+        "fim": { "ano": -63, "mes": 12 },
+        "texto": "outubro a dezembro de 63 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "“Até quando, Catilina?”",
+       "texto": [
+        "Cícero, cônsul, denuncia no Senado um plano para tomar o poder. Cinco conspiradores são executados sem julgamento em 5 de dezembro, decisão que o perseguiria depois."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-catilina"
+       ]
+      },
+      {
+       "id": "primeiro-triunvirato",
+       "titulo": "Primeiro Triunvirato",
+       "curto": "Triunvirato",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -60 },
+        "fim": { "ano": -53 },
+        "texto": "60 a 53 a.C.",
+        "tipo": "documentada",
+        "nota": "O nome é dos historiadores modernos. Era um acordo político, não um cargo."
+       },
+       "resumo": "César, Pompeu e Crasso dividem o jogo.",
+       "texto": [
+        "Os três juntam dinheiro, prestígio e soldados para conseguir o que o Senado negava a cada um. Renovam o pacto em Luca, em 56 a.C.",
+        "A morte de Júlia, filha de César e mulher de Pompeu, em 54, e a de Crasso em Carras, em 53, desfazem o equilíbrio."
+       ],
+       "livros": [
+        "goldsworthy-cesar"
+       ],
+       "referencias": [
+        "whe-triunvirato",
+        "whe-roma"
+       ]
+      },
+      {
+       "id": "guerra-das-galias",
+       "titulo": "Guerra das Gálias",
+       "curto": "Gálias",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -58 },
+        "fim": { "ano": -51 },
+        "texto": "58 a 51 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "César conquista a Gália e ganha um exército só seu.",
+       "texto": [
+        "Em cerca de oito anos, César domina a Gália e faz duas expedições à Britânia, em 55 e 54 a.C. Em 52, cerca e derrota Vercingetórix em Alésia.",
+        "Sai de lá rico, famoso e com legiões leais a ele. Quase tudo o que sabemos vem do próprio César."
+       ],
+       "livros": [
+        "cesar-galias",
+        "goldsworthy-cesar"
+       ],
+       "referencias": [
+        "whe-cesar"
+       ],
+       "filhos": [
+        {
+         "id": "alesia",
+         "titulo": "Cerco de Alésia",
+         "curto": "Alésia",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -52 },
+          "texto": "52 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Vercingetórix se rende.",
+         "texto": [
+          "Meses depois de vencer César em Gergóvia, o chefe gaulês é cercado em Alésia e se entrega."
+         ],
+         "livros": [
+          "cesar-galias",
+          "goldsworthy-cesar"
+         ],
+         "referencias": [
+          "whe-cesar",
+          "whe-crono-republica"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "carras",
+       "titulo": "Derrota em Carras",
+       "curto": "Carras",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -53 },
+        "texto": "53 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Crasso morre lutando contra os partos.",
+       "texto": [
+        "O homem mais rico de Roma queria glória militar. A morte dele deixa César e Pompeu frente a frente."
+       ],
+       "livros": [
+        "goldsworthy-cesar"
+       ],
+       "referencias": [
+        "whe-triunvirato",
+        "whe-crono-republica"
+       ]
+      },
+      {
+       "id": "travessia-do-rubicao",
+       "titulo": "A travessia do Rubicão",
+       "curto": "Rubicão",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -49, "mes": 1, "dia": 10 },
+        "texto": "noite de 10 para 11 de janeiro de 49 a.C.",
+        "tipo": "aproximada",
+        "nota": "O dia é um cálculo moderno. César menciona a tomada de Arímino, mas não o rio."
+       },
+       "resumo": "“A sorte está lançada”: começa a guerra civil.",
+       "texto": [
+        "O Rubicão era o limite da província de César. Passar dali com soldados significava guerra contra o governo de Roma.",
+        "Suetônio, Plutarco e Apiano contam que ele hesitou e então falou em lançar os dados. Pompeu é derrotado em Farsália em 48 a.C. e assassinado ao fugir para o Egito."
+       ],
+       "livros": [
+        "goldsworthy-cesar",
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        {
+         "id": "suetonio-julio",
+         "onde": "capítulos 31 a 33"
+        },
+        "antigone-rubicao",
+        "osu-rubicao",
+        "whe-cesar"
+       ]
+      },
+      {
+       "id": "farsalia",
+       "titulo": "Batalha de Farsália",
+       "curto": "Farsália",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -48 },
+        "texto": "48 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "César derrota Pompeu.",
+       "texto": [
+        "Pompeu foge para o Egito e é assassinado ao chegar. César vai atrás e acaba no meio da disputa entre Cleópatra e o irmão."
+       ],
+       "livros": [
+        "goldsworthy-cesar",
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "whe-cesar",
+        "whe-roma"
+       ]
+      },
+      {
+       "id": "calendario-juliano",
+       "titulo": "Calendário juliano",
+       "curto": "Calendário juliano",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -45, "mes": 1, "dia": 1 },
+        "texto": "1º de janeiro de 45 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O ano passa a ter 365 dias.",
+       "texto": [
+        "A reforma de César acerta o calendário com o Sol. É a base do que usamos até hoje."
+       ],
+       "livros": [
+        "goldsworthy-cesar"
+       ],
+       "referencias": [
+        "whe-cesar",
+        "whe-crono-roma"
+       ]
+      },
+      {
+       "id": "assassinato-de-cesar",
+       "titulo": "O assassinato de Júlio César",
+       "curto": "Morte de César",
+       "peso": 1,
+       "data": {
+        "inicio": { "ano": -44, "mes": 2 },
+        "fim": { "ano": -42, "mes": 10 },
+        "texto": "44 a 42 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Mataram César para salvar a República e acabaram com ela.",
+       "texto": [
+        "Um grupo de senadores mata César em 15 de março de 44 a.C. Eles esperavam que a República voltasse sozinha. O que veio foi outra guerra civil, e depois um imperador.",
+        "Os cinco passos abaixo seguem o caso do motivo até o destino dos assassinos."
+       ],
+       "livros": [
+        "strauss-morte-cesar",
+        "goldsworthy-cesar",
+        "suetonio-cesares",
+        "plutarco-cesar"
+       ],
+       "referencias": [
+        "whe-assassinato",
+        "wp-assassinato",
+        "grout-idos"
+       ],
+       "filhos": [
+        {
+         "id": "ditador-perpetuo",
+         "titulo": "Ditador perpétuo e a coroa recusada",
+         "curto": "A coroa recusada",
+         "peso": 5,
+         "data": {
+          "inicio": { "ano": -44, "mes": 2, "dia": 15 },
+          "texto": "fevereiro de 44 a.C.",
+          "tipo": "documentada",
+          "nota": "A festa das Lupercais foi em 15 de fevereiro. O dia exato em que César virou ditador perpétuo não é certo."
+         },
+         "resumo": "Um cargo sem prazo e uma coroa oferecida em público.",
+         "texto": [
+          "O ditador romano era um cargo de emergência, com prazo. César aceita a ditadura para a vida toda, e para muitos senadores isso já é ser rei.",
+          "Na festa das Lupercais, Marco Antônio lhe oferece um diadema duas vezes. César recusa, e a multidão aplaude a recusa. Plutarco conta que dois tribunos tiraram diademas das estátuas de César e perderam o cargo."
+         ],
+         "livros": [
+          "strauss-morte-cesar",
+          "plutarco-cesar"
+         ],
+         "referencias": [
+          "plutarco-61",
+          {
+           "id": "suetonio-julio",
+           "onde": "capítulos 76 e 79"
+          },
+          "whe-assassinato"
+         ]
+        },
+        {
+         "id": "a-conspiracao",
+         "titulo": "A conspiração",
+         "curto": "A conspiração",
+         "peso": 5,
+         "data": {
+          "inicio": { "ano": -44, "mes": 2, "dia": 25 },
+          "fim": { "ano": -44, "mes": 3, "dia": 14 },
+          "texto": "fevereiro e março de 44 a.C.",
+          "tipo": "aproximada",
+          "nota": "As fontes não dão o dia em que o plano começou. Na régua, o período é só uma indicação."
+         },
+         "resumo": "Cerca de sessenta homens guardam um segredo.",
+         "texto": [
+          "Cássio é o estrategista; Marco Bruto dá ao plano o peso moral do nome, herdado do Bruto que expulsou o último rei. Décimo Bruto era próximo de César e por isso era decisivo.",
+          "Suetônio fala em mais de sessenta envolvidos. Outras fontes vão de sessenta a oitenta. Poucos deles golpearam de fato: um autor recente calcula menos de vinte."
+         ],
+         "livros": [
+          "strauss-morte-cesar",
+          "suetonio-cesares"
+         ],
+         "referencias": [
+          {
+           "id": "suetonio-morte",
+           "onde": "capítulo 80"
+          },
+          "whe-cassio",
+          "wp-assassinato"
+         ]
+        },
+        {
+         "id": "idos-de-marco",
+         "titulo": "Os Idos de Março",
+         "curto": "Idos de Março",
+         "peso": 4,
+         "data": {
+          "inicio": { "ano": -44, "mes": 3, "dia": 15 },
+          "texto": "15 de março de 44 a.C.",
+          "tipo": "documentada"
+         },
+         "resumo": "Vinte e três facadas ao pé da estátua de Pompeu.",
+         "texto": [
+          "O Senado se reunia num salão anexo ao Teatro de Pompeu. César quase não foi: o adivinho Espurina o tinha avisado, e a mulher, Calpúrnia, sonhara com a morte dele. Décimo Bruto o convenceu a sair de casa.",
+          "Tílio Cimbro puxa a toga de César, que é o sinal. Casca dá o primeiro golpe. César leva 23 facadas; o médico Antístio achou que só uma, a segunda, no peito, era mortal.",
+          "“Até tu, Bruto?” é de Shakespeare. Suetônio diz que César morreu calado e registra, como boato, uma frase em grego: “Tu também, filho?”."
+         ],
+         "livros": [
+          "strauss-morte-cesar",
+          "suetonio-cesares",
+          "plutarco-cesar"
+         ],
+         "referencias": [
+          {
+           "id": "suetonio-morte",
+           "onde": "capítulos 81 e 82"
+          },
+          "plutarco-66",
+          "wp-assassinato",
+          "grout-idos"
+         ]
+        },
+        {
+         "id": "testamento-e-funeral",
+         "titulo": "O testamento e o funeral",
+         "curto": "Funeral",
+         "peso": 5,
+         "data": {
+          "inicio": { "ano": -44, "mes": 3, "dia": 20 },
+          "texto": "por volta de 20 de março de 44 a.C.",
+          "tipo": "aproximada"
+         },
+         "resumo": "O povo descobre que era herdeiro e a cidade explode.",
+         "texto": [
+          "O testamento é lido na casa de Antônio. César adota o sobrinho-neto Otávio, deixa para ele três quartos dos bens e dá ao povo seus jardins e 300 sestércios por pessoa. Alguns assassinos apareciam como tutores de um possível filho.",
+          "A multidão queima o corpo no Fórum e ataca as casas de Bruto e Cássio. O poeta Hélvio Cina é morto por engano, confundido com outro Cina, crítico de César."
+         ],
+         "livros": [
+          "strauss-morte-cesar",
+          "suetonio-cesares"
+         ],
+         "referencias": [
+          {
+           "id": "suetonio-81-89",
+           "onde": "capítulos 83 a 85"
+          },
+          "whe-assassinato"
+         ]
+        },
+        {
+         "id": "batalha-de-filipos",
+         "titulo": "Filipos e o fim dos assassinos",
+         "curto": "Filipos",
+         "peso": 3,
+         "data": {
+          "inicio": { "ano": -42, "mes": 10, "dia": 3 },
+          "fim": { "ano": -42, "mes": 10, "dia": 24 },
+          "texto": "outubro de 42 a.C.",
+          "tipo": "aproximada",
+          "nota": "A primeira batalha é datada de 3 de outubro. Para a segunda as fontes divergem: Apiano fala em poucos dias depois, e historiadores modernos em cerca de três semanas."
+         },
+         "resumo": "Duas batalhas, dois suicídios e nenhuma República de volta.",
+         "texto": [
+          "Em 43 a.C., Antônio, Otaviano e Lépido formam o Segundo Triunvirato, desta vez com força de lei, e condenam centenas de inimigos à morte, Cícero entre eles.",
+          "Em Filipos, na Macedônia, Cássio se mata achando que Bruto também tinha perdido. Bruto perde a segunda batalha e faz o mesmo. Segundo Suetônio, quase nenhum dos assassinos viveu mais de três anos depois de César, e nenhum teve morte natural."
+         ],
+         "livros": [
+          "strauss-morte-cesar",
+          "syme-revolution"
+         ],
+         "referencias": [
+          "whe-cassio",
+          "whe-filipos",
+          "apiano-filipos",
+          "whe-segundo-triunvirato",
+          {
+           "id": "suetonio-81-89",
+           "onde": "capítulo 89"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "morte-de-cicero",
+       "titulo": "Morte de Cícero",
+       "curto": "Morte de Cícero",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": -43, "mes": 12, "dia": 7 },
+        "texto": "7 de dezembro de 43 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "A cabeça do orador acaba exposta no Fórum.",
+       "texto": [
+        "Cícero atacou Marco Antônio em discursos ferozes. Quando Antônio, Otaviano e Lépido fazem sua lista de inimigos, ele é um dos primeiros nomes. É pego tentando fugir."
+       ],
+       "livros": [
+        "syme-revolution",
+        "strauss-morte-cesar"
+       ],
+       "referencias": [
+        "whe-cicero",
+        "whe-segundo-triunvirato"
+       ]
+      },
+      {
+       "id": "batalha-de-acio",
+       "titulo": "Batalha de Ácio",
+       "curto": "Ácio",
+       "peso": 2,
+       "data": {
+        "inicio": { "ano": -31, "mes": 9, "dia": 2 },
+        "texto": "2 de setembro de 31 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Otaviano vence Antônio e Cleópatra no mar.",
+       "texto": [
+        "A frota comandada por Agripa derrota a de Antônio e Cleópatra na costa da Grécia. Os dois se matam no ano seguinte, no Egito.",
+        "Otaviano fica sem rival."
+       ],
+       "livros": [
+        "strauss-acio",
+        "goldsworthy-antonio"
+       ],
+       "referencias": [
+        "whe-acio"
+       ]
+      },
+      {
+       "id": "morte-de-cleopatra",
+       "titulo": "Morte de Antônio e Cleópatra",
+       "curto": "Cleópatra",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": -30, "mes": 8 },
+        "texto": "agosto de 30 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O Egito passa a ser de Roma.",
+       "texto": [
+        "Antônio se fere ao ouvir a falsa notícia de que ela morreu. Cleópatra se mata dias depois para não ser levada a Roma."
+       ],
+       "livros": [
+        "goldsworthy-antonio"
+       ],
+       "referencias": [
+        "whe-acio"
+       ]
+      },
+      {
+       "id": "otaviano-vira-augusto",
+       "titulo": "Otaviano vira Augusto",
+       "curto": "Augusto",
+       "peso": 1,
+       "data": {
+        "inicio": { "ano": -27, "mes": 1, "dia": 16 },
+        "texto": "16 de janeiro de 27 a.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "A República é declarada restaurada, e acaba ali.",
+       "texto": [
+        "O Senado dá a Otaviano o título de Augusto. Ele se apresenta como “primeiro cidadão” e diz ter devolvido a República, mas concentra o comando dos exércitos e das províncias.",
+        "Morre em 19 de agosto de 14 d.C., aos 75 anos."
+       ],
+       "livros": [
+        "goldsworthy-augusto",
+        "syme-revolution"
+       ],
+       "referencias": [
+        "livius-augusto",
+        "whe-augusto"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alto-imperio",
+   "titulo": "Alto Império",
+   "curto": "Alto Império",
+   "data": {
+    "inicio": { "ano": -27 },
+    "fim": { "ano": 284 },
+    "texto": "27 a.C. a 284 d.C.",
+    "tipo": "documentada"
+   },
+   "resumo": "Dos Césares à maior extensão do Império, e a crise que quase o parte.",
+   "texto": [
+    "O regime criado por Augusto dura cerca de três séculos. As dinastias júlio-claudiana, flaviana e antonina governam um mundo que ia da Britânia ao Oriente Próximo.",
+    "Depois de 235, imperadores feitos e desfeitos pelos exércitos se sucedem por cinquenta anos."
+   ],
+   "livros": [
+    "beard-spqr",
+    "suetonio-cesares",
+    "beard-cesares"
+   ],
+   "referencias": [
+    "whe-imperio"
+   ],
+   "filhos": [
+    {
+     "id": "teutoburgo",
+     "titulo": "Desastre de Teutoburgo",
+     "curto": "Teutoburgo",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 9, "mes": 9 },
+      "texto": "setembro de 9 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Três legiões somem numa floresta.",
+     "texto": [
+      "Germanos comandados por Armínio destroem o exército de Varo. Roma desiste de dominar as terras a leste do Reno, e o rio vira fronteira."
+     ],
+     "livros": [
+      "goldsworthy-augusto"
+     ],
+     "referencias": [
+      "whe-teutoburgo"
+     ]
+    },
+    {
+     "id": "morte-de-augusto",
+     "titulo": "Morte de Augusto",
+     "curto": "Morte de Augusto",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 14, "mes": 8, "dia": 19 },
+      "texto": "19 de agosto de 14 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O poder passa de pai para filho adotivo.",
+     "texto": [
+      "Tibério assume, e fica claro que não era só um homem: era um novo regime."
+     ],
+     "livros": [
+      "goldsworthy-augusto",
+      "suetonio-cesares"
+     ],
+     "referencias": [
+      "livius-augusto",
+      "whe-imperio"
+     ]
+    },
+    {
+     "id": "crucificacao-de-jesus",
+     "titulo": "Crucificação de Jesus",
+     "curto": "Jesus de Nazaré",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 30 },
+      "texto": "por volta de 30 d.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "Uma execução na Judeia que mudaria o Império.",
+     "texto": [
+      "Jesus é condenado à morte por Pôncio Pilatos, que governou a Judeia de 26 a 36 d.C. O ano exato não é conhecido.",
+      "Três séculos depois, um imperador apoiaria seus seguidores."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "ebsco-jesus"
+     ]
+    },
+    {
+     "id": "morte-de-caligula",
+     "titulo": "Calígula é assassinado",
+     "curto": "Calígula",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 41, "mes": 1, "dia": 24 },
+      "texto": "24 de janeiro de 41 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A guarda mata um imperador e escolhe outro.",
+     "texto": [
+      "Oficiais da guarda pretoriana apunhalam Calígula. Os soldados acham o tio dele, Cláudio, escondido atrás de uma cortina e o proclamam imperador."
+     ],
+     "livros": [
+      "suetonio-cesares",
+      "beard-cesares"
+     ],
+     "referencias": [
+      "ebsco-caligula"
+     ]
+    },
+    {
+     "id": "invasao-da-britania",
+     "titulo": "Conquista da Britânia",
+     "curto": "Britânia",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 43 },
+      "texto": "43 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Cláudio invade a ilha que César só visitou.",
+     "texto": [
+      "Começa a província da Britânia, que os romanos deixariam por volta de 410."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-britania"
+     ]
+    },
+    {
+     "id": "revolta-de-boudica",
+     "titulo": "Revolta de Boudica",
+     "curto": "Boudica",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 60 },
+      "fim": { "ano": 61 },
+      "texto": "60 a 61 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma rainha contra Roma.",
+     "texto": [
+      "Boudica lidera uma grande revolta na Britânia, que os romanos conseguem esmagar."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-britania",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "incendio-de-roma",
+     "titulo": "Grande incêndio de Roma",
+     "curto": "Incêndio de Roma",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 64, "mes": 7, "dia": 18 },
+      "texto": "julho de 64 d.C.",
+      "tipo": "documentada",
+      "nota": "O fogo começou na noite de 18 de julho; algumas referências dão 19."
+     },
+     "resumo": "Seis dias de fogo no reinado de Nero.",
+     "texto": [
+      "O fogo começa em lojas perto do Circo Máximo e destrói bairros inteiros.",
+      "Correu o boato de que Nero cantava enquanto a cidade ardia. Não há prova de que ele tenha mandado incendiar Roma, e o famoso violino é um acréscimo posterior."
+     ],
+     "livros": [
+      "suetonio-cesares"
+     ],
+     "referencias": [
+      "whe-nero"
+     ]
+    },
+    {
+     "id": "quatro-imperadores",
+     "titulo": "Ano dos quatro imperadores",
+     "curto": "Quatro imperadores",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 69 },
+      "texto": "69 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Galba, Otão, Vitélio e Vespasiano.",
+     "texto": [
+      "Sem herdeiro para Nero, os exércitos fazem os próprios candidatos. Vespasiano, o último, funda a dinastia que ergueria o Coliseu."
+     ],
+     "livros": [
+      "suetonio-cesares"
+     ],
+     "referencias": [
+      "ebsco-quatro"
+     ]
+    },
+    {
+     "id": "destruicao-do-templo",
+     "titulo": "Destruição do Templo de Jerusalém",
+     "curto": "Jerusalém",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 70 },
+      "texto": "70 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Tito toma a cidade e o Templo queima.",
+     "texto": [
+      "É o ponto mais duro da primeira guerra entre judeus e romanos, de 66 a 73. Tito comanda o cerco e depois será imperador."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-jerusalem",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "massada",
+     "titulo": "Cerco de Massada",
+     "curto": "Massada",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 74 },
+      "texto": "74 d.C.",
+      "tipo": "aproximada",
+      "nota": "73 e 74 aparecem nas fontes. Moedas achadas no local favorecem 74."
+     },
+     "resumo": "A última fortaleza dos rebeldes.",
+     "texto": [
+      "Os romanos constroem uma rampa até o topo do rochedo e, segundo Josefo, encontram quase todos mortos por suicídio coletivo."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "livius-massada"
+     ]
+    },
+    {
+     "id": "erupcao-do-vesuvio",
+     "titulo": "Erupção do Vesúvio",
+     "curto": "Vesúvio",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 79, "mes": 10, "dia": 24 },
+      "texto": "79 d.C., com o mês em debate",
+      "tipo": "disputada",
+      "nota": "A data tradicional é 24 de agosto, vinda de um manuscrito de Plínio, o Jovem. Uma inscrição a carvão, frutas de outono e uma moeda apontam para outubro, talvez dia 24."
+     },
+     "resumo": "Pompeia some sob as cinzas e fica guardada.",
+     "texto": [
+      "A erupção soterra Pompeia e outras cidades da baía de Nápoles. O que matou a cidade também a preservou: ruas, pinturas, pães e grafites ficaram no lugar."
+     ],
+     "livros": [
+      "beard-pompeia"
+     ],
+     "referencias": [
+      "whe-pompeia",
+      "getty-vesuvio"
+     ]
+    },
+    {
+     "id": "coliseu",
+     "titulo": "Inauguração do Coliseu",
+     "curto": "Coliseu",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 80 },
+      "texto": "80 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Cem dias de jogos num anfiteatro para cerca de 50 mil pessoas.",
+     "texto": [
+      "Vespasiano começa a obra por volta de 72 d.C. e o filho dele, Tito, a inaugura com cem dias de espetáculos. O edifício tem cerca de 45 metros de altura e 189 por 156 na base."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-coliseu"
+     ]
+    },
+    {
+     "id": "monte-graupio",
+     "titulo": "Batalha do Monte Gráupio",
+     "curto": "Monte Gráupio",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 83 },
+      "texto": "83 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os romanos lutam no norte da Escócia.",
+     "texto": [
+      "O governador Agrícola vence os caledônios, no norte da ilha. Os romanos não ficam por lá."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "morte-de-domiciano",
+     "titulo": "Domiciano é assassinado",
+     "curto": "Domiciano",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 96, "mes": 9, "dia": 18 },
+      "texto": "18 de setembro de 96 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Acaba a dinastia flaviana.",
+     "texto": [
+      "Com Nerva, o sucessor, começa a série que ficou conhecida como a dos cinco bons imperadores."
+     ],
+     "livros": [
+      "suetonio-cesares"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "whe-imperio"
+     ]
+    },
+    {
+     "id": "trajano",
+     "titulo": "Trajano e a maior extensão",
+     "curto": "Trajano",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": 98 },
+      "fim": { "ano": 117 },
+      "texto": "98 a 117 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O Império chega ao seu tamanho máximo.",
+     "texto": [
+      "Trajano conquista a Dácia, na atual Romênia, em duas guerras entre 101 e 106, e avança contra os partos até a Mesopotâmia.",
+      "Morre em agosto de 117. Adriano, o sucessor, abre mão de conquistas do antecessor e prefere fronteiras fáceis de defender."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-trajano",
+      "whe-extensao"
+     ],
+     "filhos": [
+      {
+       "id": "guerras-dacias",
+       "titulo": "Guerras Dácias",
+       "curto": "Dácia",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": 101 },
+        "fim": { "ano": 106 },
+        "texto": "101 a 106 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Duas guerras pela terra que hoje é a Romênia.",
+       "texto": [
+        "Trajano conquista a Dácia. A história da campanha sobe em espiral pela coluna erguida em Roma."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-trajano"
+       ]
+      },
+      {
+       "id": "coluna-de-trajano",
+       "titulo": "Coluna de Trajano",
+       "curto": "Coluna de Trajano",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 113 },
+        "texto": "113 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Uma guerra contada em pedra.",
+       "texto": [
+        "O monumento, ainda de pé em Roma, celebra a vitória na Dácia."
+       ],
+       "livros": [
+        "beard-spqr"
+       ],
+       "referencias": [
+        "whe-crono-roma"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "muralha-de-adriano",
+     "titulo": "Muralha de Adriano",
+     "curto": "Muralha de Adriano",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 122 },
+      "texto": "cerca de 122 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O Império para de crescer e desenha sua borda.",
+     "texto": [
+      "Adriano manda erguer a muralha no norte da Britânia. É o sinal mais visível de uma política de fronteiras, e não de conquista."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-adriano",
+      "whe-britania"
+     ]
+    },
+    {
+     "id": "panteao",
+     "titulo": "O Panteão de Adriano",
+     "curto": "Panteão",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 125 },
+      "texto": "cerca de 125 d.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "A cúpula que ainda está de pé.",
+     "texto": [
+      "Fogo e raio destruíram os dois templos anteriores no mesmo lugar. O de Adriano é o que se visita até hoje."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "whe-adriano"
+     ]
+    },
+    {
+     "id": "bar-kokhba",
+     "titulo": "Revolta de Bar Kokhba",
+     "curto": "Bar Kokhba",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 132 },
+      "fim": { "ano": 136 },
+      "texto": "132 a 136 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A última grande revolta judaica.",
+     "texto": [
+      "A Judeia se levanta contra Adriano e é derrotada depois de anos de guerra. Alguns autores encerram a revolta em 135."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-adriano"
+     ]
+    },
+    {
+     "id": "antonino-pio",
+     "titulo": "Antonino Pio",
+     "curto": "Antonino Pio",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 138, "mes": 7, "dia": 10 },
+      "fim": { "ano": 161, "mes": 3, "dia": 9 },
+      "texto": "138 a 161 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Mais de vinte anos de calma.",
+     "texto": [
+      "O reinado mais tranquilo do século empurra a fronteira da Britânia para o norte, com outra muralha, por volta de 142."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "whe-britania"
+     ]
+    },
+    {
+     "id": "marco-aurelio",
+     "titulo": "Marco Aurélio",
+     "curto": "Marco Aurélio",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 161 },
+      "fim": { "ano": 180 },
+      "texto": "161 a 180 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O imperador filósofo, em guerra e com uma peste.",
+     "texto": [
+      "Marco Aurélio passa boa parte do reinado em campanha no Danúbio, enquanto uma epidemia mata milhões. É nesse período que escreve as Meditações, em grego e para si mesmo.",
+      "Sua morte, em 17 de março de 180, é o fim mais citado da Pax Romana, embora nem todos vejam ali uma ruptura."
+     ],
+     "livros": [
+      "marco-aurelio-meditacoes"
+     ],
+     "referencias": [
+      "wp-marco-aurelio",
+      "whe-imperio"
+     ]
+    },
+    {
+     "id": "peste-antonina",
+     "titulo": "Peste Antonina",
+     "curto": "Peste Antonina",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 165 },
+      "fim": { "ano": 180 },
+      "texto": "165 a 180 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Provavelmente varíola, trazida pelos soldados.",
+     "texto": [
+      "A doença se espalha no reinado de Marco Aurélio e mata milhões. As estimativas variam muito."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-peste",
+      "wp-marco-aurelio"
+     ]
+    },
+    {
+     "id": "morte-de-comodo",
+     "titulo": "Cômodo é assassinado",
+     "curto": "Cômodo",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 192, "mes": 12, "dia": 31 },
+      "texto": "31 de dezembro de 192 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O filho de Marco Aurélio acaba morto.",
+     "texto": [
+      "Segue-se um ano com cinco pretendentes ao trono e uma guerra civil que só termina em 197."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-severo",
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "setimio-severo",
+     "titulo": "Sétimo Severo",
+     "curto": "Sétimo Severo",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 193 },
+      "fim": { "ano": 211 },
+      "texto": "193 a 211 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um imperador nascido na África.",
+     "texto": [
+      "Vencedor da guerra civil, ele se apoia no exército. Morre em York, em campanha na Britânia, e os filhos Caracala e Geta herdam o trono. Caracala manda matar o irmão no mesmo ano."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "whe-severo"
+     ]
+    },
+    {
+     "id": "edito-de-caracala",
+     "titulo": "Édito de Caracala",
+     "curto": "Édito de Caracala",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 212 },
+      "texto": "212 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Quase todo homem livre do Império vira cidadão romano.",
+     "texto": [
+      "Um decreto estende a cidadania aos habitantes livres de todas as províncias, com uma exceção que os estudiosos ainda discutem.",
+      "O historiador Dião Cássio dizia que era para cobrar mais impostos. O motivo continua em debate."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "wp-caracala"
+     ]
+    },
+    {
+     "id": "termas-de-caracala",
+     "titulo": "Termas de Caracala",
+     "curto": "Termas de Caracala",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 216 },
+      "texto": "216 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Banho para cerca de 1.600 pessoas ao mesmo tempo.",
+     "texto": [
+      "Abertas em 216, as termas recebiam até 8 mil visitantes por dia no auge."
+     ],
+     "livros": [
+      "beard-spqr"
+     ],
+     "referencias": [
+      "ebsco-termas"
+     ]
+    },
+    {
+     "id": "crise-do-seculo-iii",
+     "titulo": "Crise do século III",
+     "curto": "Crise do século III",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": 235 },
+      "fim": { "ano": 284 },
+      "texto": "235 a 284 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Mais de vinte imperadores em cinquenta anos.",
+     "texto": [
+      "O assassinato de Alexandre Severo abre meio século de golpes militares, invasões, peste e inflação. Partes do Império chegam a se separar: um império na Gália, outro em Palmira, com Zenóbia.",
+      "Aureliano, que reinou de 270 a 275, reúne os pedaços."
+     ],
+     "livros": [
+      "beard-spqr",
+      "gibbon-declinio"
+     ],
+     "referencias": [
+      "whe-crise-iii"
+     ],
+     "filhos": [
+      {
+       "id": "ano-dos-seis",
+       "titulo": "Ano dos seis imperadores",
+       "curto": "Seis imperadores",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 238 },
+        "texto": "238 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Um só ano, seis nomes no trono.",
+       "texto": [
+        "O ano resume a crise: quem tinha soldados tentava ser imperador."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "whe-crono-roma",
+        "whe-crise-iii"
+       ]
+      },
+      {
+       "id": "milenio-de-roma",
+       "titulo": "Roma faz mil anos",
+       "curto": "Mil anos de Roma",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": 248, "mes": 4 },
+        "texto": "abril de 248 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Uma festa enorme no meio da crise.",
+       "texto": [
+        "Filipe, o Árabe, celebra o milênio com jogos, caçadas e cerca de 2 mil gladiadores. No ano seguinte é morto pelo próprio general, Décio."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "aramco-milenio"
+       ]
+      },
+      {
+       "id": "edito-de-decio",
+       "titulo": "Édito de Décio",
+       "curto": "Édito de Décio",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 249 },
+        "fim": { "ano": 251 },
+        "texto": "249 a 251 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Todos devem sacrificar aos deuses, com recibo.",
+       "texto": [
+        "Décio exige um sacrifício de cada habitante e um certificado que o prove. Muitos cristãos se recusam. Ele morre em batalha contra os godos em 251."
+       ],
+       "livros": [
+        "veyne-cristao"
+       ],
+       "referencias": [
+        "luc-decio"
+       ]
+      },
+      {
+       "id": "captura-de-valeriano",
+       "titulo": "Valeriano é capturado",
+       "curto": "Valeriano capturado",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": 260 },
+        "texto": "260 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O primeiro imperador preso em batalha.",
+       "texto": [
+        "Os persas de Sapor I vencem em Edessa e levam o imperador, que nunca volta. As histórias sobre humilhação e morte vêm de autores hostis e são duvidosas."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "wp-valeriano"
+       ]
+      },
+      {
+       "id": "imperio-das-galias",
+       "titulo": "Império das Gálias",
+       "curto": "Império das Gálias",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 260 },
+        "fim": { "ano": 274 },
+        "texto": "260 a 274 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O Ocidente se governa sozinho.",
+       "texto": [
+        "Póstumo funda um império separado na Gália. Ele dura até Aureliano vencer Tétrico em 274."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "whe-crise-iii",
+        "whe-aureliano"
+       ]
+      },
+      {
+       "id": "zenobia",
+       "titulo": "Zenóbia de Palmira",
+       "curto": "Zenóbia",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": 270 },
+        "fim": { "ano": 273 },
+        "texto": "270 a 273 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Uma rainha toma o Oriente romano.",
+       "texto": [
+        "De Palmira, na Síria, Zenóbia cria um império próprio. Aureliano a derrota em Imas e Emesa, em 272, e a leva para Roma."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "whe-aureliano",
+        "whe-crise-iii"
+       ]
+      },
+      {
+       "id": "muralhas-aurelianas",
+       "titulo": "Muralhas Aurelianas",
+       "curto": "Muralhas Aurelianas",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 271 },
+        "texto": "a partir de 271 d.C.",
+        "tipo": "aproximada"
+       },
+       "resumo": "Roma volta a precisar de muros.",
+       "texto": [
+        "Depois das invasões de 271, Aureliano manda cercar a cidade. Era o sinal de que a fronteira já não bastava."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "whe-aureliano"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperio-tardio",
+   "titulo": "Império tardio",
+   "curto": "Império tardio",
+   "data": {
+    "inicio": { "ano": 284 },
+    "fim": { "ano": 476 },
+    "texto": "284 a 476 d.C.",
+    "tipo": "disputada",
+    "nota": "476 é mais símbolo do que ruptura: o último imperador do Ocidente era um menino sem poder real, e no Oriente o Império continuou até 1453."
+   },
+   "resumo": "O Império se reorganiza, se torna cristão e perde o Ocidente.",
+   "texto": [
+    "Diocleciano divide o governo para salvar o conjunto. Constantino apoia os cristãos e funda uma nova capital no Oriente.",
+    "Os historiadores ainda discutem se o que veio depois foi queda ou transformação. Os livros abaixo defendem lados diferentes."
+   ],
+   "livros": [
+    "ward-perkins-queda",
+    "gibbon-declinio",
+    "veyne-cristao"
+   ],
+   "referencias": [
+    "whe-continuidade",
+    "whe-imperio"
+   ],
+   "filhos": [
+    {
+     "id": "diocleciano",
+     "titulo": "Diocleciano e a tetrarquia",
+     "curto": "Diocleciano",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 284 },
+      "fim": { "ano": 305 },
+      "texto": "284 a 305 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Quatro governantes para um império grande demais.",
+     "texto": [
+      "Aclamado em novembro de 284, Diocleciano divide o comando com Maximiano e, em 293, com mais dois césares.",
+      "Em 303 ele inicia a Grande Perseguição aos cristãos. Em 305 faz algo raro: renuncia."
+     ],
+     "livros": [
+      "gibbon-declinio"
+     ],
+     "referencias": [
+      "whe-diocleciano",
+      "whe-imperio"
+     ],
+     "filhos": [
+      {
+       "id": "tetrarquia",
+       "titulo": "Começa a tetrarquia",
+       "curto": "Tetrarquia",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 293 },
+        "texto": "293 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Dois augustos e dois césares.",
+       "texto": [
+        "Quatro homens dividem o comando do Império, cada um perto de uma fronteira."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "whe-diocleciano"
+       ]
+      },
+      {
+       "id": "edito-dos-precos",
+       "titulo": "Édito dos Preços",
+       "curto": "Édito dos Preços",
+       "peso": 4,
+       "data": {
+        "inicio": { "ano": 301 },
+        "texto": "301 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "Preço máximo para mais de mil produtos.",
+       "texto": [
+        "Contra a inflação, Diocleciano tabela preços e salários, com pena de morte para quem cobrar mais. Em poucos anos quase ninguém obedecia."
+       ],
+       "livros": [
+        "gibbon-declinio"
+       ],
+       "referencias": [
+        "wp-precos"
+       ]
+      },
+      {
+       "id": "grande-perseguicao",
+       "titulo": "A Grande Perseguição",
+       "curto": "Perseguição",
+       "peso": 3,
+       "data": {
+        "inicio": { "ano": 303 },
+        "fim": { "ano": 305 },
+        "texto": "303 a 305 d.C.",
+        "tipo": "documentada"
+       },
+       "resumo": "O Estado tenta apagar o cristianismo.",
+       "texto": [
+        "Igrejas e livros são destruídos por ordem de Diocleciano. Dez anos depois, a fé perseguida seria permitida."
+       ],
+       "livros": [
+        "veyne-cristao"
+       ],
+       "referencias": [
+        "whe-diocleciano"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ponte-milvia",
+     "titulo": "Batalha da Ponte Mílvia",
+     "curto": "Ponte Mílvia",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 312, "mes": 10, "dia": 28 },
+      "texto": "28 de outubro de 312 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Constantino vence sob um sinal cristão.",
+     "texto": [
+      "Maxêncio se afoga no Tibre quando a ponte de barcos cede. A visão da cruz no céu é contada depois: o relato mais antigo da batalha não fala dela."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "ht-milvia"
+     ]
+    },
+    {
+     "id": "edito-de-milao",
+     "titulo": "Édito de Milão",
+     "curto": "Édito de Milão",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 313, "mes": 2 },
+      "texto": "fevereiro de 313 d.C.",
+      "tipo": "disputada",
+      "nota": "O acordo é de 313, mas o nome engana: o texto que temos é uma carta de Licínio aos governadores, não um édito."
+     },
+     "resumo": "Os cristãos ganham liberdade de culto e os bens de volta.",
+     "texto": [
+      "Constantino e Licínio combinam dar liberdade religiosa a todos, cristãos incluídos, e devolver o que tinha sido confiscado.",
+      "Isso não fez do cristianismo a religião oficial."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "wp-milao"
+     ]
+    },
+    {
+     "id": "concilio-de-niceia",
+     "titulo": "Concílio de Niceia",
+     "curto": "Niceia",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 325, "mes": 5 },
+      "fim": { "ano": 325, "mes": 7 },
+      "texto": "maio a julho de 325 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Um imperador convoca os bispos.",
+     "texto": [
+      "Constantino reúne entre 200 e 300 bispos para acabar com a briga sobre a natureza de Cristo. Ário é condenado, e nasce o Credo Niceno."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "wp-niceia"
+     ]
+    },
+    {
+     "id": "constantinopla",
+     "titulo": "Constantinopla, a nova Roma",
+     "curto": "Constantinopla",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": 330, "mes": 5, "dia": 11 },
+      "texto": "11 de maio de 330 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O centro do Império muda para o Oriente.",
+     "texto": [
+      "Constantino inaugura sua capital no lugar da antiga cidade grega de Bizâncio, que controlava a passagem entre o Mediterrâneo e o mar Negro.",
+      "Foi essa metade que sobreviveu, por mais mil anos."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "oup-constantinopla",
+      "whe-continuidade"
+     ]
+    },
+    {
+     "id": "morte-de-constantino",
+     "titulo": "Morte de Constantino",
+     "curto": "Morte de Constantino",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 337 },
+      "texto": "337 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O Império fica para os filhos.",
+     "texto": [
+      "Constantino reinou por três décadas e deixou uma nova capital e uma nova religião no centro do poder."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "whe-crono-roma",
+      "whe-imperio"
+     ]
+    },
+    {
+     "id": "juliano",
+     "titulo": "Juliano, o último imperador pagão",
+     "curto": "Juliano",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 361 },
+      "fim": { "ano": 363 },
+      "texto": "361 a 363 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Uma tentativa de voltar atrás.",
+     "texto": [
+      "Juliano proíbe os cristãos de ensinar os clássicos e organiza um clero pagão. Morre em campanha contra os persas, e a tentativa acaba com ele."
+     ],
+     "livros": [
+      "veyne-cristao",
+      "gibbon-declinio"
+     ],
+     "referencias": [
+      "ebsco-juliano"
+     ]
+    },
+    {
+     "id": "adrianopolis",
+     "titulo": "Batalha de Adrianópolis",
+     "curto": "Adrianópolis",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 378, "mes": 8, "dia": 9 },
+      "texto": "9 de agosto de 378 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Os godos matam um imperador.",
+     "texto": [
+      "Cerca de dois terços do exército do Oriente morrem, e com ele o imperador Valente. Os godos não sairiam mais do Império."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "historynet-adrianopolis"
+     ]
+    },
+    {
+     "id": "teodosio",
+     "titulo": "Teodósio e a divisão",
+     "curto": "Teodósio",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 379 },
+      "fim": { "ano": 395 },
+      "texto": "379 a 395 d.C.",
+      "tipo": "documentada",
+      "nota": "O peso do Édito de Tessalônica, de 380, é debatido: estudos recentes dizem que ele mirava sobretudo Constantinopla."
+     },
+     "resumo": "O último a governar as duas metades.",
+     "texto": [
+      "Em 380, o Édito de Tessalônica define qual cristianismo podia se chamar católico. Muitos livros o tratam como o ato que oficializou a religião.",
+      "Teodósio morre em 17 de janeiro de 395 e os filhos ficam com cortes separadas: Arcádio no Oriente, Honório no Ocidente."
+     ],
+     "livros": [
+      "veyne-cristao"
+     ],
+     "referencias": [
+      "wp-teodosio"
+     ]
+    },
+    {
+     "id": "ravena",
+     "titulo": "A corte muda para Ravena",
+     "curto": "Ravena",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 402 },
+      "texto": "402 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Roma já não é nem a capital do Ocidente.",
+     "texto": [
+      "A nova capital era mais fácil de defender."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-crono-roma"
+     ]
+    },
+    {
+     "id": "travessia-do-reno",
+     "titulo": "A travessia do Reno",
+     "curto": "Travessia do Reno",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 406, "mes": 12, "dia": 31 },
+      "texto": "31 de dezembro de 406 d.C.",
+      "tipo": "disputada",
+      "nota": "A data vem de uma crônica. Há quem defenda 31 de dezembro de 405."
+     },
+     "resumo": "Vândalos, alanos e suevos entram de vez.",
+     "texto": [
+      "A fronteira mais guardada do Ocidente se rompe, e a ordem romana desmorona no norte da Gália."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "wp-reno"
+     ]
+    },
+    {
+     "id": "fim-da-britania",
+     "titulo": "Roma deixa a Britânia",
+     "curto": "Sai da Britânia",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 410 },
+      "texto": "cerca de 410 d.C.",
+      "tipo": "aproximada"
+     },
+     "resumo": "A ilha fica por conta própria.",
+     "texto": [
+      "Acabam quase quatro séculos de domínio romano na Britânia."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-britania"
+     ]
+    },
+    {
+     "id": "saque-de-roma",
+     "titulo": "Saque de Roma por Alarico",
+     "curto": "Saque de 410",
+     "peso": 2,
+     "data": {
+      "inicio": { "ano": 410, "mes": 8, "dia": 24 },
+      "texto": "24 de agosto de 410 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "A primeira vez em oito séculos que um inimigo toma a cidade.",
+     "texto": [
+      "Os visigodos de Alarico entram pela Porta Salária e saqueiam Roma por três dias. O estrago físico foi limitado, mas o choque correu o mundo romano.",
+      "Santo Agostinho escreveu A Cidade de Deus em parte para responder a quem culpava os cristãos."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-saque-410",
+      "ebsco-410"
+     ]
+    },
+    {
+     "id": "vandalos-em-cartago",
+     "titulo": "Os vândalos tomam Cartago",
+     "curto": "Vândalos na África",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 439 },
+      "texto": "439 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "O Ocidente perde sua província mais rica.",
+     "texto": [
+      "Genserico faz de Cartago sua capital e passa a dominar o mar. Em 442, Roma tem de reconhecer o reino."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "ebsco-vandalos",
+      "whe-vandalos"
+     ]
+    },
+    {
+     "id": "campos-catalaunicos",
+     "titulo": "Átila nos Campos Cataláunicos",
+     "curto": "Átila",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 451, "mes": 6, "dia": 20 },
+      "texto": "20 de junho de 451 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Romanos e visigodos seguram os hunos.",
+     "texto": [
+      "Aécio e o rei visigodo Teodorico, que morre na luta, detêm Átila na Gália. Alguns historiadores falam em empate."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-catalaunicos"
+     ]
+    },
+    {
+     "id": "saque-dos-vandalos",
+     "titulo": "Os vândalos saqueiam Roma",
+     "curto": "Saque de 455",
+     "peso": 3,
+     "data": {
+      "inicio": { "ano": 455 },
+      "texto": "455 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Genserico leva os tesouros e a família imperial.",
+     "texto": [
+      "Ele entra sem resistência, saqueia sem destruir a cidade e volta para Cartago com a viúva e as filhas do imperador."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-vandalos",
+      "ebsco-vandalos"
+     ]
+    },
+    {
+     "id": "frota-perdida",
+     "titulo": "A última grande frota",
+     "curto": "Frota perdida",
+     "peso": 4,
+     "data": {
+      "inicio": { "ano": 468 },
+      "texto": "468 d.C.",
+      "tipo": "documentada"
+     },
+     "resumo": "Oriente e Ocidente tentam juntos e perdem.",
+     "texto": [
+      "A expedição contra os vândalos acaba com cerca de 600 navios destruídos. Era a última chance real de recuperar a África."
+     ],
+     "livros": [
+      "ward-perkins-queda"
+     ],
+     "referencias": [
+      "whe-vandalos"
+     ]
+    },
+    {
+     "id": "fim-do-ocidente",
+     "titulo": "Fim do Império no Ocidente",
+     "curto": "Fim do Ocidente",
+     "peso": 1,
+     "data": {
+      "inicio": { "ano": 476, "mes": 9, "dia": 4 },
+      "texto": "4 de setembro de 476 d.C.",
+      "tipo": "disputada",
+      "nota": "A data é a tradicional. Júlio Nepos, deposto em 475, ainda viveu na Dalmácia até 480."
+     },
+     "resumo": "Odoacro depõe um imperador adolescente.",
+     "texto": [
+      "Rômulo Augústulo tinha sido posto no trono pelo pai, o general Orestes. Odoacro mata Orestes, depõe o rapaz e governa a Itália como rei.",
+      "O Senado escreve ao imperador do Oriente que já não era preciso um imperador no Ocidente."
+     ],
+     "livros": [
+      "ward-perkins-queda",
+      "gibbon-declinio"
+     ],
+     "referencias": [
+      "whe-odoacro",
+      "whe-continuidade"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+:root{color-scheme:light dark;
+  --campo:light-dark(#9a2619,#5c150d);--campo2:light-dark(#a93123,#6a1a11);--terra:light-dark(#711a10,#3f0d08);
+  --pedra:light-dark(#f1d8cc,#d3b0a2);--sombra:light-dark(#c98f7d,#8e5c4e);
+  --agua:#45cdbb;--noite:#2a0a06;
+  --bg:light-dark(#ffffff,#190d0b);--ink:light-dark(#24110d,#f6e9e4);--leve:light-dark(#6d4f47,#c7a99f);
+  --linha:light-dark(#e6d3cc,#43261f);--link:light-dark(#08665b,#74dccd);--faixa:light-dark(#e2f6f3,#0f2f2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;overflow:hidden;overscroll-behavior:none;background:var(--campo);color:var(--ink);font:16px/1.6 Mulish,system-ui,sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--agua);outline-offset:2px}
+[hidden]{display:none!important}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* A linha do tempo ocupa tudo */
+#palco{position:fixed;inset:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff;cursor:grab}
+#palco.arrasta{cursor:grabbing}
+#tela{position:absolute;inset:0;width:100%;height:100%}
+#nomes button{position:absolute;left:0;top:0;height:30px;padding:0 10px;font-size:14px;line-height:30px;font-weight:700;white-space:nowrap;background:#fff;color:var(--noite);border-radius:0 4px 4px 0;visibility:hidden;touch-action:none}
+#nomes .p1{background:var(--agua);font-size:15px}
+#nomes .p4,#nomes .p5{background:var(--pedra);font-weight:600;color:var(--noite)}
+#nomes button:hover,#nomes button.aberto{background:var(--noite);color:#fff}
+#topo{position:absolute;inset:0 0 auto;padding:10px 16px 0;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px 12px;pointer-events:none}
+#topo>*{pointer-events:auto}
+#onde{text-align:left;line-height:1.2;justify-self:start;max-width:100%}
+#onde b{display:block;font:400 clamp(26px,4vw,38px)/1.1 Marcellus,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#onde span{font-size:15px}
+#lupa{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+#lupa:hover,#lupa[aria-expanded=true]{background:var(--terra)}
+#mapa{grid-column:1/-1;position:relative;height:22px;touch-action:none;cursor:pointer}
+#mapa::before{content:"";position:absolute;inset:8px 0;background:var(--terra)}
+#mapa u{position:absolute;top:8px;height:6px;background:var(--sombra);opacity:.8}
+#janela{position:absolute;top:4px;height:14px;min-width:6px;background:var(--agua);border-radius:2px;z-index:1}
+#procura{position:absolute;top:64px;left:16px;right:16px;max-width:420px;margin-left:auto;z-index:3}
+#procura input{width:100%;height:48px;font:inherit;padding:0 14px;color:var(--ink);background:var(--bg);border:0;border-radius:8px;box-shadow:0 8px 28px #0006}
+#achados{max-height:min(46vh,360px);overflow:auto;margin-top:6px;background:var(--bg);color:var(--ink);border-radius:8px;box-shadow:0 8px 28px #0006;touch-action:pan-y}
+#achados button{display:block;width:100%;text-align:left;padding:10px 14px;line-height:1.3}
+#achados button:hover,#achados button:focus{background:var(--faixa)}
+#achados small{display:block;font-size:14px;color:var(--leve)}
+#achados p{margin:0;padding:12px 14px;color:var(--leve)}
+#dica{margin:0;height:44px;max-width:236px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:15px;line-height:1.25}
+#botoes{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:10px;pointer-events:none}
+#botoes button{pointer-events:auto;height:44px;min-width:52px;padding:0 16px;font-weight:700;border-radius:6px;background:var(--campo);color:#fff}
+#menos,#mais{font-size:24px;line-height:1}
+#botoes button:hover{background:var(--noite)}
+#botoes button:disabled{opacity:.4;cursor:default}
+
+/* O texto só aparece quando um evento é tocado */
+#ficha{position:fixed;z-index:10;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain;box-shadow:0 0 50px #0008;
+  left:0;right:0;bottom:0;max-height:76%;border-radius:14px 14px 0 0;padding:0 18px 28px;animation:sobe .28s cubic-bezier(.2,.7,.2,1)}
+@keyframes sobe{from{transform:translateY(60px);opacity:0}}
+#ficha header{position:sticky;top:0;background:var(--bg);padding:16px 0 10px;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:10px;align-items:start;border-bottom:1px solid var(--linha);touch-action:none;z-index:1}
+#ficha h2{font:400 28px/1.1 Marcellus,Georgia,serif;margin:0;text-wrap:balance}
+#ficha h2:focus{outline:none}
+#ficha time{display:block;margin-top:4px;color:var(--leve);font-size:15px;line-height:1.35}
+#fechar{width:44px;height:44px;border-radius:50%;font-size:26px;line-height:1;background:var(--faixa);color:var(--link)}
+.resumo{font-size:19px;line-height:1.35;font-weight:600;margin:16px 0 10px}
+#ficha p{margin:0 0 12px}
+#ficha .resumo{margin:16px 0 10px}
+#ficha .nota{background:var(--faixa);padding:10px 14px;border-radius:6px;font-size:15px;line-height:1.5}
+.nota b{display:block}
+.perto{display:block;width:100%;min-height:46px;margin:4px 0 14px;background:var(--campo);color:#fff;font-weight:700;border-radius:6px}
+#ficha h3{font:400 22px/1.2 Marcellus,Georgia,serif;margin:22px 0 10px}
+.livro{display:grid;grid-template-columns:12px minmax(0,1fr);gap:14px;margin-bottom:18px}
+.livro::before{content:"";background:var(--campo);border-radius:2px;box-shadow:inset 0 14px 0 -10px var(--agua),inset 0 -14px 0 -10px var(--agua)}
+.livro h4{margin:0;font-size:17px;line-height:1.25}
+#ficha .livro p{margin:4px 0 0;font-size:15px;line-height:1.5}
+#ficha .livro .miudo{font-size:14px;color:var(--leve)}
+.livro strong{color:var(--link)}
+.fontes{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.45}
+.fontes li{padding:7px 0;overflow-wrap:anywhere}
+.fontes small{font-size:14px;color:var(--leve)}
+@media(min-width:760px){#ficha{left:auto;right:0;top:0;bottom:0;width:min(440px,46vw);max-height:none;border-radius:0;padding:0 26px 32px;animation-name:entra}
+  @keyframes entra{from{transform:translateX(60px);opacity:0}}#topo{padding:14px 24px 0}#ficha header{touch-action:auto}}
+@media(max-height:480px){#topo{gap:2px 12px;padding-top:4px}#onde b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){#ficha{animation:none}}

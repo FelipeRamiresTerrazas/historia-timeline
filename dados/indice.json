@@ -1,0 +1,15 @@
+{
+  "versao_esquema": 1,
+  "titulo": "Linha do tempo da história",
+  "era_inicial": "roma-antiga",
+  "inicios": [],
+  "eras": [
+    { "id": "pre-historia", "titulo": "Pré-história", "estado": "em-breve" },
+    { "id": "antigo-oriente", "titulo": "Antigo Oriente", "estado": "em-breve" },
+    { "id": "grecia-antiga", "titulo": "Grécia Antiga", "estado": "em-breve" },
+    { "id": "roma-antiga", "titulo": "Roma Antiga", "estado": "pronto", "arquivo": "dados/roma-antiga.json" },
+    { "id": "idade-media", "titulo": "Idade Média", "estado": "em-breve" },
+    { "id": "idade-moderna", "titulo": "Idade Moderna", "estado": "em-breve" },
+    { "id": "idade-contemporanea", "titulo": "Idade Contemporânea", "estado": "em-breve" }
+  ]
+}
